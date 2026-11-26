@@ -1,6 +1,6 @@
 # symfony-user
 
-Version: 24.0.5
+Version: 24.0.6
 
 User accounts and authentication for Symfony
 
