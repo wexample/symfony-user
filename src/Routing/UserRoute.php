@@ -9,6 +9,14 @@ namespace Wexample\SymfonyUser\Routing;
  */
 final class UserRoute
 {
+    /**
+     * What every route of the package and of symfony-user-ds carries: none is
+     * a page to find in a search engine — a sign-in, a password, an account.
+     * symfony-seo reads `_robots` (the page's robots meta, `X-Robots-Tag`, left
+     * out of the sitemap); without it, nothing reads it.
+     */
+    public const array DEFAULTS = ['_robots' => 'noindex, nofollow'];
+
     // Endpoints, served by this package.
     public const string LOGIN_LINK = 'user_security_login_link';
     public const string LOGOUT = 'user_security_logout';

@@ -22,6 +22,7 @@ use Wexample\SymfonyUser\Service\SecurityJournalService;
  * on that page rather than a configuration that drifts from production. The
  * route exists in `dev` only: anywhere else the path leads nowhere.
  */
+#[Route(defaults: UserRoute::DEFAULTS)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class TotpSetupSkipController extends AbstractController
 {

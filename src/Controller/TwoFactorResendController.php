@@ -17,6 +17,7 @@ use Wexample\SymfonyUser\Service\TwoFactorCodeService;
 /**
  * Sends the code of a login waiting for its second factor again.
  */
+#[Route(defaults: UserRoute::DEFAULTS)]
 final class TwoFactorResendController extends AbstractController
 {
     #[Route(path: '/login/2fa/resend', name: UserRoute::TWO_FACTOR_RESEND, methods: [Request::METHOD_POST])]

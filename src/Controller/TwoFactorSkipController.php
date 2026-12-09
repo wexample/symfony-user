@@ -21,6 +21,7 @@ use Wexample\SymfonyUser\Service\SecurityJournalService;
  * page rather than a configuration that drifts from production. The route
  * exists in `dev` only: anywhere else the path leads nowhere.
  */
+#[Route(defaults: UserRoute::DEFAULTS)]
 final class TwoFactorSkipController extends AbstractController
 {
     final public const string CSRF_TOKEN_ID = 'two-factor-skip';

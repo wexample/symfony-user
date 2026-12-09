@@ -15,6 +15,7 @@ use Wexample\SymfonyUser\Service\TotpService;
  * New backup codes for the authenticator app of the signed-in user, shown
  * once on the page that follows.
  */
+#[Route(defaults: UserRoute::DEFAULTS)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class TotpBackupCodesController extends AbstractController
 {
