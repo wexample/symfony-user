@@ -16,6 +16,8 @@
 
 The pages — `LOGIN`, `TWO_FACTOR`, `PASSWORD_FORGOT`, `PASSWORD_NEW`, `PASSWORD_ACTIVATION_INVALID`, `PROFILE`, `TERMS`, `TOTP`, `TOTP_BACKUP_CODES`, `TOTP_SETUP`, `ACCOUNTS`, `ACCOUNT`, `ACCOUNT_ACTIVITY` — are `symfony-user-ds`'s. The texts of the forms and the mails stay here, under `assets/forms/` and `assets/mails/`: a form reads its labels and errors from the domain of its class.
 
+None of these routes is a page to find in a search engine: every controller of the package and of symfony-user-ds carries `UserRoute::DEFAULTS` (`_robots: 'noindex, nofollow'`). Where symfony-seo is installed, the pages say it in their robots meta and their `X-Robots-Tag`, and the sitemap leaves them out; without it, nothing reads it. An application drawing its own screens under these names gives its routes the same defaults.
+
 ## Showing the login form elsewhere
 
 The login form is an ajax form: any page can render it, and a successful login lands on the target path saved beforehand — the way a tunnel step would use it.
