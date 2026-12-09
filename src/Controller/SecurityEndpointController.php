@@ -10,7 +10,7 @@ use Wexample\SymfonyUser\Routing\UserRoute;
 /**
  * The routes the firewall intercepts: they must exist, they never run.
  */
-#[Route(defaults: UserRoute::DEFAULTS)]
+#[Route(options: UserRoute::OPTIONS_NOINDEX)]
 final class SecurityEndpointController extends AbstractController
 {
     #[Route(path: '/login/link', name: UserRoute::LOGIN_LINK)]

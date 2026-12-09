@@ -23,7 +23,7 @@ use Wexample\SymfonyUser\Service\AccountDirectoryService;
  * and the intent. Absent, as the pages are, where the application declared
  * no `administration.page_role`.
  */
-#[Route(defaults: UserRoute::DEFAULTS)]
+#[Route(options: UserRoute::OPTIONS_NOINDEX)]
 final class AccountActionController extends AbstractController
 {
     /** The query parameter the account's page reads the outcome from. */

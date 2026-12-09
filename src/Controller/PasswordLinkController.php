@@ -14,7 +14,7 @@ use Wexample\SymfonyUser\Service\PasswordResetService;
  * The links the package mails. They only grant the proof, then move on to a
  * URL that does not carry the signature, kept out of history and referers.
  */
-#[Route(defaults: UserRoute::DEFAULTS)]
+#[Route(options: UserRoute::OPTIONS_NOINDEX)]
 final class PasswordLinkController extends AbstractController
 {
     #[Route(path: '/password/reset', name: UserRoute::PASSWORD_RESET)]

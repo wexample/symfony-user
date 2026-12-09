@@ -17,7 +17,7 @@ use Wexample\SymfonyUser\Service\ImpersonationService;
  * searchable select. Absent where the firewall has no `switch_user`; refused
  * to whoever lacks its role; limited in results and in rate.
  */
-#[Route(defaults: UserRoute::DEFAULTS)]
+#[Route(options: UserRoute::OPTIONS_NOINDEX)]
 #[IsGranted('IS_AUTHENTICATED')]
 final class ImpersonationSearchController extends AbstractController
 {
