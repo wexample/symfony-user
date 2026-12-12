@@ -23,7 +23,9 @@ interface MembershipManagerInterface
 
     /**
      * What may be added as a member, searched for by its class: the entity
-     * carries symfony-search's `#[Searchable]`.
+     * carries symfony-search's `#[Searchable]`, `SearchContext::FORM_FIELD`
+     * among its contexts — the member field's, which an entity naming no
+     * context does not answer.
      *
      * @return class-string<MemberInterface>
      */
