@@ -18,15 +18,15 @@ ar:
   field:
     code:
       label: الشفرة
-      backup_label: 'شفرة النسخ الاحتياطي'
+      backup_label: 'رمز احتياطي'
     trusted:
-      label: 'ثق في هذا الجهاز، لا تسأل مرة أخرى هنا'
+      label: 'الثقة في هذا الجهاز، عدم الطلب هنا مرة أخرى'
   action:
     submit: 'تسجيل الدخول'
   error:
-    invalid: 'شفرة خاطئة.'
-    expired: 'هذه الشفرة قد انتهت صلاحيتها، اطلب واحدة جديدة.'
-    too_many_attempts: 'عدد كبير جداً من الشفرات الخاطئة، اطلب واحدة جديدة أو حاول مرة أخرى لاحقاً.'
+    invalid: 'رمز غير صحيح.'
+    expired: 'هذا الرمز قد انتهت صلاحيته، يرجى طلب رمز جديد.'
+    too_many_attempts: 'تم إدخال الكثير من الرموز غير الصحيحة، يرجى طلب رمز جديد أو المحاولة لاحقًا.'
 
 bn:
   field:
@@ -34,27 +34,27 @@ bn:
       label: কোড
       backup_label: 'ব্যাকআপ কোড'
     trusted:
-      label: 'এই ডিভাইসটিকে বিশ্বাস করুন, এখানে আবার জিজ্ঞেস করবেন না'
+      label: 'এই ডিভাইসটিকে বিশ্বস্ত করুন, এখানে আর জিজ্ঞাসা করবেন না'
   action:
-    submit: 'সাইন ইন করুন'
+    submit: 'লগ ইন করুন'
   error:
     invalid: 'ভুল কোড।'
-    expired: 'এই কোডের মেয়াদ শেষ হয়ে গেছে, নতুন একটি কোডের জন্য অনুরোধ করুন।'
-    too_many_attempts: 'বহু ভুল কোড, নতুন একটি কোডের জন্য অনুরোধ করুন অথবা পরে আবার চেষ্টা করুন।'
+    expired: 'এই কোডের মেয়াদ শেষ হয়ে গেছে, একটি নতুন কোডের জন্য অনুরোধ করুন।'
+    too_many_attempts: 'বহু ভুল কোড, একটি নতুন কোডের জন্য অনুরোধ করুন অথবা পরে আবার চেষ্টা করুন।'
 
 de:
   field:
     code:
       label: Code
-      backup_label: Backup-Code
+      backup_label: Sicherheitscode
     trusted:
-      label: 'Dieses Gerät vertrauen, hier nicht erneut fragen'
+      label: 'Dieses Gerät vertrauen, hier nicht mehr fragen'
   action:
     submit: Anmelden
   error:
-    invalid: 'Falscher Code.'
-    expired: 'Dieser Code ist abgelaufen, fordere einen neuen an.'
-    too_many_attempts: 'Zu viele falsche Codes, fordere einen neuen an oder versuche es später erneut.'
+    invalid: 'Code ungültig.'
+    expired: 'Dieser Code ist abgelaufen, fordern Sie einen neuen an.'
+    too_many_attempts: 'Zu viele ungültige Codes, fordern Sie einen neuen an oder versuchen Sie es später erneut.'
 
 es:
   field:
@@ -62,13 +62,13 @@ es:
       label: Código
       backup_label: 'Código de respaldo'
     trusted:
-      label: 'Confía en este dispositivo, no preguntes de nuevo aquí'
+      label: 'Confiar en este dispositivo, no volver a preguntar aquí'
   action:
     submit: 'Iniciar sesión'
   error:
     invalid: 'Código incorrecto.'
-    expired: 'Este código ha expirado, solicita uno nuevo.'
-    too_many_attempts: 'Demasiados códigos incorrectos, solicita uno nuevo o intenta de nuevo más tarde.'
+    expired: 'Este código ha expirado, solicite uno nuevo.'
+    too_many_attempts: 'Demasiados códigos incorrectos, solicite uno nuevo o intente de nuevo más tarde.'
 
 fa:
   field:
@@ -76,13 +76,13 @@ fa:
       label: کد
       backup_label: 'کد پشتیبان'
     trusted:
-      label: 'این دستگاه را اعتماد کنید، دیگر اینجا نپرسید'
+      label: 'به این دستگاه اعتماد کنید، دیگر در اینجا نپرسید'
   action:
     submit: ورود
   error:
-    invalid: 'کد اشتباه است.'
-    expired: 'این کد منقضی شده است، درخواست کد جدید کنید.'
-    too_many_attempts: 'تعداد کدهای اشتباه زیاد است، درخواست کد جدید کنید یا بعداً دوباره تلاش کنید.'
+    invalid: 'کد نادرست است.'
+    expired: 'این کد منقضی شده است، یک کد جدید درخواست کنید.'
+    too_many_attempts: 'تعداد کدهای نادرست بیش از حد است، یک کد جدید درخواست کنید یا بعداً دوباره تلاش کنید.'
 
 fi:
   field:
@@ -90,13 +90,13 @@ fi:
       label: Koodi
       backup_label: Varakoodi
     trusted:
-      label: 'Luota tähän laitteeseen, älä kysy uudelleen täällä'
+      label: 'Luota tähän laitteeseen, älä kysy enää täällä'
   action:
     submit: 'Kirjaudu sisään'
   error:
-    invalid: 'Väärä koodi.'
+    invalid: 'Virheellinen koodi.'
     expired: 'Tämä koodi on vanhentunut, pyydä uutta.'
-    too_many_attempts: 'Liian monta väärää koodia, pyydä uutta tai yritä myöhemmin uudelleen.'
+    too_many_attempts: 'Liian monta virheellistä koodia, pyydä uutta tai yritä myöhemmin uudelleen.'
 
 fr:
   field:
@@ -120,13 +120,13 @@ he:
       label: קוד
       backup_label: 'קוד גיבוי'
     trusted:
-      label: 'סמוך על מכשיר זה, אל תשאל שוב כאן'
+      label: 'לסמוך על מכשיר זה, לא לבקש כאן שוב'
   action:
     submit: התחבר
   error:
-    invalid: 'קוד שגוי.'
-    expired: 'הקוד הזה פג תוקף, בקש קוד חדש.'
-    too_many_attempts: 'יותר מדי קודים שגויים, בקש קוד חדש או נסה שוב מאוחר יותר.'
+    invalid: 'קוד לא נכון.'
+    expired: 'הקוד הזה פג תוקף, יש לבקש אחד חדש.'
+    too_many_attempts: 'יותר מדי קודים לא נכונים, יש לבקש אחד חדש או לנסות שוב מאוחר יותר.'
 
 hi:
   field:
@@ -134,13 +134,13 @@ hi:
       label: कोड
       backup_label: 'बैकअप कोड'
     trusted:
-      label: 'इस डिवाइस पर भरोसा करें, यहां फिर से मत पूछें'
+      label: 'इस डिवाइस पर भरोसा करें, यहाँ फिर से न पूछें'
   action:
-    submit: 'साइन इन करें'
+    submit: 'लॉग इन करें'
   error:
-    invalid: 'गलत कोड।'
+    invalid: 'कोड गलत है।'
     expired: 'यह कोड समाप्त हो गया है, नया कोड मांगें।'
-    too_many_attempts: 'बहुत सारे गलत कोड, नया कोड मांगें या बाद में फिर से प्रयास करें।'
+    too_many_attempts: 'बहुत से गलत कोड, नया कोड मांगें या बाद में फिर से प्रयास करें।'
 
 id:
   field:
@@ -148,13 +148,13 @@ id:
       label: Kode
       backup_label: 'Kode cadangan'
     trusted:
-      label: 'Percayai perangkat ini, jangan tanya lagi di sini'
+      label: 'Percayai perangkat ini, jangan tanyakan lagi di sini'
   action:
     submit: Masuk
   error:
-    invalid: 'Kode salah.'
-    expired: 'Kode ini telah kedaluwarsa, minta yang baru.'
-    too_many_attempts: 'Terlalu banyak kode yang salah, minta yang baru atau coba lagi nanti.'
+    invalid: 'Kode tidak valid.'
+    expired: 'Kode ini telah kedaluwarsa, silakan minta yang baru.'
+    too_many_attempts: 'Terlalu banyak kode yang salah, silakan minta yang baru atau coba lagi nanti.'
 
 it:
   field:
@@ -162,7 +162,7 @@ it:
       label: Codice
       backup_label: 'Codice di backup'
     trusted:
-      label: 'Fidati di questo dispositivo, non chiedere di nuovo qui'
+      label: 'Fidati di questo dispositivo, non chiedere più qui'
   action:
     submit: Accedi
   error:
@@ -176,13 +176,13 @@ ja:
       label: コード
       backup_label: バックアップコード
     trusted:
-      label: このデバイスを信頼する、ここでは再度尋ねない
+      label: このデバイスを信頼し、ここでの確認を不要にする
   action:
-    submit: サインイン
+    submit: ログイン
   error:
-    invalid: コードが間違っています。
-    expired: このコードは期限切れです。新しいものを請求してください。
-    too_many_attempts: 間違ったコードが多すぎます。新しいものを請求するか、後で再試行してください。
+    invalid: 無効なコードです。
+    expired: このコードは期限切れです。新しいコードを要求してください。
+    too_many_attempts: 無効なコードが多すぎます。新しいコードを要求するか、後で再試行してください。
 
 ko:
   field:
@@ -190,7 +190,7 @@ ko:
       label: 코드
       backup_label: '백업 코드'
     trusted:
-      label: '이 기기를 신뢰합니다. 여기서 다시 묻지 마세요.'
+      label: '이 장치를 신뢰하여 여기서 더 이상 묻지 않기'
   action:
     submit: 로그인
   error:
@@ -202,15 +202,15 @@ nl:
   field:
     code:
       label: Code
-      backup_label: Back-upcode
+      backup_label: Noodcode
     trusted:
-      label: 'Vertrouw dit apparaat, vraag hier niet opnieuw'
+      label: 'Dit apparaat vertrouwen, hier niet meer om vragen'
   action:
     submit: Inloggen
   error:
-    invalid: 'Foutieve code.'
+    invalid: 'Onjuiste code.'
     expired: 'Deze code is verlopen, vraag een nieuwe aan.'
-    too_many_attempts: 'Te veel foutieve codes, vraag een nieuwe aan of probeer het later opnieuw.'
+    too_many_attempts: 'Te veel onjuiste codes, vraag een nieuwe aan of probeer het later opnieuw.'
 
 pl:
   field:
@@ -218,26 +218,26 @@ pl:
       label: Kod
       backup_label: 'Kod zapasowy'
     trusted:
-      label: 'Zaufaj temu urządzeniu, nie pytaj ponownie tutaj'
+      label: 'Ufać temu urządzeniu, nie pytaj więcej tutaj'
   action:
     submit: 'Zaloguj się'
   error:
-    invalid: 'Zły kod.'
+    invalid: 'Niepoprawny kod.'
     expired: 'Ten kod wygasł, poproś o nowy.'
-    too_many_attempts: 'Za dużo błędnych kodów, poproś o nowy lub spróbuj później.'
+    too_many_attempts: 'Za dużo niepoprawnych kodów, poproś o nowy lub spróbuj później.'
 
 pt_BR:
   field:
     code:
       label: Código
-      backup_label: 'Código de backup'
+      backup_label: 'Código de segurança'
     trusted:
-      label: 'Confie neste dispositivo, não pergunte novamente aqui'
+      label: 'Confiar neste dispositivo, não perguntar aqui novamente'
   action:
-    submit: Entrar
+    submit: Conectar
   error:
     invalid: 'Código incorreto.'
-    expired: 'Esse código expirou, solicite um novo.'
+    expired: 'Este código expirou, solicite um novo.'
     too_many_attempts: 'Muitos códigos incorretos, solicite um novo ou tente novamente mais tarde.'
 
 ru:
@@ -250,8 +250,8 @@ ru:
   action:
     submit: Войти
   error:
-    invalid: 'Неправильный код.'
-    expired: 'Этот код устарел, запросите новый.'
+    invalid: 'Неверный код.'
+    expired: 'Этот код истек, запросите новый.'
     too_many_attempts: 'Слишком много неверных кодов, запросите новый или попробуйте позже.'
 
 th:
@@ -260,13 +260,13 @@ th:
       label: รหัส
       backup_label: รหัสสำรอง
     trusted:
-      label: 'เชื่อถืออุปกรณ์นี้ ไม่ต้องถามอีกที่นี่'
+      label: 'เชื่อถืออุปกรณ์นี้ ไม่ต้องถามที่นี่อีก'
   action:
-    submit: ลงชื่อเข้าใช้
+    submit: เข้าสู่ระบบ
   error:
-    invalid: รหัสผิดพลาด.
-    expired: 'รหัสนี้หมดอายุแล้ว กรุณาขอใหม่.'
-    too_many_attempts: 'รหัสผิดพลาดมากเกินไป กรุณาขอใหม่หรือลองอีกครั้งภายหลัง.'
+    invalid: รหัสไม่ถูกต้อง.
+    expired: 'รหัสนี้หมดอายุแล้ว กรุณาขอรหัสใหม่.'
+    too_many_attempts: 'รหัสไม่ถูกต้องมากเกินไป กรุณาขอรหัสใหม่หรือรอใหม่อีกครั้งในภายหลัง.'
 
 tr:
   field:
@@ -274,13 +274,13 @@ tr:
       label: Kod
       backup_label: 'Yedek kod'
     trusted:
-      label: 'Bu cihazı güvenilir olarak işaretle, burada tekrar sorma'
+      label: 'Bu cihaza güven, burada tekrar sorma'
   action:
     submit: 'Giriş yap'
   error:
-    invalid: 'Yanlış kod.'
-    expired: 'Bu kodun süresi dolmuş, yenisini iste.'
-    too_many_attempts: 'Çok fazla yanlış kod denemesi, yenisini iste veya daha sonra tekrar dene.'
+    invalid: 'Kod hatalı.'
+    expired: 'Bu kodun süresi doldu, yeni bir tane isteyin.'
+    too_many_attempts: 'Çok fazla hatalı kod, yeni bir tane isteyin veya daha sonra tekrar deneyin.'
 
 ur:
   field:
@@ -288,13 +288,13 @@ ur:
       label: کوڈ
       backup_label: 'بیک اپ کوڈ'
     trusted:
-      label: 'اس ڈیوائس پر اعتماد کریں، دوبارہ یہاں نہ پوچھیں'
+      label: 'اس ڈیوائس پر اعتبار کریں، یہاں دوبارہ نہ پوچھیں'
   action:
     submit: 'لاگ ان کریں'
   error:
     invalid: 'غلط کوڈ۔'
-    expired: 'یہ کوڈ ختم ہو چکا ہے، نیا کوڈ مانگیں۔'
-    too_many_attempts: 'بہت زیادہ غلط کوڈ، نیا کوڈ مانگیں یا بعد میں دوبارہ کوشش کریں۔'
+    expired: 'یہ کوڈ ختم ہو گیا ہے، نیا کوڈ مانگیں۔'
+    too_many_attempts: 'غلط کوڈز کی تعداد بہت زیادہ ہے، نیا کوڈ مانگیں یا بعد میں دوبارہ کوشش کریں۔'
 
 vi:
   field:
@@ -302,24 +302,24 @@ vi:
       label: Mã
       backup_label: 'Mã dự phòng'
     trusted:
-      label: 'Tin cậy thiết bị này, không hỏi lại ở đây'
+      label: 'Tin cậy thiết bị này, không yêu cầu ở đây nữa'
   action:
     submit: 'Đăng nhập'
   error:
     invalid: 'Mã không đúng.'
-    expired: 'Mã này đã hết hạn, yêu cầu một mã mới.'
-    too_many_attempts: 'Quá nhiều mã sai, yêu cầu một mã mới hoặc thử lại sau.'
+    expired: 'Mã này đã hết hạn, hãy yêu cầu mã mới.'
+    too_many_attempts: 'Quá nhiều mã không đúng, hãy yêu cầu mã mới hoặc thử lại sau.'
 
 zh:
   field:
     code:
       label: 代码
-      backup_label: 备份代码
+      backup_label: 备用代码
     trusted:
-      label: 信任此设备，今后不再询问
+      label: 信任此设备，之后不再询问
   action:
     submit: 登录
   error:
-    invalid: 错误的代码。
-    expired: 此代码已过期，请请求一个新的。
-    too_many_attempts: 错误代码过多，请请求一个新的或稍后再试。
+    invalid: 代码不正确。
+    expired: 该代码已过期，请重新请求一个。
+    too_many_attempts: 输入错误的代码次数过多，请请求一个新代码或稍后再试。

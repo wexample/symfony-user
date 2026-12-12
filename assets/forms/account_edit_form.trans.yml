@@ -54,18 +54,18 @@ zh:
     username:
       label: 用户名
     first_name:
-      label: 名
+      label: 名字
     last_name:
       label: 姓
   action:
     submit: 保存
   error:
-    email_taken: 该地址已被其他账户使用。
-    username_taken: 该用户名已被其他账户使用。
-    username_pattern: 3到30个字母、数字、短横线或下划线。
+    email_taken: 已有账户使用此地址。
+    username_taken: 已有账户使用此用户名。
+    username_pattern: 3到30个字母、数字、连字符或下划线。
     refused:
-      role_not_assignable: 该账户持有您无法管理的角色。
-      email_domain_not_allowed: 其角色之一要求使用其他域的地址。
+      role_not_assignable: 该账户有您无法管理的角色。
+      email_domain_not_allowed: 其中一个角色要求使用其他域的地址。
       target_out_of_scope: 该账户不是您可以管理的。
   success:
     message: 账户已保存。
@@ -79,19 +79,19 @@ ar:
     first_name:
       label: 'الاسم الأول'
     last_name:
-      label: 'الاسم الأخير'
+      label: الاسم
   action:
-    submit: حفظ
+    submit: تسجيل
   error:
-    email_taken: 'يوجد حساب بالفعل يحمل هذا العنوان.'
-    username_taken: 'يوجد حساب بالفعل يحمل هذا اسم المستخدم.'
-    username_pattern: 'من 3 إلى 30 حرفًا، أرقام، شرطات أو شرطات سفلية.'
+    email_taken: 'هناك حساب يستخدم هذا البريد الإلكتروني بالفعل.'
+    username_taken: 'هناك حساب يستخدم اسم المستخدم هذا بالفعل.'
+    username_pattern: '3 إلى 30 حرفًا، أرقام، شرطات أو خطوط سفلية.'
     refused:
-      role_not_assignable: 'هذا الحساب يحمل دورًا ليس من اختصاصك إدارته.'
-      email_domain_not_allowed: 'واحد من أدواره يتطلب عنوانًا من نطاق آخر.'
-      target_out_of_scope: 'هذا الحساب ليس من اختصاصك إدارته.'
+      role_not_assignable: 'هذا الحساب لديه دور لا يمكنك إدارته.'
+      email_domain_not_allowed: 'يطلب أحد أدواره عنوان بريد إلكتروني من مجال آخر.'
+      target_out_of_scope: 'هذا الحساب ليس لك لإدارته.'
   success:
-    message: 'تم حفظ الحساب.'
+    message: 'تم تسجيل الحساب.'
 
 hi:
   field:
@@ -106,13 +106,13 @@ hi:
   action:
     submit: सहेजें
   error:
-    email_taken: 'इस पते पर पहले से एक खाता है।'
-    username_taken: 'इस उपयोगकर्ता नाम पर पहले से एक खाता है।'
-    username_pattern: '3 से 30 अक्षर, अंक, डैश या अंडरस्कोर।'
+    email_taken: 'इस पते के साथ पहले से ही एक खाता मौजूद है।'
+    username_taken: 'इस उपयोगकर्ता नाम के साथ पहले से ही एक खाता मौजूद है।'
+    username_pattern: '3 से 30 अक्षर, अंक, हाइफ़न या अंडरस्कोर।'
     refused:
-      role_not_assignable: 'इस खाते में एक भूमिका है जिसे आप प्रबंधित नहीं कर सकते।'
-      email_domain_not_allowed: 'इसकी एक भूमिका दूसरे डोमेन के पते की मांग करती है।'
-      target_out_of_scope: 'यह खाता आपके प्रबंधन में नहीं है।'
+      role_not_assignable: 'इस खाते के पास एक ऐसा भूमिका है जिसे आप प्रबंधित नहीं कर सकते।'
+      email_domain_not_allowed: 'इसके किसी भूमिका के लिए दूसरे डोमेन का पता आवश्यक है।'
+      target_out_of_scope: 'यह खाता आपके प्रबंधन के लिए नहीं है।'
   success:
     message: 'खाता सहेजा गया।'
 
@@ -129,13 +129,13 @@ he:
   action:
     submit: שמור
   error:
-    email_taken: 'כתובת זו כבר שייכת לחשבון אחר.'
-    username_taken: 'שם המשתמש הזה כבר שייך לחשבון אחר.'
+    email_taken: 'כתובת זו שייכת לחשבון קיים.'
+    username_taken: 'שם המשתמש הזה תפוס.'
     username_pattern: '3 עד 30 אותיות, מספרים, מקפים או קווים תחתונים.'
     refused:
-      role_not_assignable: 'חשבון זה מחזיק בתפקיד שאינו שלך לנהל.'
+      role_not_assignable: 'לחשבון זה יש תפקיד שאינך יכול לנהל.'
       email_domain_not_allowed: 'אחד התפקידים שלו דורש כתובת מדומיין אחר.'
-      target_out_of_scope: 'חשבון זה אינו שלך לנהל.'
+      target_out_of_scope: 'החשבון הזה אינו שלך לנהל.'
   success:
     message: 'החשבון נשמר.'
 
@@ -152,13 +152,13 @@ fa:
   action:
     submit: ذخیره
   error:
-    email_taken: 'یک حساب کاربری این آدرس را قبلاً دارد.'
-    username_taken: 'یک حساب کاربری این نام کاربری را قبلاً دارد.'
-    username_pattern: 'از ۳ تا ۳۰ حرف، عدد، خط تیره یا زیرخط.'
+    email_taken: 'یک حساب کاربری با این آدرس وجود دارد.'
+    username_taken: 'یک حساب کاربری با این نام کاربری وجود دارد.'
+    username_pattern: '3 تا 30 حرف، عدد، خط تیره یا زیرخط.'
     refused:
-      role_not_assignable: 'این حساب کاربری یک نقش دارد که شما اجازه مدیریت آن را ندارید.'
-      email_domain_not_allowed: 'یکی از نقش‌های آن به آدرس دامنه دیگری نیاز دارد.'
-      target_out_of_scope: 'این حساب کاربری متعلق به شما نیست.'
+      role_not_assignable: 'این حساب کاربری دارای نقشی است که نمی‌توانید مدیریت کنید.'
+      email_domain_not_allowed: 'یکی از نقش‌های او به آدرسی از دامنه دیگر نیاز دارد.'
+      target_out_of_scope: 'این حساب کاربری مربوط به شما نیست که مدیریت کنید.'
   success:
     message: 'حساب کاربری ذخیره شد.'
 
@@ -167,7 +167,7 @@ ur:
     email:
       label: 'ای میل'
     username:
-      label: 'صارف نام'
+      label: 'صارف کا نام'
     first_name:
       label: 'پہلا نام'
     last_name:
@@ -175,13 +175,13 @@ ur:
   action:
     submit: 'محفوظ کریں'
   error:
-    email_taken: 'اس پتے کے ساتھ ایک اکاؤنٹ پہلے سے موجود ہے۔'
-    username_taken: 'اس صارف نام کے ساتھ ایک اکاؤنٹ پہلے سے موجود ہے۔'
+    email_taken: 'اس ایڈریس کے ساتھ پہلے سے ایک اکاؤنٹ موجود ہے۔'
+    username_taken: 'اس صارف نام کے ساتھ پہلے سے ایک اکاؤنٹ موجود ہے۔'
     username_pattern: '3 سے 30 حروف، اعداد، ڈیش یا انڈر اسکور۔'
     refused:
-      role_not_assignable: 'اس اکاؤنٹ میں ایک ایسا کردار ہے جسے آپ انتظام نہیں کر سکتے۔'
-      email_domain_not_allowed: 'اس کے کرداروں میں سے ایک دوسرے ڈومین کا پتہ مانگتا ہے۔'
-      target_out_of_scope: 'یہ اکاؤنٹ آپ کے انتظام میں نہیں ہے۔'
+      role_not_assignable: 'اس اکاؤنٹ کا ایک ایسا کردار ہے جس کا آپ انتظام نہیں کر سکتے۔'
+      email_domain_not_allowed: 'اس کے کردار میں سے ایک کے لیے دوسرے ڈومین کا ایڈریس درکار ہے۔'
+      target_out_of_scope: 'یہ اکاؤنٹ آپ کا نہیں ہے کہ آپ اس کا انتظام کریں۔'
   success:
     message: 'اکاؤنٹ محفوظ کر لیا گیا۔'
 
@@ -198,15 +198,15 @@ ja:
   action:
     submit: 保存
   error:
-    email_taken: このアドレスはすでに別のアカウントで使用されています。
-    username_taken: このユーザー名はすでに別のアカウントで使用されています。
-    username_pattern: 3文字から30文字の英数字、ハイフン、またはアンダースコア。
+    email_taken: このアドレスは既に他のアカウントで使用されています。
+    username_taken: このユーザー名は既に他のアカウントで使用されています。
+    username_pattern: 3～30文字の英数字、ハイフン、またはアンダースコア。
     refused:
-      role_not_assignable: このアカウントはあなたが管理できない役割を持っています。
-      email_domain_not_allowed: その役割の1つが別のドメインのアドレスを要求しています。
-      target_out_of_scope: このアカウントはあなたが管理できるものではありません。
+      role_not_assignable: このアカウントには管理できない役割があります。
+      email_domain_not_allowed: この役割の1つには別のドメインのアドレスが必要です。
+      target_out_of_scope: このアカウントはあなたが管理するものではありません。
   success:
-    message: アカウントが保存されました。
+    message: アカウントが登録されました。
 
 ko:
   field:
@@ -221,15 +221,15 @@ ko:
   action:
     submit: 저장
   error:
-    email_taken: '이미 이 주소가 사용 중입니다.'
-    username_taken: '이미 이 사용자 이름이 사용 중입니다.'
-    username_pattern: '3에서 30자의 문자, 숫자, 대시 또는 밑줄.'
+    email_taken: '이미 이 주소로 등록된 계정이 있습니다.'
+    username_taken: '이미 이 사용자 이름으로 등록된 계정이 있습니다.'
+    username_pattern: '3~30자의 문자, 숫자, 하이픈 또는 언더스코어가 가능합니다.'
     refused:
-      role_not_assignable: '이 계정은 관리할 수 없는 역할을 가지고 있습니다.'
-      email_domain_not_allowed: '역할 중 하나가 다른 도메인의 주소를 요구합니다.'
-      target_out_of_scope: '이 계정은 관리할 수 없습니다.'
+      role_not_assignable: '이 계정은 귀하가 관리할 수 없는 역할을 가지고 있습니다.'
+      email_domain_not_allowed: '이 역할 중 하나는 다른 도메인의 주소를 요구합니다.'
+      target_out_of_scope: '이 계정은 귀하가 관리할 수 있는 계정이 아닙니다.'
   success:
-    message: '계정이 저장되었습니다.'
+    message: '계정이 등록되었습니다.'
 
 bn:
   field:
@@ -244,15 +244,15 @@ bn:
   action:
     submit: 'সংরক্ষণ করুন'
   error:
-    email_taken: 'একটি অ্যাকাউন্ট ইতোমধ্যে এই ঠিকানাটি ধারণ করে।'
-    username_taken: 'একটি অ্যাকাউন্ট ইতোমধ্যে এই ব্যবহারকারীর নামটি ধারণ করে।'
+    email_taken: 'এই ঠিকানায় ইতিমধ্যে একটি অ্যাকাউন্ট রয়েছে।'
+    username_taken: 'এই ব্যবহারকারীর নামের সাথে ইতিমধ্যে একটি অ্যাকাউন্ট রয়েছে।'
     username_pattern: '৩ থেকে ৩০টি অক্ষর, সংখ্যা, ড্যাশ বা আন্ডারস্কোর।'
     refused:
-      role_not_assignable: 'এই অ্যাকাউন্টে একটি ভূমিকা রয়েছে যা আপনার প্রশাসনের জন্য নয়।'
-      email_domain_not_allowed: 'এর মধ্যে একটি ভূমিকা অন্য ডোমেইনের একটি ঠিকানা চায়।'
-      target_out_of_scope: 'এই অ্যাকাউন্ট আপনার প্রশাসনের জন্য নয়।'
+      role_not_assignable: 'এই অ্যাকাউন্টে একটি ভূমিকা রয়েছে যা আপনি প্রশাসন করতে পারেন না।'
+      email_domain_not_allowed: 'এর মধ্যে একটি ভূমিকা অন্য ডোমেইনের ঠিকানার দাবি করে।'
+      target_out_of_scope: 'এই অ্যাকাউন্টটি আপনার প্রশাসন করার জন্য নয়।'
   success:
-    message: 'অ্যাকাউন্ট সংরক্ষিত।'
+    message: 'অ্যাকাউন্ট সংরক্ষণ করা হয়েছে।'
 
 th:
   field:
@@ -267,13 +267,13 @@ th:
   action:
     submit: บันทึก
   error:
-    email_taken: มีบัญชีที่ใช้ที่อยู่นี้แล้ว
-    username_taken: มีบัญชีที่ใช้ชื่อผู้ใช้นี้แล้ว
-    username_pattern: '3 ถึง 30 ตัวอักษร, ตัวเลข, ขีดกลางหรือตัวขีดล่าง'
+    email_taken: มีบัญชีที่ใช้อีเมลนี้อยู่แล้ว.
+    username_taken: มีบัญชีที่ใช้ชื่อผู้ใช้นี้อยู่แล้ว.
+    username_pattern: 'ตัวอักษร 3 ถึง 30 ตัว, ตัวเลข, ขีดกลางหรือขีดล่าง.'
     refused:
-      role_not_assignable: บัญชีนี้มีบทบาทที่คุณไม่สามารถจัดการได้
-      email_domain_not_allowed: หนึ่งในบทบาทของมันต้องการที่อยู่อีเมลจากโดเมนอื่น
-      target_out_of_scope: บัญชีนี้ไม่ใช่ของคุณที่จะจัดการ
+      role_not_assignable: บัญชีนี้มีบทบาทที่คุณไม่สามารถจัดการได้.
+      email_domain_not_allowed: บทบาทหนึ่งของบัญชีนี้ต้องการอีเมลจากโดเมนอื่น.
+      target_out_of_scope: บัญชีนี้ไม่ใช่ของคุณที่ต้องจัดการ.
   success:
     message: บัญชีถูกบันทึกแล้ว.
 
@@ -290,13 +290,13 @@ de:
   action:
     submit: Speichern
   error:
-    email_taken: 'Ein Konto hat bereits diese Adresse.'
-    username_taken: 'Ein Konto hat bereits diesen Benutzernamen.'
-    username_pattern: '3 bis 30 Buchstaben, Ziffern, Bindestriche oder Unterstriche.'
+    email_taken: 'Ein Konto mit dieser Adresse existiert bereits.'
+    username_taken: 'Ein Konto mit diesem Benutzernamen existiert bereits.'
+    username_pattern: '3 bis 30 Buchstaben, Zahlen, Bindestriche oder Unterstriche.'
     refused:
-      role_not_assignable: 'Dieses Konto hat eine Rolle, die Sie nicht verwalten dürfen.'
-      email_domain_not_allowed: 'Eine seiner Rollen verlangt eine Adresse einer anderen Domain.'
-      target_out_of_scope: 'Dieses Konto gehört nicht Ihnen.'
+      role_not_assignable: 'Dieses Konto hat eine Rolle, die Sie nicht verwalten können.'
+      email_domain_not_allowed: 'Eine seiner Rollen benötigt eine Adresse von einer anderen Domain.'
+      target_out_of_scope: 'Dieses Konto gehört nicht Ihnen zur Verwaltung.'
   success:
     message: 'Konto gespeichert.'
 
@@ -305,7 +305,7 @@ fi:
     email:
       label: Sähköposti
     username:
-      label: Käyttäjätunnus
+      label: Käyttäjänimi
     first_name:
       label: Etunimi
     last_name:
@@ -313,13 +313,13 @@ fi:
   action:
     submit: Tallenna
   error:
-    email_taken: 'Tämä osoite on jo käytössä toisella tilillä.'
-    username_taken: 'Tämä käyttäjätunnus on jo käytössä toisella tilillä.'
+    email_taken: 'Tilillä on jo tämä osoite.'
+    username_taken: 'Tilillä on jo tämä käyttäjänimi.'
     username_pattern: '3–30 kirjainta, numeroa, viivaa tai alaviivaa.'
     refused:
-      role_not_assignable: 'Tällä tilillä on rooli, jota et voi hallita.'
-      email_domain_not_allowed: 'Yksi sen rooleista vaatii toisen domainin osoitteen.'
-      target_out_of_scope: 'Tätä tiliä et voi hallita.'
+      role_not_assignable: 'Tällä tilillä on rooli, jota et voi hallinnoida.'
+      email_domain_not_allowed: 'Jokin sen rooleista vaatii toisen alan osoitteen.'
+      target_out_of_scope: 'Tämä tili ei ole sinun hallittavaksesi.'
   success:
     message: 'Tili tallennettu.'
 
@@ -336,15 +336,15 @@ ru:
   action:
     submit: Сохранить
   error:
-    email_taken: 'Этот адрес уже занят.'
-    username_taken: 'Этот имя пользователя уже занято.'
-    username_pattern: 'От 3 до 30 букв, цифр, дефисов или подчеркиваний.'
+    email_taken: 'На этот адрес уже зарегистрирован аккаунт.'
+    username_taken: 'На этот имя пользователя уже зарегистрирован аккаунт.'
+    username_pattern: 'От 3 до 30 букв, цифр, дефисов или символов подчеркивания.'
     refused:
-      role_not_assignable: 'У этой учетной записи есть роль, которую вы не можете администрировать.'
-      email_domain_not_allowed: 'Одна из ролей требует адрес другой доменной зоны.'
-      target_out_of_scope: 'Эта учетная запись не ваша для администрирования.'
+      role_not_assignable: 'У этого аккаунта есть роль, которую вы не можете администрировать.'
+      email_domain_not_allowed: 'Одна из его ролей требует адрес из другого домена.'
+      target_out_of_scope: 'Этот аккаунт не ваш для администрирования.'
   success:
-    message: 'Учетная запись сохранена.'
+    message: 'Аккаунт зарегистрирован.'
 
 pl:
   field:
@@ -359,9 +359,9 @@ pl:
   action:
     submit: Zapisz
   error:
-    email_taken: 'To konto już posiada ten adres.'
-    username_taken: 'To konto już posiada tę nazwę użytkownika.'
-    username_pattern: '3 do 30 liter, cyfr, myślników lub podkreśleń.'
+    email_taken: 'Konto już posiada ten adres.'
+    username_taken: 'Konto już posiada tę nazwę użytkownika.'
+    username_pattern: '3 do 30 liter, cyfr, myślników lub podkreślników.'
     refused:
       role_not_assignable: 'To konto ma rolę, którą nie możesz zarządzać.'
       email_domain_not_allowed: 'Jedna z jego ról wymaga adresu z innej domeny.'
@@ -382,9 +382,9 @@ es:
   action:
     submit: Guardar
   error:
-    email_taken: 'Una cuenta ya tiene esta dirección.'
-    username_taken: 'Una cuenta ya tiene este nombre de usuario.'
-    username_pattern: 'De 3 a 30 letras, dígitos, guiones o guiones bajos.'
+    email_taken: 'Ya existe una cuenta con esta dirección.'
+    username_taken: 'Ya existe una cuenta con este nombre de usuario.'
+    username_pattern: 'De 3 a 30 letras, números, guiones o guiones bajos.'
     refused:
       role_not_assignable: 'Esta cuenta tiene un rol que no puedes administrar.'
       email_domain_not_allowed: 'Uno de sus roles requiere una dirección de otro dominio.'
@@ -397,7 +397,7 @@ it:
     email:
       label: Email
     username:
-      label: Username
+      label: 'Nome utente'
     first_name:
       label: Nome
     last_name:
@@ -406,14 +406,14 @@ it:
     submit: Salva
   error:
     email_taken: 'Un account possiede già questo indirizzo.'
-    username_taken: 'Un account possiede già questo username.'
+    username_taken: 'Un account possiede già questo nome utente.'
     username_pattern: 'Da 3 a 30 lettere, numeri, trattini o underscore.'
     refused:
       role_not_assignable: 'Questo account ha un ruolo che non puoi gestire.'
       email_domain_not_allowed: 'Uno dei suoi ruoli richiede un indirizzo di un altro dominio.'
       target_out_of_scope: 'Questo account non è tuo da gestire.'
   success:
-    message: 'Account salvato.'
+    message: 'Account registrato.'
 
 pt_BR:
   field:
@@ -422,21 +422,21 @@ pt_BR:
     username:
       label: 'Nome de usuário'
     first_name:
-      label: 'Primeiro nome'
+      label: Nome
     last_name:
       label: Sobrenome
   action:
     submit: Salvar
   error:
-    email_taken: 'Já existe uma conta com este endereço.'
+    email_taken: 'Já existe uma conta com este endereço de e-mail.'
     username_taken: 'Já existe uma conta com este nome de usuário.'
-    username_pattern: '3 a 30 letras, dígitos, traços ou sublinhados.'
+    username_pattern: '3 a 30 letras, números, traços ou underscores.'
     refused:
-      role_not_assignable: 'Esta conta possui uma função que você não pode administrar.'
-      email_domain_not_allowed: 'Uma de suas funções exige um endereço de outro domínio.'
+      role_not_assignable: 'Esta conta tem um papel que você não pode administrar.'
+      email_domain_not_allowed: 'Um de seus papéis requer um endereço de outro domínio.'
       target_out_of_scope: 'Esta conta não é sua para administrar.'
   success:
-    message: 'Conta salva.'
+    message: 'Conta registrada.'
 
 tr:
   field:
@@ -445,19 +445,19 @@ tr:
     username:
       label: 'Kullanıcı adı'
     first_name:
-      label: Ad
+      label: İsim
     last_name:
-      label: Soyad
+      label: Soyisim
   action:
     submit: Kaydet
   error:
-    email_taken: 'Bu adres zaten bir hesaba ait.'
-    username_taken: 'Bu kullanıcı adı zaten bir hesaba ait.'
-    username_pattern: '3 ile 30 arası harf, rakam, tire veya alt çizgi.'
+    email_taken: 'Bu adrese sahip bir hesap zaten var.'
+    username_taken: 'Bu kullanıcı adına sahip bir hesap zaten var.'
+    username_pattern: '3 ile 30 karakter arasında harf, rakam, tire veya alt çizgi.'
     refused:
-      role_not_assignable: 'Bu hesap, sizin yönetmeniz için uygun olmayan bir role sahip.'
-      email_domain_not_allowed: 'Rollerinden biri başka bir alan adında bir adres talep ediyor.'
-      target_out_of_scope: 'Bu hesabı yönetmek sizin için uygun değil.'
+      role_not_assignable: 'Bu hesabın yönetemeyeceğiniz bir rolü var.'
+      email_domain_not_allowed: 'Bu rollerden biri başka bir alan adına ait bir adres gerektiriyor.'
+      target_out_of_scope: 'Bu hesap sizin yönetiminizde değil.'
   success:
     message: 'Hesap kaydedildi.'
 
@@ -474,13 +474,13 @@ vi:
   action:
     submit: Lưu
   error:
-    email_taken: 'Một tài khoản đã giữ địa chỉ này.'
-    username_taken: 'Một tài khoản đã giữ tên đăng nhập này.'
-    username_pattern: '3 đến 30 ký tự, chữ số, dấu gạch ngang hoặc gạch dưới.'
+    email_taken: 'Một tài khoản đã có địa chỉ này.'
+    username_taken: 'Một tài khoản đã có tên đăng nhập này.'
+    username_pattern: '3 đến 30 ký tự, số, dấu gạch ngang hoặc gạch dưới.'
     refused:
-      role_not_assignable: 'Tài khoản này có một vai trò mà bạn không được quản lý.'
-      email_domain_not_allowed: 'Một trong những vai trò của nó yêu cầu địa chỉ của miền khác.'
-      target_out_of_scope: 'Tài khoản này không phải của bạn để quản lý.'
+      role_not_assignable: 'Tài khoản này có một vai trò mà bạn không thể quản lý.'
+      email_domain_not_allowed: 'Một trong những vai trò của nó yêu cầu một địa chỉ từ miền khác.'
+      target_out_of_scope: 'Tài khoản này không phải là của bạn để quản lý.'
   success:
     message: 'Tài khoản đã được lưu.'
 
@@ -497,15 +497,15 @@ id:
   action:
     submit: Simpan
   error:
-    email_taken: 'Akun sudah memiliki alamat ini.'
-    username_taken: 'Akun sudah memiliki nama pengguna ini.'
-    username_pattern: '3 sampai 30 huruf, angka, tanda hubung, atau garis bawah.'
+    email_taken: 'Sebuah akun sudah menggunakan alamat ini.'
+    username_taken: 'Sebuah akun sudah menggunakan nama pengguna ini.'
+    username_pattern: '3 hingga 30 huruf, angka, tanda hubung, atau garis bawah.'
     refused:
-      role_not_assignable: 'Akun ini memiliki peran yang bukan milikmu untuk dikelola.'
-      email_domain_not_allowed: 'Salah satu perannya meminta alamat dari domain lain.'
-      target_out_of_scope: 'Akun ini bukan milikmu untuk dikelola.'
+      role_not_assignable: 'Akun ini memiliki peran yang tidak dapat Anda kelola.'
+      email_domain_not_allowed: 'Salah satu perannya memerlukan alamat dari domain lain.'
+      target_out_of_scope: 'Akun ini bukan milik Anda untuk dikelola.'
   success:
-    message: 'Akun disimpan.'
+    message: 'Akun berhasil disimpan.'
 
 nl:
   field:
@@ -520,12 +520,12 @@ nl:
   action:
     submit: Opslaan
   error:
-    email_taken: 'Er is al een account dat dit adres gebruikt.'
-    username_taken: 'Er is al een account dat deze gebruikersnaam gebruikt.'
+    email_taken: 'Er bestaat al een account met dit e-mailadres.'
+    username_taken: 'Er bestaat al een account met deze gebruikersnaam.'
     username_pattern: '3 tot 30 letters, cijfers, streepjes of underscores.'
     refused:
       role_not_assignable: 'Dit account heeft een rol die je niet kunt beheren.'
-      email_domain_not_allowed: 'Een van zijn rollen vraagt om een adres van een ander domein.'
-      target_out_of_scope: 'Dit account is niet jouw om te beheren.'
+      email_domain_not_allowed: 'Een van deze rollen vereist een adres van een ander domein.'
+      target_out_of_scope: 'Dit account is niet van jou om te beheren.'
   success:
     message: 'Account opgeslagen.'

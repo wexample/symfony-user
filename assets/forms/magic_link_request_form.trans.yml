@@ -12,57 +12,57 @@ en:
     message: If this account exists, a sign-in link has been sent to its email address.
 
 ar:
-  description: 'استلم رابطًا عبر البريد الإلكتروني يتيح لك تسجيل الدخول بدون كلمة مرور.'
+  description: 'استلم رابطًا عبر البريد الإلكتروني يمكنك من تسجيل الدخول دون كلمة مرور.'
   field:
     identifier:
       label: 'البريد الإلكتروني أو اسم المستخدم'
   action:
     submit: 'أرسل لي رابطًا'
   success:
-    message: 'إذا كان هذا الحساب موجودًا، فقد تم إرسال رابط تسجيل الدخول إلى عنوان بريده الإلكتروني.'
+    message: 'إذا كان هذا الحساب موجودًا، تم إرسال رابط تسجيل الدخول إلى عنوان بريده الإلكتروني.'
 
 bn:
-  description: 'একটি লিঙ্ক ইমেইলে গ্রহণ করুন যা আপনাকে পাসওয়ার্ড ছাড়াই সাইন ইন করতে দেয়।'
+  description: 'ইমেইলে একটি লিঙ্ক পান যা আপনাকে পাসওয়ার্ড ছাড়াই সংযুক্ত করে।'
   field:
     identifier:
       label: 'ইমেইল বা ব্যবহারকারীর নাম'
   action:
-    submit: 'আমাকে একটি লিঙ্ক পাঠান'
+    submit: 'আমার জন্য একটি লিঙ্ক পাঠান'
   success:
-    message: 'যদি এই অ্যাকাউন্টটি বিদ্যমান থাকে, তবে একটি সাইন-ইন লিঙ্ক এর ইমেইল ঠিকানায় পাঠানো হয়েছে।'
+    message: 'যদি এই অ্যাকাউন্টটি বিদ্যমান থাকে, তাহলে একটি লগইন লিঙ্ক তার ইমেইল ঠিকানায় পাঠানো হয়েছে।'
 
 de:
-  description: 'Erhalten Sie einen Link per E-Mail, der Sie ohne Passwort anmeldet.'
+  description: 'Erhalten Sie per E-Mail einen Link, der Sie ohne Passwort anmeldet.'
   field:
     identifier:
       label: 'E-Mail oder Benutzername'
   action:
-    submit: 'Senden Sie mir einen Link'
+    submit: 'Mir einen Link senden'
   success:
     message: 'Wenn dieses Konto existiert, wurde ein Anmeldelink an die E-Mail-Adresse gesendet.'
 
 es:
-  description: 'Recibe un enlace por correo electrónico que te inicia sesión sin necesidad de contraseña.'
+  description: 'Recibe por email un enlace que te conecta sin contraseña.'
   field:
     identifier:
       label: 'Correo electrónico o nombre de usuario'
   action:
-    submit: 'Envíame un enlace'
+    submit: 'Enviarme un enlace'
   success:
-    message: 'Si esta cuenta existe, se ha enviado un enlace de inicio de sesión a su dirección de correo electrónico.'
+    message: 'Si esta cuenta existe, se ha enviado un enlace de conexión a su dirección de correo electrónico.'
 
 fa:
-  description: 'یک لینک از طریق ایمیل دریافت کنید که بدون نیاز به رمز عبور شما را وارد می‌کند.'
+  description: 'یک لینک برای ورود بدون رمز عبور به شما از طریق ایمیل ارسال خواهد شد.'
   field:
     identifier:
       label: 'ایمیل یا نام کاربری'
   action:
-    submit: 'برای من لینک ارسال کن'
+    submit: 'برای من یک لینک ارسال کن'
   success:
-    message: 'اگر این حساب وجود داشته باشد، یک لینک ورود به ایمیل آن ارسال شده است.'
+    message: 'اگر این حساب وجود داشته باشد، یک لینک ورود به آدرس ایمیل او ارسال شده است.'
 
 fi:
-  description: 'Saat sähköpostitse linkin, joka kirjautuu sisään ilman salasanaa.'
+  description: 'Saat sähköpostitse linkin, joka yhdistää sinut ilman salasanaa.'
   field:
     identifier:
       label: 'Sähköposti tai käyttäjätunnus'
@@ -85,27 +85,27 @@ fr:
     message: Si ce compte existe, un lien de connexion a été envoyé à son adresse email.
 
 he:
-  description: 'קבל קישור בדוא"ל שמכניס אותך ללא סיסמה.'
+  description: 'קבלו בדוא"ל קישור שמחבר אתכם ללא סיסמה.'
   field:
     identifier:
       label: 'דוא"ל או שם משתמש'
   action:
     submit: 'שלח לי קישור'
   success:
-    message: 'אם החשבון הזה קיים, קישור כניסה נשלח לכתובת הדוא"ל שלו.'
+    message: 'אם החשבון הזה קיים, קישור להתחברות נשלח לכתובת הדוא"ל שלו.'
 
 hi:
-  description: 'ईमेल द्वारा एक लिंक प्राप्त करें जो आपको पासवर्ड के बिना साइन इन करता है।'
+  description: 'ईमेल द्वारा एक लिंक प्राप्त करें जो आपको बिना पासवर्ड के कनेक्ट करता है।'
   field:
     identifier:
       label: 'ईमेल या उपयोगकर्ता नाम'
   action:
     submit: 'मुझे एक लिंक भेजें'
   success:
-    message: 'यदि यह खाता अस्तित्व में है, तो साइन-इन लिंक इसके ईमेल पते पर भेजा गया है।'
+    message: 'यदि यह खाता मौजूद है, तो एक लॉगिन लिंक उसके ईमेल पते पर भेजा गया है।'
 
 id:
-  description: 'Terima tautan melalui email yang memungkinkan Anda masuk tanpa kata sandi.'
+  description: 'Terima tautan yang menghubungkan Anda tanpa kata sandi melalui email.'
   field:
     identifier:
       label: 'Email atau nama pengguna'
@@ -115,34 +115,34 @@ id:
     message: 'Jika akun ini ada, tautan masuk telah dikirim ke alamat emailnya.'
 
 it:
-  description: 'Ricevi un link via email che ti permette di accedere senza password.'
+  description: 'Ricevi un link via email che ti connette senza password.'
   field:
     identifier:
       label: 'Email o nome utente'
   action:
     submit: 'Inviami un link'
   success:
-    message: "Se questo account esiste, un link per l'accesso è stato inviato al suo indirizzo email."
+    message: 'Se questo account esiste, un link di accesso è stato inviato al suo indirizzo email.'
 
 ja:
-  description: パスワードなしでサインインできるリンクをメールで受け取ります。
+  description: パスワードなしでログインできるリンクをメールで受け取ります。
   field:
     identifier:
       label: メールアドレスまたはユーザー名
   action:
     submit: リンクを送信
   success:
-    message: このアカウントが存在する場合、サインインリンクがそのメールアドレスに送信されました。
+    message: このアカウントが存在する場合、ログインリンクがそのメールアドレスに送信されました。
 
 ko:
-  description: '비밀번호 없이 로그인할 수 있는 링크를 이메일로 받으세요.'
+  description: '이메일로 비밀번호 없이 연결할 수 있는 링크를 받으세요.'
   field:
     identifier:
       label: '이메일 또는 사용자 이름'
   action:
     submit: '링크 보내기'
   success:
-    message: '이 계정이 존재한다면, 로그인 링크가 해당 이메일 주소로 전송되었습니다.'
+    message: '이 계정이 존재한다면, 연결 링크가 해당 이메일 주소로 전송되었습니다.'
 
 nl:
   description: 'Ontvang een link per e-mail waarmee je je zonder wachtwoord kunt aanmelden.'
@@ -152,10 +152,10 @@ nl:
   action:
     submit: 'Stuur me een link'
   success:
-    message: 'Als dit account bestaat, is er een aanmeldlink naar het e-mailadres verzonden.'
+    message: 'Als dit account bestaat, is er een inloglink naar het e-mailadres gestuurd.'
 
 pl:
-  description: 'Otrzymaj link na email, który zaloguje Cię bez hasła.'
+  description: 'Otrzymaj link do logowania bez hasła na swój email.'
   field:
     identifier:
       label: 'Email lub nazwa użytkownika'
@@ -165,57 +165,57 @@ pl:
     message: 'Jeśli to konto istnieje, link do logowania został wysłany na jego adres email.'
 
 pt_BR:
-  description: 'Receba um link por email que faz login sem precisar de senha.'
+  description: 'Receba por email um link que o conecta sem senha.'
   field:
     identifier:
       label: 'Email ou nome de usuário'
   action:
-    submit: 'Envie-me um link'
+    submit: 'Me enviar um link'
   success:
-    message: 'Se esta conta existir, um link de login foi enviado para o endereço de email correspondente.'
+    message: 'Se esta conta existir, um link de conexão foi enviado para seu endereço de email.'
 
 ru:
-  description: 'Получите ссылку на электронную почту, которая позволит вам войти без пароля.'
+  description: 'Получите по электронной почте ссылку для входа без пароля.'
   field:
     identifier:
       label: 'Электронная почта или имя пользователя'
   action:
-    submit: 'Отправьте мне ссылку'
+    submit: 'Отправить мне ссылку'
   success:
-    message: 'Если эта учетная запись существует, на ее адрес электронной почты отправлена ссылка для входа.'
+    message: 'Если этот аккаунт существует, ссылка для входа была отправлена на его адрес электронной почты.'
 
 th:
-  description: รับลิงก์ทางอีเมลที่ช่วยให้คุณเข้าสู่ระบบโดยไม่ต้องใช้รหัสผ่าน
+  description: รับลิงก์ที่เชื่อมต่อคุณโดยไม่ต้องใช้รหัสผ่านทางอีเมล
   field:
     identifier:
-      label: อีเมลหรือชื่อผู้ใช้
+      label: อีเมลหรืชื่อผู้ใช้
   action:
     submit: ส่งลิงก์ให้ฉัน
   success:
-    message: 'หากบัญชีนี้มีอยู่ ลิงก์เข้าสู่ระบบได้ถูกส่งไปยังที่อยู่อีเมลของบัญชีแล้ว'
+    message: 'หากบัญชีนี้มีอยู่ ลิงก์สำหรับเข้าสู่ระบบจะถูกส่งไปยังที่อยู่อีเมลของเขา.'
 
 tr:
-  description: 'Şifresiz giriş yapmanızı sağlayan bir bağlantıyı e-posta ile alın.'
+  description: 'E-posta ile şifresiz bağlantı alacaksınız.'
   field:
     identifier:
       label: 'E-posta veya kullanıcı adı'
   action:
     submit: 'Bana bir bağlantı gönder'
   success:
-    message: 'Eğer bu hesap varsa, giriş bağlantısı e-posta adresine gönderilmiştir.'
+    message: 'Bu hesap varsa, bağlantı bağlantısı e-posta adresine gönderildi.'
 
 ur:
-  description: 'ای میل کے ذریعے ایک لنک موصول کریں جو آپ کو بغیر پاس ورڈ کے سائن ان کرتا ہے۔'
+  description: 'آپ کو ایک لنک ای میل کیا جائے گا جو آپ کو بغیر پاس ورڈ کے منسلک کرے گا۔'
   field:
     identifier:
-      label: 'ای میل یا صارف نام'
+      label: 'ای میل یا صارف کا نام'
   action:
-    submit: 'مجھے لنک بھیجیں'
+    submit: 'مجھے ایک لنک بھیجیں'
   success:
-    message: 'اگر یہ اکاؤنٹ موجود ہے، تو اس کی ای میل ایڈریس پر سائن ان لنک بھیج دیا گیا ہے۔'
+    message: 'اگر یہ اکاؤنٹ موجود ہے تو ایک لاگ ان لنک اس کے ای میل پتے پر بھیجا گیا ہے۔'
 
 vi:
-  description: 'Nhận liên kết qua email để đăng nhập mà không cần mật khẩu.'
+  description: 'Nhận một liên kết qua email cho phép bạn đăng nhập mà không cần mật khẩu.'
   field:
     identifier:
       label: 'Email hoặc tên người dùng'
@@ -225,11 +225,11 @@ vi:
     message: 'Nếu tài khoản này tồn tại, một liên kết đăng nhập đã được gửi đến địa chỉ email của nó.'
 
 zh:
-  description: 通过电子邮件接收一个链接，无需密码即可登录。
+  description: 请通过电子邮件接收一个无需密码即可登录的链接。
   field:
     identifier:
       label: 电子邮件或用户名
   action:
-    submit: 给我发送链接
+    submit: 发送链接给我
   success:
     message: 如果该账户存在，登录链接已发送至其电子邮件地址。

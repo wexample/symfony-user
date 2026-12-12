@@ -12,54 +12,54 @@ en:
 ar:
   field:
     code:
-      label: 'الكود المعروض من قبل التطبيق'
+      label: 'رمز يظهره التطبيق'
   action:
-    submit: 'شغّل التطبيق'
+    submit: 'تفعيل التطبيق'
   error:
-    invalid: 'رمز غير صحيح.'
+    invalid: 'رمز خاطئ.'
 
 bn:
   field:
     code:
-      label: 'অ্যাপ দ্বারা প্রদর্শিত কোড'
+      label: 'অ্যাপ্লিকেশন দ্বারা প্রদর্শিত কোড'
   action:
-    submit: 'অ্যাপটি চালু করুন'
+    submit: 'অ্যাপ্লিকেশন সক্রিয় করুন'
   error:
-    invalid: 'অবৈধ কোড।'
+    invalid: 'ত্রুটিপূর্ণ কোড।'
 
 de:
   field:
     code:
-      label: 'Vom App angezeigter Code'
+      label: 'Von der Anwendung angezeigter Code'
   action:
-    submit: 'App einschalten'
+    submit: 'Anwendung aktivieren'
   error:
-    invalid: 'Falscher Code.'
+    invalid: 'Ungültiger Code.'
 
 es:
   field:
     code:
       label: 'Código mostrado por la aplicación'
   action:
-    submit: 'Enciende la aplicación'
+    submit: 'Activar la aplicación'
   error:
     invalid: 'Código incorrecto.'
 
 fa:
   field:
     code:
-      label: 'کدی که توسط اپ نمایش داده می‌شود'
+      label: 'کدی که توسط برنامه نمایش داده می‌شود'
   action:
-    submit: 'اپ را روشن کن'
+    submit: 'برنامه را فعال کنید'
   error:
-    invalid: 'کد اشتباه است.'
+    invalid: 'کد نامعتبر است.'
 
 fi:
   field:
     code:
       label: 'Sovelluksen näyttämä koodi'
   action:
-    submit: 'Käynnistä sovellus'
+    submit: 'Ota sovellus käyttöön'
   error:
     invalid: 'Virheellinen koodi.'
 
@@ -77,18 +77,18 @@ fr:
 he:
   field:
     code:
-      label: 'קוד שמוצג על ידי האפליקציה'
+      label: 'קוד המוצג על ידי האפליקציה'
   action:
     submit: 'הפעל את האפליקציה'
   error:
-    invalid: 'קוד שגוי.'
+    invalid: 'קוד לא נכון.'
 
 hi:
   field:
     code:
-      label: 'ऐप द्वारा दिखाया गया कोड'
+      label: 'ऐप द्वारा प्रदर्शित कोड'
   action:
-    submit: 'ऐप चालू करें'
+    submit: 'ऐप सक्रिय करें'
   error:
     invalid: 'गलत कोड।'
 
@@ -97,52 +97,52 @@ id:
     code:
       label: 'Kode yang ditampilkan oleh aplikasi'
   action:
-    submit: 'Nyalakan aplikasi'
+    submit: 'Aktifkan aplikasi'
   error:
     invalid: 'Kode salah.'
 
 it:
   field:
     code:
-      label: "Codice mostrato dall'app"
+      label: "Codice mostrato dall'applicazione"
   action:
-    submit: "Accendi l'app"
+    submit: "Attiva l'applicazione"
   error:
-    invalid: 'Codice errato.'
+    invalid: 'Codice non corretto.'
 
 ja:
   field:
     code:
-      label: アプリに表示されるコード
+      label: アプリケーションによって表示されるコード
   action:
-    submit: アプリを起動する
+    submit: アプリケーションを有効にする
   error:
-    invalid: 不正なコードです。
+    invalid: 無効なコードです。
 
 ko:
   field:
     code:
-      label: '앱에서 표시된 코드'
+      label: '애플리케이션에서 표시된 코드'
   action:
-    submit: '앱 켜기'
+    submit: '애플리케이션 활성화'
   error:
     invalid: '잘못된 코드입니다.'
 
 nl:
   field:
     code:
-      label: 'Code weergegeven door de app'
+      label: 'Code weergegeven door de applicatie'
   action:
-    submit: 'Zet de app aan'
+    submit: 'Activeer de applicatie'
   error:
-    invalid: 'Ongeldige code.'
+    invalid: 'Onjuiste code.'
 
 pl:
   field:
     code:
       label: 'Kod wyświetlany przez aplikację'
   action:
-    submit: 'Włącz aplikację'
+    submit: 'Aktywuj aplikację'
   error:
     invalid: 'Nieprawidłowy kod.'
 
@@ -160,51 +160,51 @@ ru:
     code:
       label: 'Код, отображаемый приложением'
   action:
-    submit: 'Включить приложение'
+    submit: 'Активировать приложение'
   error:
     invalid: 'Неверный код.'
 
 th:
   field:
     code:
-      label: รหัสที่แสดงโดยแอป
+      label: รหัสที่แสดงโดยแอปพลิเคชัน
   action:
-    submit: เปิดแอป
+    submit: เปิดใช้งานแอปพลิเคชัน
   error:
     invalid: รหัสไม่ถูกต้อง.
 
 tr:
   field:
     code:
-      label: 'Uygulamanın gösterdiği kod'
+      label: 'Uygulama tarafından gösterilen kod'
   action:
-    submit: 'Uygulamayı aç'
+    submit: 'Uygulamayı Aktifleştir'
   error:
     invalid: 'Geçersiz kod.'
 
 ur:
   field:
     code:
-      label: 'ایپ کی طرف سے دکھایا گیا کوڈ'
+      label: 'ایپلیکیشن کے ذریعہ دکھایا گیا کوڈ'
   action:
-    submit: 'ایپ کو آن کریں'
+    submit: 'ایپلیکیشن کو فعال کریں'
   error:
     invalid: 'غلط کوڈ.'
 
 vi:
   field:
     code:
-      label: 'Mã được hiển thị bởi ứng dụng'
+      label: 'Mã hiển thị bởi ứng dụng'
   action:
-    submit: 'Bật ứng dụng'
+    submit: 'Kích hoạt ứng dụng'
   error:
-    invalid: 'Mã không đúng.'
+    invalid: 'Mã không hợp lệ.'
 
 zh:
   field:
     code:
       label: 应用程序显示的代码
   action:
-    submit: 开启应用程序
+    submit: 激活应用程序
   error:
-    invalid: 错误的代码。
+    invalid: 代码不正确。

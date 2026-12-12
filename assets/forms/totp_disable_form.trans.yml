@@ -15,29 +15,29 @@ ar:
     current_password:
       label: 'كلمة المرور الحالية'
   action:
-    submit: 'إيقاف التطبيق'
+    submit: 'تعطيل التطبيق'
   error:
-    required: 'دورك يتطلب تطبيق مصادقة: لا يمكن إيقاف تشغيله.'
+    required: 'دورك يتطلب وجود تطبيق مصادقة: لا يمكن تعطيله.'
     current_password: 'كلمة المرور الحالية غير صحيحة.'
 
 bn:
   field:
     current_password:
-      label: 'বর্তমান পাসওয়ার্ড'
+      label: 'বর্তমান পাসওয়ার্ড'
   action:
-    submit: 'অ্যাপটি বন্ধ করুন'
+    submit: 'অ্যাপ্লিকেশন নিষ্ক্রিয় করুন'
   error:
-    required: 'আপনার ভূমিকায় একটি প্রমাণীকরণ অ্যাপ প্রয়োজন: এটি বন্ধ করা যাবে না.'
-    current_password: 'বর্তমান পাসওয়ার্ডটি ভুল।'
+    required: 'আপনার ভূমিকায় একটি প্রমাণীকরণ অ্যাপ্লিকেশন প্রয়োজন: এটি নিষ্ক্রিয় করা যাবে না।'
+    current_password: 'বর্তমান পাসওয়ার্ড ভুল।'
 
 de:
   field:
     current_password:
       label: 'Aktuelles Passwort'
   action:
-    submit: 'App ausschalten'
+    submit: 'Anwendung deaktivieren'
   error:
-    required: 'Ihre Rolle erfordert eine Authentifizierungs-App: Sie kann nicht deaktiviert werden.'
+    required: 'Ihre Rolle erfordert eine Authentifizierungsanwendung: Sie kann nicht deaktiviert werden.'
     current_password: 'Das aktuelle Passwort ist falsch.'
 
 es:
@@ -45,7 +45,7 @@ es:
     current_password:
       label: 'Contraseña actual'
   action:
-    submit: 'Apagar la aplicación'
+    submit: 'Desactivar la aplicación'
   error:
     required: 'Tu rol requiere una aplicación de autenticación: no se puede desactivar.'
     current_password: 'La contraseña actual es incorrecta.'
@@ -55,20 +55,20 @@ fa:
     current_password:
       label: 'رمز عبور فعلی'
   action:
-    submit: 'برنامه را خاموش کنید'
+    submit: 'غیرفعال کردن برنامه'
   error:
-    required: 'نقش شما به یک برنامه تأیید هویت نیاز دارد: این قابلیت را نمی‌توان غیرفعال کرد.'
-    current_password: 'رمز عبور فعلی اشتباه است.'
+    required: 'نقش شما نیاز به یک برنامه احراز هویت دارد: این برنامه نمی‌تواند غیرفعال شود.'
+    current_password: 'رمز عبور فعلی نادرست است.'
 
 fi:
   field:
     current_password:
       label: 'Nykyinen salasana'
   action:
-    submit: 'Sulje sovellus'
+    submit: 'Poista sovellus käytöstä'
   error:
-    required: 'Roolisi vaatii todennusohjelman: sitä ei voi kytkeä pois päältä.'
-    current_password: 'Nykyinen salasana on väärin.'
+    required: 'Roolisi edellyttää todentamisohjelmaa: sitä ei voida poistaa käytöstä.'
+    current_password: 'Nykyinen salasana on virheellinen.'
 
 fr:
   field:
@@ -85,21 +85,21 @@ fr:
 he:
   field:
     current_password:
-      label: 'סיסמא נוכחית'
+      label: 'סיסמת כניסה נוכחית'
   action:
     submit: 'כבה את האפליקציה'
   error:
-    required: 'תפקידך דורש אפליקציית אימות: לא ניתן לכבות אותה.'
-    current_password: 'הסיסמא הנוכחית שגויה.'
+    required: 'התפקיד שלך מחייב אפליקציית אימות: היא לא יכולה להיות כבויה.'
+    current_password: 'סיסמת הכניסה הנוכחית שגויה.'
 
 hi:
   field:
     current_password:
       label: 'वर्तमान पासवर्ड'
   action:
-    submit: 'ऐप बंद करें'
+    submit: 'ऐप को निष्क्रिय करें'
   error:
-    required: 'आपकी भूमिका के लिए एक ऑथेंटिकेटर ऐप की आवश्यकता है: इसे बंद नहीं किया जा सकता।'
+    required: 'आपकी भूमिका एक प्रमाणीकरण ऐप को अनिवार्य करती है: इसे निष्क्रिय नहीं किया जा सकता।'
     current_password: 'वर्तमान पासवर्ड गलत है।'
 
 id:
@@ -107,9 +107,9 @@ id:
     current_password:
       label: 'Kata sandi saat ini'
   action:
-    submit: 'Matikan aplikasi'
+    submit: 'Nonaktifkan aplikasi'
   error:
-    required: 'Peran Anda memerlukan aplikasi autentikator: ini tidak dapat dimatikan.'
+    required: 'Peran Anda memerlukan aplikasi autentikasi: aplikasi ini tidak dapat dinonaktifkan.'
     current_password: 'Kata sandi saat ini salah.'
 
 it:
@@ -117,59 +117,59 @@ it:
     current_password:
       label: 'Password attuale'
   action:
-    submit: "Spegni l'app"
+    submit: "Disattiva l'applicazione"
   error:
-    required: "Il tuo ruolo richiede un'app di autenticazione: non può essere disattivata."
-    current_password: 'La password attuale è errata.'
+    required: "Il tuo ruolo richiede un'applicazione di autenticazione: non può essere disattivata."
+    current_password: 'La password attuale non è corretta.'
 
 ja:
   field:
     current_password:
       label: 現在のパスワード
   action:
-    submit: アプリを終了する
+    submit: アプリケーションを無効にする
   error:
-    required: あなたの役割には認証アプリが必要です：無効にすることはできません。
-    current_password: 現在のパスワードが間違っています。
+    required: あなたの役割には認証アプリケーションが必要です：無効にすることはできません。
+    current_password: 現在のパスワードが正しくありません。
 
 ko:
   field:
     current_password:
       label: '현재 비밀번호'
   action:
-    submit: '앱 종료'
+    submit: '애플리케이션 비활성화'
   error:
-    required: '귀하의 역할에는 인증기 앱이 필요합니다: 이를 끌 수 없습니다.'
-    current_password: '현재 비밀번호가 잘못되었습니다.'
+    required: '귀하의 역할은 인증 애플리케이션을 요구합니다: 비활성화할 수 없습니다.'
+    current_password: '현재 비밀번호가 올바르지 않습니다.'
 
 nl:
   field:
     current_password:
       label: 'Huidig wachtwoord'
   action:
-    submit: 'Zet de app uit'
+    submit: 'Deactiveer de applicatie'
   error:
-    required: 'Je rol vereist een authenticator-app: deze kan niet worden uitgeschakeld.'
+    required: 'Uw rol vereist een authenticatie-app: deze kan niet worden gedeactiveerd.'
     current_password: 'Het huidige wachtwoord is onjuist.'
 
 pl:
   field:
     current_password:
-      label: 'Aktualne hasło'
+      label: 'Bieżące hasło'
   action:
-    submit: 'Wyłącz aplikację'
+    submit: 'Dezaktywuj aplikację'
   error:
-    required: 'Twoja rola wymaga aplikacji autoryzacyjnej: nie można jej wyłączyć.'
-    current_password: 'Aktualne hasło jest błędne.'
+    required: 'Twoja rola wymaga aplikacji uwierzytelniającej: nie można jej dezaktywować.'
+    current_password: 'Bieżące hasło jest nieprawidłowe.'
 
 pt_BR:
   field:
     current_password:
       label: 'Senha atual'
   action:
-    submit: 'Desligar o aplicativo'
+    submit: 'Desativar o aplicativo'
   error:
-    required: 'Sua função requer um aplicativo autenticador: não pode ser desativada.'
+    required: 'Seu papel exige um aplicativo de autenticação: ele não pode ser desativado.'
     current_password: 'A senha atual está incorreta.'
 
 ru:
@@ -177,9 +177,9 @@ ru:
     current_password:
       label: 'Текущий пароль'
   action:
-    submit: 'Выключить приложение'
+    submit: 'Отключить приложение'
   error:
-    required: 'Ваша роль требует приложения аутентификации: его нельзя отключить.'
+    required: 'Ваша роль требует использования приложения для аутентификации: его нельзя отключить.'
     current_password: 'Текущий пароль неверен.'
 
 th:
@@ -187,9 +187,9 @@ th:
     current_password:
       label: รหัสผ่านปัจจุบัน
   action:
-    submit: ปิดแอป
+    submit: ปิดการใช้งานแอปพลิเคชัน
   error:
-    required: 'บทบาทของคุณต้องการแอปยืนยันตัวตน: ไม่สามารถปิดได้.'
+    required: 'บทบาทของคุณต้องการแอปพลิเคชันการตรวจสอบสิทธิ์: ไม่สามารถปิดการใช้งานได้.'
     current_password: รหัสผ่านปัจจุบันไม่ถูกต้อง.
 
 tr:
@@ -197,37 +197,37 @@ tr:
     current_password:
       label: 'Mevcut şifre'
   action:
-    submit: 'Uygulamayı kapat'
+    submit: 'Uygulamayı devre dışı bırak'
   error:
-    required: 'Rolünüz bir kimlik doğrulama uygulaması gerektiriyor: kapatılamaz.'
-    current_password: 'Mevcut şifre yanlış.'
+    required: 'Rolünüz bir kimlik doğrulama uygulaması gerektiriyor: devre dışı bırakılamaz.'
+    current_password: 'Mevcut şifre hatalı.'
 
 ur:
   field:
     current_password:
       label: 'موجودہ پاس ورڈ'
   action:
-    submit: 'ایپ بند کریں'
+    submit: 'ایپلیکیشن کو غیر فعال کریں'
   error:
-    required: 'آپ کے کردار کے لیے ایک توثیق کرنے والی ایپ کی ضرورت ہے: اسے بند نہیں کیا جا سکتا.'
-    current_password: 'موجودہ پاس ورڈ غلط ہے۔'
+    required: 'آپ کا کردار ایک تصدیقی ایپلیکیشن کا تقاضا کرتا ہے: اسے غیر فعال نہیں کیا جا سکتا۔'
+    current_password: 'موجودہ پاس ورڈ درست نہیں ہے۔'
 
 vi:
   field:
     current_password:
       label: 'Mật khẩu hiện tại'
   action:
-    submit: 'Tắt ứng dụng'
+    submit: 'Vô hiệu hóa ứng dụng'
   error:
-    required: 'Vai trò của bạn yêu cầu một ứng dụng xác thực: không thể tắt.'
-    current_password: 'Mật khẩu hiện tại không đúng.'
+    required: 'Vai trò của bạn yêu cầu một ứng dụng xác thực: nó không thể bị vô hiệu hóa.'
+    current_password: 'Mật khẩu hiện tại không chính xác.'
 
 zh:
   field:
     current_password:
       label: 当前密码
   action:
-    submit: 关闭应用程序
+    submit: 禁用应用程序
   error:
-    required: 您的角色需要身份验证应用程序：无法关闭。
-    current_password: 当前密码错误。
+    required: 您的角色需要身份验证应用程序：无法禁用。
+    current_password: 当前密码不正确。

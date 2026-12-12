@@ -49,417 +49,417 @@ zh:
     email:
       label: 电子邮件
   action:
-    submit: 开通账户
+    submit: 创建账户
   error:
-    email_taken: 该地址已被其他账户占用。
+    email_taken: 该地址已被其他账户使用。
     refused:
-      role_not_assignable: 您无法授予此角色。
-      email_domain_not_allowed: 此角色需要另一个域的地址。
-      exclusive_roles: 这两个角色不能同时拥有。
-      target_out_of_scope: 该账户不属于您管理。
-      self_deactivation: 账户无法自我停用。
+      role_not_assignable: 此角色无法由您分配。
+      email_domain_not_allowed: 此角色要求使用其他域名的地址。
+      exclusive_roles: 这两个角色不能同时存在。
+      target_out_of_scope: 该账户不是您可以管理的。
+      self_deactivation: 账户无法自我禁用。
       self_demotion: 账户无法撤销自己的角色。
-      last_protected_role_holder: 此角色将没有有效持有者。
-      account_inactive: 该账户无法登录，因此不会收到邮件。
+      last_protected_role_holder: 此角色将没有活跃的持有者。
+      account_inactive: 该账户无法登录，未发送任何邮件。
   success:
-    message: 账户已开通。持有人已收到选择密码的邮件。
+    message: 账户创建成功。持有者已收到选择密码的邮件。
 
 ar:
   field:
     email:
       label: 'البريد الإلكتروني'
   action:
-    submit: 'فتح الحساب'
+    submit: 'إنشاء الحساب'
   error:
-    email_taken: 'هناك حساب بالفعل يحمل هذا العنوان.'
+    email_taken: 'يوجد حساب يستخدم هذا البريد الإلكتروني بالفعل.'
     refused:
-      role_not_assignable: 'هذا الدور ليس لك لتمنحه.'
-      email_domain_not_allowed: 'هذا الدور يتطلب عنوانًا من نطاق آخر.'
-      exclusive_roles: 'لا يمكن أن يتم احتفاظ هذين الدورين معًا.'
-      target_out_of_scope: 'هذا الحساب ليس لك لإدارته.'
-      self_deactivation: 'لا يمكن لحساب أن يُ deaktiv نفسه.'
-      self_demotion: 'لا يمكن لحساب أن يسحب دوره الخاص.'
+      role_not_assignable: 'هذا الدور ليس من حقك منحه.'
+      email_domain_not_allowed: 'هذا الدور يتطلب بريدًا من نطاق آخر.'
+      exclusive_roles: 'هذان الدوران لا يمكن أن يجتمعا أبدًا.'
+      target_out_of_scope: 'هذا الحساب ليس من حقك إدارته.'
+      self_deactivation: 'لا يمكن للحساب أن يقوم بإلغاء تفعيله بنفسه.'
+      self_demotion: 'لا يمكن للحساب أن يسحب دوره الخاص.'
       last_protected_role_holder: 'سيبقى هذا الدور بدون حامل نشط.'
-      account_inactive: 'لا يمكن لهذا الحساب تسجيل الدخول، لذا لن يتم إرسال أي بريد.'
+      account_inactive: 'لا يمكن لهذا الحساب تسجيل الدخول، لم يتم إرسال أي بريد له.'
   success:
-    message: 'تم فتح الحساب. تم إرسال بريد إلى حامله لاختيار كلمة مرور.'
+    message: 'تم إنشاء الحساب. وقد تلقى حامله البريد لاختيار كلمة مرور.'
 
 hi:
   field:
     email:
       label: ईमेल
   action:
-    submit: 'खाता खोलें'
+    submit: 'खाता बनाएं'
   error:
-    email_taken: 'इस पते के साथ पहले से एक खाता है।'
+    email_taken: 'इस पते का उपयोग पहले से एक खाता कर चुका है।'
     refused:
-      role_not_assignable: 'यह भूमिका आपको देने के लिए नहीं है।'
-      email_domain_not_allowed: 'इस भूमिका के लिए किसी अन्य डोमेन का पता चाहिए।'
-      exclusive_roles: 'ये दो भूमिकाएँ एक साथ नहीं रखी जाती हैं।'
-      target_out_of_scope: 'यह खाता आपके प्रशासन के लिए नहीं है।'
-      self_deactivation: 'एक खाता अपने आप को निष्क्रिय नहीं कर सकता।'
-      self_demotion: 'एक खाता अपनी भूमिका नहीं ले सकता।'
+      role_not_assignable: 'यह भूमिका आपके द्वारा देने के लिए नहीं है।'
+      email_domain_not_allowed: 'इस भूमिका के लिए एक अलग डोमेन का पता चाहिए।'
+      exclusive_roles: 'ये दो भूमिकाएँ कभी भी एक साथ नहीं जा सकतीं।'
+      target_out_of_scope: 'यह खाता आपके प्रबंधन के लिए नहीं है।'
+      self_deactivation: 'एक खाता स्वयं को निष्क्रिय नहीं कर सकता।'
+      self_demotion: 'एक खाता अपनी भूमिका को स्वयं नहीं हटा सकता।'
       last_protected_role_holder: 'यह भूमिका बिना सक्रिय धारक के रह जाएगी।'
-      account_inactive: 'यह खाता साइन इन नहीं कर सकता, इसलिए इसे कोई मेल नहीं भेजा जाता।'
+      account_inactive: 'यह खाता लॉग इन नहीं कर सकता, इसे कोई मेल नहीं भेजा जा रहा है।'
   success:
-    message: 'खाता खोला गया। इसके धारक को पासवर्ड चुनने के लिए मेल भेजा गया है।'
+    message: 'खाता बन गया। इसके धारक को पासवर्ड चुनने के लिए मेल मिला है।'
 
 he:
   field:
     email:
       label: אימייל
   action:
-    submit: 'פתח את החשבון'
+    submit: 'צור את החשבון'
   error:
-    email_taken: 'כבר קיים חשבון עם כתובת זו.'
+    email_taken: 'חשבונית כבר משתמשת בכתובת זו.'
     refused:
       role_not_assignable: 'תפקיד זה אינו שלך להעניק.'
       email_domain_not_allowed: 'תפקיד זה דורש כתובת מדומיין אחר.'
-      exclusive_roles: 'שני תפקידים אלו לא יכולים להיות מוחזקים יחד.'
-      target_out_of_scope: 'חשבון זה אינו שלך לנהל.'
-      self_deactivation: 'חשבון אינו יכול להשבית את עצמו.'
-      self_demotion: 'חשבון אינו יכול לקחת את התפקיד שלו בעצמו.'
+      exclusive_roles: 'שני התפקידים הללו אינם מתאימים זה לזה.'
+      target_out_of_scope: 'חשבונית זו אינה שלך לנהל.'
+      self_deactivation: 'חשבונית אינה יכולה להפסיק את עצמה.'
+      self_demotion: 'חשבונית אינה יכולה להוריד את תפקידה שלה.'
       last_protected_role_holder: 'תפקיד זה יישאר ללא מחזיק פעיל.'
-      account_inactive: 'חשבון זה אינו יכול להתחבר, ולכן לא נשלח אליו דואר.'
+      account_inactive: 'חשבונית זו אינה יכולה להתחבר, לא נשלח לה מייל.'
   success:
-    message: 'החשבון נפתח. המחזיק קיבל דואר לבחור סיסמה.'
+    message: 'חשבונית נוצרה. המחזיק שלה קיבל את המייל לבחור סיסמה.'
 
 fa:
   field:
     email:
       label: ایمیل
   action:
-    submit: 'حساب را باز کنید'
+    submit: 'حساب کاربری را ایجاد کنید'
   error:
-    email_taken: 'این آدرس قبلاً به یک حساب اختصاص داده شده است.'
+    email_taken: 'یک حساب کاربری از این آدرس استفاده می‌کند.'
     refused:
-      role_not_assignable: 'این نقش به شما تعلق ندارد.'
-      email_domain_not_allowed: 'این نقش به آدرس از دامنه دیگری نیاز دارد.'
-      exclusive_roles: 'این دو نقش هرگز با هم موجود نیستند.'
-      target_out_of_scope: 'این حساب به شما تعلق ندارد.'
+      role_not_assignable: 'این نقش متعلق به شما نیست که بدهید.'
+      email_domain_not_allowed: 'این نقش به آدرس از دامنه دیگر نیاز دارد.'
+      exclusive_roles: 'این دو نقش هرگز با هم نمی‌آیند.'
+      target_out_of_scope: 'این حساب متعلق به شما نیست که مدیریت کنید.'
       self_deactivation: 'یک حساب نمی‌تواند خود را غیرفعال کند.'
-      self_demotion: 'یک حساب نمی‌تواند نقش خود را از خود بگیرد.'
-      last_protected_role_holder: 'این نقش بدون یک دارنده فعال باقی می‌ماند.'
-      account_inactive: 'این حساب نمی‌تواند وارد شود، بنابراین هیچ ایمیلی ارسال نمی‌شود.'
+      self_demotion: 'یک حساب نمی‌تواند نقش خود را حذف کند.'
+      last_protected_role_holder: 'این نقش بدون دارنده فعال باقی می‌ماند.'
+      account_inactive: 'این حساب نمی‌تواند وارد شود، هیچ ایمیلی برای او ارسال نمی‌شود.'
   success:
-    message: 'حساب باز شد. دارنده آن ایمیلی برای انتخاب رمز عبور دریافت کرده است.'
+    message: 'حساب کاربری ایجاد شد. دارنده آن ایمیلی برای انتخاب یک رمز عبور دریافت کرده است.'
 
 ur:
   field:
     email:
       label: 'ای میل'
   action:
-    submit: 'اکاؤنٹ کھولیں'
+    submit: 'اکاؤنٹ بنائیں'
   error:
-    email_taken: 'اس ایڈریس کے ساتھ پہلے ہی ایک اکاؤنٹ موجود ہے۔'
+    email_taken: 'اس ایڈریس کا استعمال کرتے ہوئے ایک اکاؤنٹ پہلے ہی موجود ہے۔'
     refused:
-      role_not_assignable: 'یہ کردار آپ کو دینے کے لیے نہیں ہے۔'
-      email_domain_not_allowed: 'اس کردار کے لیے دوسرے ڈومین کا ایڈریس چاہیے۔'
-      exclusive_roles: 'یہ دو کردار کبھی ایک ساتھ نہیں رکھے جاتے۔'
-      target_out_of_scope: 'یہ اکاؤنٹ آپ کا انتظام کرنے کے لیے نہیں ہے۔'
-      self_deactivation: 'ایک اکاؤنٹ خود کو غیر فعال نہیں کر سکتا۔'
-      self_demotion: 'ایک اکاؤنٹ اپنی ہی حیثیت نہیں لے سکتا۔'
-      last_protected_role_holder: 'یہ کردار بغیر کسی فعال ہولڈر کے چھوڑ دیا جائے گا۔'
-      account_inactive: 'یہ اکاؤنٹ سائن ان نہیں کر سکتا، اس لیے اسے کوئی میل نہیں بھیجی گئی۔'
+      role_not_assignable: 'یہ کردار آپ دینے کے لیے نہیں ہے۔'
+      email_domain_not_allowed: 'یہ کردار کسی دوسرے ڈومین کے ایڈریس کی ضرورت ہے۔'
+      exclusive_roles: 'یہ دونوں کردار کبھی بھی ساتھ نہیں چلتے۔'
+      target_out_of_scope: 'یہ اکاؤنٹ آپ کے انتظام کرنے کے لیے نہیں ہے۔'
+      self_deactivation: 'اکاؤنٹ خود کو غیر فعال نہیں کر سکتا۔'
+      self_demotion: 'اکاؤنٹ اپنے کردار کو خود سے واپس نہیں لے سکتا۔'
+      last_protected_role_holder: 'یہ کردار بغیر کسی فعال ہولڈر کے رہ جائے گا۔'
+      account_inactive: 'یہ اکاؤنٹ لاگ ان نہیں کر سکتا، کوئی ای میل بھیجنا نہیں ہے۔'
   success:
-    message: 'اکاؤنٹ کھل گیا۔ اس کا ہولڈر پاس ورڈ منتخب کرنے کے لیے میل وصول کر چکا ہے۔'
+    message: 'اکاؤنٹ بنایا گیا۔ اس کا ہولڈر پاس ورڈ منتخب کرنے کے لیے ای میل موصول کر چکا ہے۔'
 
 ja:
   field:
     email:
       label: メールアドレス
   action:
-    submit: アカウントを開く
+    submit: アカウントを作成する
   error:
-    email_taken: このメールアドレスは既に別のアカウントで使用されています。
+    email_taken: このメールアドレスはすでに使用されています。
     refused:
-      role_not_assignable: この役割はあなたには与えられません。
-      email_domain_not_allowed: この役割には別のドメインのメールアドレスが必要です。
-      exclusive_roles: これらの2つの役割は同時に持つことができません。
+      role_not_assignable: この役割はあなたが与えることができるものではありません。
+      email_domain_not_allowed: この役割には他のドメインのメールアドレスが必要です。
+      exclusive_roles: これらの2つの役割は一緒にはなりません。
       target_out_of_scope: このアカウントはあなたが管理するものではありません。
-      self_deactivation: アカウントは自分自身を無効化することはできません。
+      self_deactivation: アカウントは自分自身を無効にすることはできません。
       self_demotion: アカウントは自分の役割を取り消すことはできません。
-      last_protected_role_holder: この役割はアクティブな保有者がいなくなります。
-      account_inactive: このアカウントはサインインできないため、メールは送信されません。
+      last_protected_role_holder: この役割はアクティブな保持者がいなくなります。
+      account_inactive: このアカウントは接続できず、メールも送信されません。
   success:
-    message: アカウントが開設されました。保有者にはパスワードを選択するためのメールが送信されました。
+    message: アカウントが作成されました。保持者にはパスワードを選択するためのメールが送信されました。
 
 ko:
   field:
     email:
       label: 이메일
   action:
-    submit: '계좌 열기'
+    submit: '계정 만들기'
   error:
-    email_taken: '이미 이 주소를 가진 계좌가 있습니다.'
+    email_taken: '이미 이 이메일 주소로 사용 중인 계정이 있습니다.'
     refused:
-      role_not_assignable: '이 역할은 당신이 부여할 수 없습니다.'
-      email_domain_not_allowed: '이 역할은 다른 도메인의 주소를 요구합니다.'
-      exclusive_roles: '이 두 역할은 함께 가질 수 없습니다.'
-      target_out_of_scope: '이 계좌는 당신이 관리할 수 없습니다.'
-      self_deactivation: '계좌는 스스로 비활성화할 수 없습니다.'
-      self_demotion: '계좌는 자신의 역할을 제거할 수 없습니다.'
-      last_protected_role_holder: '이 역할은 활성 보유자가 없게 됩니다.'
-      account_inactive: '이 계좌는 로그인할 수 없으므로 메일이 전송되지 않습니다.'
+      role_not_assignable: '이 역할은 당신이 줄 수 있는 것이 아닙니다.'
+      email_domain_not_allowed: '이 역할은 다른 도메인의 이메일 주소를 요구합니다.'
+      exclusive_roles: '이 두 역할은 함께 사용할 수 없습니다.'
+      target_out_of_scope: '이 계정은 당신이 관리할 수 있는 것이 아닙니다.'
+      self_deactivation: '계정은 스스로 비활성화할 수 없습니다.'
+      self_demotion: '계정은 자신의 역할을 철회할 수 없습니다.'
+      last_protected_role_holder: '이 역할은 활성 사용자가 없으면 남겨질 것입니다.'
+      account_inactive: '이 계정은 로그인할 수 없으며, 이메일이 전송되지 않습니다.'
   success:
-    message: '계좌가 열렸습니다. 보유자에게 비밀번호를 선택할 메일이 전송되었습니다.'
+    message: '계정이 생성되었습니다. 소유자가 비밀번호를 선택하기 위한 이메일을 받았습니다.'
 
 bn:
   field:
     email:
       label: ইমেইল
   action:
-    submit: 'অ্যাকাউন্ট খুলুন'
+    submit: 'একাউন্ট তৈরি করুন'
   error:
-    email_taken: 'একটি অ্যাকাউন্ট ইতিমধ্যে এই ঠিকানাটি ধারণ করছে।'
+    email_taken: 'এই ঠিকানাটি ব্যবহার করা হয়েছে।'
     refused:
       role_not_assignable: 'এই ভূমিকা আপনার দেওয়ার জন্য নয়।'
-      email_domain_not_allowed: 'এই ভূমিকার জন্য একটি ভিন্ন ডোমেইনের ঠিকানা প্রয়োজন।'
-      exclusive_roles: 'এই দুটি ভূমিকা একসাথে ধারণ করা যায় না।'
-      target_out_of_scope: 'এই অ্যাকাউন্টটি আপনার প্রশাসনের অধিকার নেই।'
-      self_deactivation: 'একটি অ্যাকাউন্ট নিজেকে নিষ্ক্রিয় করতে পারে না।'
-      self_demotion: 'একটি অ্যাকাউন্ট তার নিজস্ব ভূমিকা নিলাম করতে পারে না।'
-      last_protected_role_holder: 'এই ভূমিকা সক্রিয় ধারণকারী ছাড়া থাকবে।'
-      account_inactive: 'এই অ্যাকাউন্ট সাইন ইন করতে পারে না, তাই এটি কোন মেইল পায় না।'
+      email_domain_not_allowed: 'এই ভূমিকা একটি ভিন্ন ডোমেইনের ঠিকানা প্রয়োজন।'
+      exclusive_roles: 'এই দুটি ভূমিকা কখনো একসঙ্গে যায় না।'
+      target_out_of_scope: 'এই একাউন্ট আপনার প্রশাসনের জন্য নয়।'
+      self_deactivation: 'একাউন্ট নিজেকে নিষ্ক্রিয় করতে পারে না।'
+      self_demotion: 'একাউন্ট নিজের ভূমিকা প্রত্যাহার করতে পারে না।'
+      last_protected_role_holder: 'এই ভূমিকা সক্রিয় অধিকারী ছাড়া থাকবে।'
+      account_inactive: 'এই একাউন্ট লগ ইন করতে পারবে না, কোন মেইল তার কাছে পাঠানো হয়নি।'
   success:
-    message: 'অ্যাকাউন্ট খোলা হয়েছে। এর ধারণকারীকে পাসওয়ার্ড নির্বাচন করতে মেইল পাঠানো হয়েছে।'
+    message: 'একাউন্ট তৈরি হয়েছে। এর অধিকারী একটি পাসওয়ার্ড নির্বাচন করার জন্য ইমেইল পেয়েছে।'
 
 th:
   field:
     email:
       label: อีเมล
   action:
-    submit: เปิดบัญชี
+    submit: สร้างบัญชี
   error:
-    email_taken: บัญชีหนึ่งมีที่อยู่ที่ลงทะเบียนนี้แล้ว
+    email_taken: มีบัญชีที่ใช้ที่อยู่นี้แล้ว.
     refused:
-      role_not_assignable: บทบาทนี้ไม่ใช่ของคุณที่จะมอบให้
-      email_domain_not_allowed: บทบาทนี้ต้องการที่อยู่ของโดเมนอื่น
-      exclusive_roles: บทบาททั้งสองนี้ไม่สามารถถือครองพร้อมกันได้
-      target_out_of_scope: บัญชีนี้ไม่ใช่ของคุณที่จะจัดการ
-      self_deactivation: บัญชีไม่สามารถปิดการใช้งานตัวเองได้
-      self_demotion: บัญชีไม่สามารถยกเลิกบทบาทของตนเองได้
-      last_protected_role_holder: บทบาทนี้จะไม่มีผู้ถือที่ใช้งานอยู่
-      account_inactive: 'บัญชีนี้ไม่สามารถเข้าสู่ระบบได้ ดังนั้นจึงไม่ได้รับอีเมล'
+      role_not_assignable: บทบาทนี้ไม่สามารถมอบให้ได้.
+      email_domain_not_allowed: บทบาทนี้ต้องการที่อยู่จากโดเมนอื่น.
+      exclusive_roles: สองบทบาทนี้ไม่สามารถอยู่ร่วมกันได้.
+      target_out_of_scope: บัญชีนี้ไม่ใช่ของคุณที่จะจัดการ.
+      self_deactivation: บัญชีไม่สามารถปิดการใช้งานตัวเองได้.
+      self_demotion: บัญชีไม่สามารถถอนบทบาทของตัวเองได้.
+      last_protected_role_holder: บทบาทนี้จะไม่มีผู้ถือที่ใช้งานอยู่.
+      account_inactive: 'บัญชีนี้ไม่สามารถเข้าสู่ระบบได้ ไม่มีอีเมลถูกส่งไป.'
   success:
-    message: 'บัญชีเปิดแล้ว ผู้ถือบัญชีได้รับอีเมลเพื่อเลือกตั้งรหัสผ่าน'
+    message: 'บัญชีถูกสร้างแล้ว ผู้ถือบัญชีได้รัอีเมลเพื่อเลือกพาสเวิร์ด.'
 
 de:
   field:
     email:
       label: E-Mail
   action:
-    submit: 'Konto eröffnen'
+    submit: 'Konto erstellen'
   error:
-    email_taken: 'Ein Konto hat bereits diese Adresse.'
+    email_taken: 'Ein Konto verwendet bereits diese Adresse.'
     refused:
-      role_not_assignable: 'Diese Rolle kannst du nicht vergeben.'
-      email_domain_not_allowed: 'Diese Rolle erfordert eine Adresse einer anderen Domain.'
-      exclusive_roles: 'Diese beiden Rollen werden niemals zusammen gehalten.'
-      target_out_of_scope: 'Dieses Konto kannst du nicht verwalten.'
+      role_not_assignable: 'Diese Rolle darf nicht von Ihnen vergeben werden.'
+      email_domain_not_allowed: 'Diese Rolle erfordert eine Adresse aus einer anderen Domain.'
+      exclusive_roles: 'Diese beiden Rollen schließen sich gegenseitig aus.'
+      target_out_of_scope: 'Dieses Konto gehört nicht in Ihren Verantwortungsbereich.'
       self_deactivation: 'Ein Konto kann sich nicht selbst deaktivieren.'
       self_demotion: 'Ein Konto kann seine eigene Rolle nicht ablegen.'
-      last_protected_role_holder: 'Diese Rolle würde ohne aktiven Inhaber bleiben.'
-      account_inactive: 'Dieses Konto kann sich nicht anmelden, daher erhält es keine E-Mails.'
+      last_protected_role_holder: 'Diese Rolle hätte keinen aktiven Inhaber mehr.'
+      account_inactive: 'Dieses Konto kann sich nicht anmelden, es wird keine E-Mail gesendet.'
   success:
-    message: 'Konto eröffnet. Der Inhaber hat eine E-Mail erhalten, um ein Passwort zu wählen.'
+    message: 'Konto erstellt. Der Inhaber hat eine E-Mail erhalten, um ein Passwort auszuwählen.'
 
 fi:
   field:
     email:
       label: Sähköposti
   action:
-    submit: 'Avaa tili'
+    submit: 'Luo tili'
   error:
-    email_taken: 'Tämä osoite on jo käytössä.'
+    email_taken: 'Tätä osoitetta käyttävä tili on jo olemassa.'
     refused:
-      role_not_assignable: 'Tätä roolia ei voi antaa.'
-      email_domain_not_allowed: 'Tämä rooli vaatii toisen domainin osoitteen.'
-      exclusive_roles: 'Näitä kahta roolia ei voi pitää yhdessä.'
-      target_out_of_scope: 'Tätä tiliä et voi hallita.'
-      self_deactivation: 'Tili ei voi deaktivoida itseään.'
-      self_demotion: 'Tili ei voi ottaa omaa rooliaan pois.'
-      last_protected_role_holder: 'Tämä rooli jäisi ilman aktiivista haltijaa.'
-      account_inactive: 'Tämä tili ei voi kirjautua sisään, joten sille ei lähetetä sähköpostia.'
+      role_not_assignable: 'Tätä roolia ei voi antaa sinulle.'
+      email_domain_not_allowed: 'Tämä rooli vaatii toisen alan osoitteen.'
+      exclusive_roles: 'Nämä kaksi roolia eivät koskaan sovi yhteen.'
+      target_out_of_scope: 'Tätä tiliä ei ole sinun hallittavissasi.'
+      self_deactivation: 'Tili ei voi poistaa itseään käytöstä.'
+      self_demotion: 'Tili ei voi poistaa omaa rooliaan.'
+      last_protected_role_holder: 'Tälle roolille ei jää aktiivista haltijaa.'
+      account_inactive: 'Tämä tili ei voi kirjautua sisään, eikä sille lähetetä sähköpostia.'
   success:
-    message: 'Tili avattu. Sen haltijalle on lähetetty sähköposti salasanan valitsemiseksi.'
+    message: 'Tili luotiin. Sen haltija on saanut sähköpostin salasanan valitsemiseksi.'
 
 ru:
   field:
     email:
       label: 'Электронная почта'
   action:
-    submit: 'Открыть аккаунт'
+    submit: 'Создать аккаунт'
   error:
-    email_taken: 'Этот адрес уже занят.'
+    email_taken: 'Этот адрес уже используется другим аккаунтом.'
     refused:
-      role_not_assignable: 'Эта роль не может быть назначена вам.'
-      email_domain_not_allowed: 'Эта роль требует адреса другого домена.'
-      exclusive_roles: 'Эти две роли не могут быть одновременно.'
+      role_not_assignable: 'Эта роль не ваша, чтобы ее назначать.'
+      email_domain_not_allowed: 'Эта роль требует адреса из другого домена.'
+      exclusive_roles: 'Эти две роли никогда не могут быть совместимы.'
       target_out_of_scope: 'Этот аккаунт не ваш для администрирования.'
-      self_deactivation: 'Аккаунт не может деактивировать себя.'
-      self_demotion: 'Аккаунт не может лишить себя своей роли.'
-      last_protected_role_holder: 'Эта роль останется без активного держателя.'
-      account_inactive: 'Этот аккаунт не может войти в систему, поэтому ему не отправляется почта.'
+      self_deactivation: 'Аккаунт не может деактивировать сам себя.'
+      self_demotion: 'Аккаунт не может снять свою собственную роль.'
+      last_protected_role_holder: 'Эта роль останется без активного владельца.'
+      account_inactive: 'Этот аккаунт не может войти, ему не отправляется почта.'
   success:
-    message: 'Аккаунт открыт. Его держателю отправлено письмо для выбора пароля.'
+    message: 'Аккаунт создан. Его владелец получил письмо для выбора пароля.'
 
 pl:
   field:
     email:
       label: Email
   action:
-    submit: 'Otwórz konto'
+    submit: 'Utwórz konto'
   error:
-    email_taken: 'To konto już posiada ten adres.'
+    email_taken: 'Konto już wykorzystuje ten adres.'
     refused:
-      role_not_assignable: 'Nie możesz przyznać tej roli.'
+      role_not_assignable: 'Ta rola nie należy do Ciebie, aby ją przyznać.'
       email_domain_not_allowed: 'Ta rola wymaga adresu z innej domeny.'
-      exclusive_roles: 'Te dwie role nie mogą być przydzielone jednocześnie.'
-      target_out_of_scope: 'To konto nie jest Twoje do zarządzania.'
-      self_deactivation: 'Konto nie może dezaktywować samego siebie.'
-      self_demotion: 'Konto nie może odebrać sobie swojej roli.'
+      exclusive_roles: 'Te dwie role nigdy nie idą w parze.'
+      target_out_of_scope: 'To konto nie należy do Ciebie do zarządzania.'
+      self_deactivation: 'Konto nie może samodzielnie się dezaktywować.'
+      self_demotion: 'Konto nie może cofnąć swojej własnej roli.'
       last_protected_role_holder: 'Ta rola nie miałaby aktywnego posiadacza.'
-      account_inactive: 'To konto nie może się zalogować, więc nie otrzymuje żadnej poczty.'
+      account_inactive: 'To konto nie może się zalogować, nie zostanie wysłany żaden e-mail.'
   success:
-    message: 'Konto otwarte. Jego posiadacz otrzymał wiadomość e-mail, aby wybrać hasło.'
+    message: 'Konto utworzone. Jego właściciel otrzymał e-mail, aby wybrać hasło.'
 
 es:
   field:
     email:
       label: 'Correo electrónico'
   action:
-    submit: 'Abrir la cuenta'
+    submit: 'Crear la cuenta'
   error:
-    email_taken: 'Una cuenta ya tiene esta dirección.'
+    email_taken: 'Ya existe una cuenta con esta dirección.'
     refused:
-      role_not_assignable: 'No puedes otorgar este rol.'
+      role_not_assignable: 'Este rol no es tuyo para otorgar.'
       email_domain_not_allowed: 'Este rol requiere una dirección de otro dominio.'
-      exclusive_roles: 'Estos dos roles nunca se pueden tener juntos.'
+      exclusive_roles: 'Estos dos roles nunca van juntos.'
       target_out_of_scope: 'Esta cuenta no es tuya para administrar.'
       self_deactivation: 'Una cuenta no puede desactivarse a sí misma.'
-      self_demotion: 'Una cuenta no puede quitarse su propio rol.'
-      last_protected_role_holder: 'Este rol quedaría sin un titular activo.'
-      account_inactive: 'Esta cuenta no puede iniciar sesión, por lo que no se envía ningún correo.'
+      self_demotion: 'Una cuenta no puede retirarse su propio rol.'
+      last_protected_role_holder: 'Este rol quedaría sin titular activo.'
+      account_inactive: 'Esta cuenta no puede iniciar sesión, no se le envía ningún correo.'
   success:
-    message: 'Cuenta abierta. Su titular ha recibido el correo para elegir una contraseña.'
+    message: 'Cuenta creada. Su titular ha recibido el correo para elegir una contraseña.'
 
 it:
   field:
     email:
       label: Email
   action:
-    submit: "Apri l'account"
+    submit: "Crea l'account"
   error:
-    email_taken: 'Un account possiede già questo indirizzo.'
+    email_taken: 'Un account utilizza già questo indirizzo.'
     refused:
       role_not_assignable: 'Questo ruolo non è tuo da assegnare.'
       email_domain_not_allowed: 'Questo ruolo richiede un indirizzo di un altro dominio.'
-      exclusive_roles: 'Questi due ruoli non possono essere detenuti insieme.'
+      exclusive_roles: 'Questi due ruoli non possono coesistere.'
       target_out_of_scope: 'Questo account non è tuo da amministrare.'
       self_deactivation: 'Un account non può disattivarsi da solo.'
-      self_demotion: 'Un account non può togliersi il proprio ruolo.'
+      self_demotion: 'Un account non può revocare il proprio ruolo.'
       last_protected_role_holder: 'Questo ruolo rimarrebbe senza un titolare attivo.'
-      account_inactive: 'Questo account non può accedere, quindi non riceve mail.'
+      account_inactive: 'Questo account non può accedere, non verrà inviato alcun email.'
   success:
-    message: 'Account aperto. Il titolare ha ricevuto la mail per scegliere una password.'
+    message: "Account creato. Il titolare ha ricevuto l'email per scegliere una password."
 
 pt_BR:
   field:
     email:
       label: Email
   action:
-    submit: 'Abrir a conta'
+    submit: 'Criar conta'
   error:
-    email_taken: 'Uma conta já possui este endereço.'
+    email_taken: 'Uma conta já utiliza este endereço.'
     refused:
       role_not_assignable: 'Este papel não é seu para conceder.'
       email_domain_not_allowed: 'Este papel requer um endereço de outro domínio.'
-      exclusive_roles: 'Esses dois papéis nunca são mantidos juntos.'
+      exclusive_roles: 'Esses dois papéis nunca combinam.'
       target_out_of_scope: 'Esta conta não é sua para administrar.'
       self_deactivation: 'Uma conta não pode se desativar.'
       self_demotion: 'Uma conta não pode retirar seu próprio papel.'
-      last_protected_role_holder: 'Este papel ficaria sem um portador ativo.'
-      account_inactive: 'Esta conta não pode fazer login, então não recebe e-mails.'
+      last_protected_role_holder: 'Este papel ficaria sem titular ativo.'
+      account_inactive: 'Esta conta não pode fazer login, nenhum e-mail é enviado.'
   success:
-    message: 'Conta aberta. Seu portador recebeu um e-mail para escolher uma senha.'
+    message: 'Conta criada. Seu titular recebeu o e-mail para escolher uma senha.'
 
 tr:
   field:
     email:
       label: E-posta
   action:
-    submit: 'Hesabı aç'
+    submit: 'Hesap oluştur'
   error:
-    email_taken: 'Bu adres zaten bir hesap tarafından kullanılıyor.'
+    email_taken: 'Bu adresle zaten bir hesap var.'
     refused:
-      role_not_assignable: 'Bu rolü vermek senin yetkin değil.'
-      email_domain_not_allowed: 'Bu rol, başka bir alan adı adresi gerektiriyor.'
-      exclusive_roles: 'Bu iki rol bir arada tutulamaz.'
-      target_out_of_scope: 'Bu hesabı yönetme yetkin yok.'
+      role_not_assignable: 'Bu rolü verme yetkiniz yok.'
+      email_domain_not_allowed: 'Bu rol, farklı bir alan adı olan bir e-posta adresi gerektirir.'
+      exclusive_roles: 'Bu iki rol bir arada bulunamaz.'
+      target_out_of_scope: 'Bu hesabı yönetmek sizin yetkinizde değil.'
       self_deactivation: 'Bir hesap kendini devre dışı bırakamaz.'
-      self_demotion: 'Bir hesap kendi rolünü alamaz.'
-      last_protected_role_holder: 'Bu rol, aktif bir tutucu olmadan kalır.'
-      account_inactive: 'Bu hesap oturum açamaz, bu yüzden hiçbir mail gönderilmez.'
+      self_demotion: 'Bir hesap kendi rolünü geri alamaz.'
+      last_protected_role_holder: 'Bu rol aktif bir sahibi olmadan kalamaz.'
+      account_inactive: 'Bu hesap giriş yapamaz, hiçbir e-posta gönderilmez.'
   success:
-    message: 'Hesap açıldı. Sahibi, bir şifre seçmek için mail almıştır.'
+    message: 'Hesap oluşturuldu. Sahibine bir şifre seçmesi için e-posta gönderildi.'
 
 vi:
   field:
     email:
       label: Email
   action:
-    submit: 'Mở tài khoản'
+    submit: 'Tạo tài khoản'
   error:
-    email_taken: 'Một tài khoản đã giữ địa chỉ này.'
+    email_taken: 'Một tài khoản đã sử dụng địa chỉ này.'
     refused:
       role_not_assignable: 'Vai trò này không phải của bạn để cấp.'
-      email_domain_not_allowed: 'Vai trò này yêu cầu địa chỉ thuộc miền khác.'
-      exclusive_roles: 'Hai vai trò này không bao giờ được giữ cùng nhau.'
+      email_domain_not_allowed: 'Vai trò này yêu cầu một địa chỉ từ miền khác.'
+      exclusive_roles: 'Hai vai trò này không bao giờ đi cùng nhau.'
       target_out_of_scope: 'Tài khoản này không phải của bạn để quản lý.'
       self_deactivation: 'Một tài khoản không thể tự hủy kích hoạt.'
-      self_demotion: 'Một tài khoản không thể tự lấy đi vai trò của mình.'
-      last_protected_role_holder: 'Vai trò này sẽ không còn người giữ hoạt động.'
-      account_inactive: 'Tài khoản này không thể đăng nhập, vì vậy nó không nhận được thư.'
+      self_demotion: 'Một tài khoản không thể tự rút lại vai trò của mình.'
+      last_protected_role_holder: 'Vai trò này sẽ không còn người nắm giữ hoạt động.'
+      account_inactive: 'Tài khoản này không thể đăng nhập, không có email nào được gửi đi.'
   success:
-    message: 'Tài khoản đã được mở. Người giữ tài khoản đã nhận được thư để chọn mật khẩu.'
+    message: 'Tài khoản đã được tạo. Người nắm giữ đã nhận email để chọn mật khẩu.'
 
 id:
   field:
     email:
       label: Email
   action:
-    submit: 'Buka akun'
+    submit: 'Buat akun'
   error:
-    email_taken: 'Sebuah akun sudah memiliki alamat ini.'
+    email_taken: 'Sebuah akun sudah menggunakan alamat ini.'
     refused:
-      role_not_assignable: 'Peran ini bukan milikmu untuk diberikan.'
-      email_domain_not_allowed: 'Peran ini meminta alamat dari domain lain.'
-      exclusive_roles: 'Dua peran ini tidak pernah dipegang bersamaan.'
-      target_out_of_scope: 'Akun ini bukan milikmu untuk dikelola.'
-      self_deactivation: 'Sebuah akun tidak dapat menonaktifkan dirinya sendiri.'
-      self_demotion: 'Sebuah akun tidak dapat mencabut perannya sendiri.'
-      last_protected_role_holder: 'Peran ini akan ditinggalkan tanpa pemegang aktif.'
-      account_inactive: 'Akun ini tidak dapat masuk, jadi tidak ada email yang dikirim.'
+      role_not_assignable: 'Peran ini bukan hak Anda untuk diberikan.'
+      email_domain_not_allowed: 'Peran ini memerlukan alamat dari domain lain.'
+      exclusive_roles: 'Kedua peran ini tidak dapat digabungkan.'
+      target_out_of_scope: 'Akun ini bukan milik Anda untuk dikelola.'
+      self_deactivation: 'Akun tidak dapat menonaktifkan dirinya sendiri.'
+      self_demotion: 'Akun tidak dapat mencabut perannya sendiri.'
+      last_protected_role_holder: 'Peran ini akan kehilangan pemegang aktif.'
+      account_inactive: 'Akun ini tidak dapat masuk, tidak ada email yang dikirimkan.'
   success:
-    message: 'Akun dibuka. Pemegangnya telah dikirimi email untuk memilih kata sandi.'
+    message: 'Akun telah dibuat. Pemegangnya telah menerima email untuk memilih kata sandi.'
 
 nl:
   field:
     email:
       label: E-mail
   action:
-    submit: 'Open het account'
+    submit: 'Account aanmaken'
   error:
-    email_taken: 'Er is al een account met dit adres.'
+    email_taken: 'Er bestaat al een account met dit e-mailadres.'
     refused:
-      role_not_assignable: 'Deze rol is niet aan jou om toe te wijzen.'
-      email_domain_not_allowed: 'Deze rol vraagt om een adres van een ander domein.'
-      exclusive_roles: 'Deze twee rollen kunnen nooit samen worden gehouden.'
-      target_out_of_scope: 'Dit account is niet van jou om te beheren.'
+      role_not_assignable: 'Deze rol mag je niet toekennen.'
+      email_domain_not_allowed: 'Deze rol vereist een adres van een ander domein.'
+      exclusive_roles: 'Deze twee rollen kunnen nooit samen bestaan.'
+      target_out_of_scope: 'Dit account valt niet onder jouw beheer.'
       self_deactivation: 'Een account kan zichzelf niet deactiveren.'
-      self_demotion: 'Een account kan zijn eigen rol niet afnemen.'
-      last_protected_role_holder: 'Deze rol zou zonder een actieve houder achterblijven.'
-      account_inactive: 'Dit account kan zich niet aanmelden, dus ontvangt het geen mail.'
+      self_demotion: 'Een account kan zijn eigen rol niet intrekken.'
+      last_protected_role_holder: 'Deze rol zou geen actieve houder meer hebben.'
+      account_inactive: 'Dit account kan zich niet aanmelden, er wordt geen e-mail naar gestuurd.'
   success:
-    message: 'Account geopend. De houder heeft de mail ontvangen om een wachtwoord te kiezen.'
+    message: 'Account aangemaakt. De houder heeft een e-mail ontvangen om een wachtwoord te kiezen.'

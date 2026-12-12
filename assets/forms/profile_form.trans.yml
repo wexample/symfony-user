@@ -49,28 +49,28 @@ ar:
     first_name:
       label: 'الاسم الأول'
     last_name:
-      label: 'اسم العائلة'
+      label: 'الاسم الأخير'
     locale:
       label: اللغة
       placeholder: 'اللغة الافتراضية'
   action:
     submit: حفظ
   success:
-    message: 'تم حفظ الملف الشخصي.'
+    message: 'تم تسجيل الملف الشخصي.'
 
 hi:
   field:
     first_name:
       label: 'पहला नाम'
     last_name:
-      label: 'आखिरी नाम'
+      label: 'अंतिम नाम'
     locale:
       label: भाषा
       placeholder: 'डिफ़ॉल्ट भाषा'
   action:
     submit: सहेजें
   success:
-    message: 'प्रोफ़ाइल सुरक्षित कर ली गई।'
+    message: 'प्रोफ़ाइल सहेजी गई।'
 
 he:
   field:
@@ -80,7 +80,7 @@ he:
       label: 'שם משפחה'
     locale:
       label: שפה
-      placeholder: 'השפה המוגדרת כברירת מחדל'
+      placeholder: 'השפה ברירת המחדל'
   action:
     submit: שמור
   success:
@@ -89,7 +89,7 @@ he:
 fa:
   field:
     first_name:
-      label: 'نام کوچک'
+      label: نام
     last_name:
       label: 'نام خانوادگی'
     locale:
@@ -117,12 +117,12 @@ ur:
 ja:
   field:
     first_name:
-      label: 名
+      label: 名前
     last_name:
       label: 姓
     locale:
       label: 言語
-      placeholder: デフォルトの言語
+      placeholder: デフォルト言語
   action:
     submit: 保存
   success:
@@ -145,9 +145,9 @@ ko:
 bn:
   field:
     first_name:
-      label: 'প্রথম নাম'
+      label: নাম
     last_name:
-      label: 'শেষ নাম'
+      label: পদবী
     locale:
       label: ভাষা
       placeholder: 'ডিফল্ট ভাষা'
@@ -159,7 +159,7 @@ bn:
 th:
   field:
     first_name:
-      label: ชื่อจริง
+      label: ชื่อ
     last_name:
       label: นามสกุล
     locale:
@@ -168,7 +168,7 @@ th:
   action:
     submit: บันทึก
   success:
-    message: โปรไฟล์ถูกบันทึกเรียบร้อยแล้ว.
+    message: บันทึกโปรไฟล์เรียบร้อยแล้ว.
 
 de:
   field:
@@ -220,7 +220,7 @@ pl:
       label: Nazwisko
     locale:
       label: Język
-      placeholder: 'Domyślny język'
+      placeholder: 'Język domyślny'
   action:
     submit: Zapisz
   success:
@@ -285,9 +285,9 @@ tr:
 vi:
   field:
     first_name:
-      label: Tên
-    last_name:
       label: Họ
+    last_name:
+      label: Tên
     locale:
       label: 'Ngôn ngữ'
       placeholder: 'Ngôn ngữ mặc định'
@@ -308,7 +308,7 @@ id:
   action:
     submit: Simpan
   success:
-    message: 'Profil disimpan.'
+    message: 'Profil berhasil disimpan.'
 
 nl:
   field:
@@ -318,7 +318,7 @@ nl:
       label: Achternaam
     locale:
       label: Taal
-      placeholder: 'De standaardtaal'
+      placeholder: Standaardtaal
   action:
     submit: Opslaan
   success:

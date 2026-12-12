@@ -29,88 +29,88 @@ zh:
   action:
     submit: 继续
   error:
-    outdated: 这些条款已被替换，请重新加载页面以查看新的条款。
+    outdated: 这些条款已经被更新，请刷新页面以查看最新信息。
     impersonation: 只有用户本人可以接受条款，管理员不能代替用户。
 
 ar:
   field:
     accepted:
-      label: 'لقد قرأت وأقبل شروط الاستخدام'
+      label: 'لقد قرأت وأوافق على شروط الاستخدام'
   action:
-    submit: استمرار
+    submit: متابعة
   error:
-    outdated: 'تم استبدال هذه الشروط في هذه الأثناء، قم بإعادة تحميل الصفحة لقراءة الشروط الجديدة.'
-    impersonation: 'فقط المستخدم يمكنه قبول الشروط، وليس المدير بدلاً عنه.'
+    outdated: 'تم استبدال هذه الشروط في الأثناء، يُرجى تحديث الصفحة لقراءة الشروط الجديدة.'
+    impersonation: 'يمكن للمستخدم فقط قبول الشروط، وليس المسؤول بدلاً منه.'
 
 hi:
   field:
     accepted:
-      label: 'मैंने उपयोग की शर्तें पढ़ ली हैं और उन्हें स्वीकार करता हूँ'
+      label: 'मैंने उपयोग की शर्तों को पढ़ लिया है और स्वीकार करता हूँ'
   action:
     submit: 'जारी रखें'
   error:
-    outdated: 'इन शर्तों को इस बीच बदल दिया गया है, नए शर्तें पढ़ने के लिए पृष्ठ को पुनः लोड करें।'
-    impersonation: 'केवल उपयोगकर्ता ही शर्तों को स्वीकार कर सकता है, उनके स्थान पर कोई व्यवस्थापक नहीं।'
+    outdated: 'इन शर्तों को इस बीच बदल दिया गया है, नई शर्तें पढ़ने के लिए पृष्ठ को फिर से लोड करें।'
+    impersonation: 'केवल उपयोगकर्ता ही शर्तों को स्वीकार कर सकता है, इसके लिए किसी प्रशासक को स्थानापन्न नहीं किया जा सकता।'
 
 he:
   field:
     accepted:
-      label: 'קראתי ומקבל את תנאי השימוש'
+      label: 'קראתי ואני מקבל את תנאי השימוש'
   action:
-    submit: המשך
+    submit: להמשיך
   error:
-    outdated: 'תנאים אלו הוחלפו בינתיים, טען מחדש את העמוד כדי לקרוא את החדשים.'
+    outdated: 'תנאים אלו הוחלפו בינתיים, רענן את הדף כדי לקרוא את החדשים.'
     impersonation: 'רק המשתמש יכול לקבל את התנאים, לא מנהל במקומו.'
 
 fa:
   field:
     accepted:
-      label: 'من شرایط استفاده را خوانده و قبول دارم'
+      label: 'من شرایط استفاده را خوانده‌ام و قبول دارم'
   action:
     submit: ادامه
   error:
-    outdated: 'این شرایط در این بین تغییر کرده است، صفحه را دوباره بارگذاری کنید تا شرایط جدید را بخوانید.'
+    outdated: 'این شرایط در این بین تغییر کرده‌اند، صفحه را بارگذاری کنید تا شرایط جدید را بخوانید.'
     impersonation: 'فقط کاربر می‌تواند شرایط را قبول کند، نه یک مدیر به جای او.'
 
 ur:
   field:
     accepted:
-      label: 'میں نے شرائط کو پڑھ لیا ہے اور قبول کرتا ہوں'
+      label: 'میں نے شرائط و ضوابط کو پڑھ لیا ہے اور میں ان سے اتفاق کرتا ہوں'
   action:
     submit: 'جاری رکھیں'
   error:
-    outdated: 'ان شرائط کو اس دوران تبدیل کر دیا گیا ہے، نئے پڑھنے کے لیے صفحہ دوبارہ لوڈ کریں۔'
-    impersonation: 'صرف صارف ہی شرائط قبول کر سکتا ہے، ان کے جگہ پر کوئی منتظم نہیں۔'
+    outdated: 'یہ شرائط اس دوران تبدیل ہو چکی ہیں، نئی پڑھنے کے لیے صفحہ دوبارہ لوڈ کریں۔'
+    impersonation: 'صرف صارف ہی شرائط کو قبول کر سکتا ہے، اس کی جگہ کوئی منتظم نہیں۔'
 
 ja:
   field:
     accepted:
       label: 利用規約を読み、同意しました
   action:
-    submit: 続行
+    submit: 続ける
   error:
-    outdated: これらの規約はその間に更新されました。新しい規約を読むにはページを再読み込みしてください。
-    impersonation: 利用規約を承諾できるのはユーザーのみで、管理者がその代わりに承諾することはできません。
+    outdated: これらの条件はその間に変更されました。新しいものを読むにはページを再読み込みしてください。
+    impersonation: 利用規約を受け入れることができるのはユーザーのみであり、管理者が代わりに行うことはできません。
 
 ko:
   field:
     accepted:
-      label: '이용 약관을 읽고 동의합니다.'
+      label: '저는 이용 약관을 읽고 동의합니다.'
   action:
-    submit: 계속
+    submit: 계속하기
   error:
-    outdated: '이 약관은 그동안 변경되었습니다. 새로운 약관을 읽으려면 페이지를 새로고침하세요.'
-    impersonation: '약관에 동의할 수 있는 것은 사용자만 가능하며, 관리자가 대신할 수 없습니다.'
+    outdated: '이 약관은 그 사이에 변경되었습니다. 새 약관을 읽으려면 페이지를 새로 고치세요.'
+    impersonation: '오직 사용자만이 약관에 동의할 수 있으며, 관리자가 대신할 수 없습니다.'
 
 bn:
   field:
     accepted:
-      label: 'আমি শর্তাবলী পড়েছি এবং গ্রহণ করি'
+      label: 'আমি শর্তাবলী পড়েছি এবং মেনে নিয়েছি'
   action:
     submit: 'অগ্রসর হোন'
   error:
-    outdated: 'এই শর্তগুলো ইতিমধ্যে পরিবর্তিত হয়েছে, নতুন শর্তগুলো পড়তে পৃষ্ঠাটি রিফ্রেশ করুন।'
-    impersonation: 'শর্তগুলো গ্রহণ করার অধিকার শুধুমাত্র ব্যবহারকারীর, তাদের স্থানে কোন প্রশাসকের নয়।'
+    outdated: 'এই শর্তাবলী এর মধ্যে পরিবর্তিত হয়েছে, নতুনগুলি পড়তে পৃষ্ঠাটি রিফ্রেশ করুন।'
+    impersonation: 'শর্তাবলী কেবলমাত্র ব্যবহারকারী মেনে নিতে পারেন, একজন প্রশাসক তার পরিবর্তে নয়।'
 
 th:
   field:
@@ -119,18 +119,18 @@ th:
   action:
     submit: ดำเนินการต่อ
   error:
-    outdated: 'เงื่อนไขเหล่านี้ถูกแทนที่ในระหว่างนี้ กรุณารีโหลดหน้าเพื่ออ่านเงื่อนไขใหม่'
-    impersonation: 'เฉพาะผู้ใช้เท่านั้นที่สามารถยอมรับเงื่อนไขได้ ไม่ใช่ผู้ดูแลระบบในนามของพวกเขา'
+    outdated: 'เงื่อนไขเหล่านี้ได้ถูกแทนที่ในระหว่างนี้ กรุณาโหลดหน้าใหม่เพื่ออ่านเงื่อนไขใหม่'
+    impersonation: 'เฉพาะผู้ใช้เท่านั้นที่สามารถยอมรับเงื่อนไขได้ ไม่ใช่ผู้ดูแลระบบแทนเขา'
 
 de:
   field:
     accepted:
       label: 'Ich habe die Nutzungsbedingungen gelesen und akzeptiere sie'
   action:
-    submit: Fortfahren
+    submit: Weiter
   error:
-    outdated: 'Diese Bedingungen wurden inzwischen ersetzt, laden Sie die Seite neu, um die neuen zu lesen.'
-    impersonation: 'Nur der Benutzer kann die Bedingungen akzeptieren, nicht ein Administrator an seiner Stelle.'
+    outdated: 'Diese Bedingungen wurden inzwischen aktualisiert, bitte laden Sie die Seite neu, um die neuen zu lesen.'
+    impersonation: 'Nur der Benutzer kann die Bedingungen akzeptieren, nicht ein Administrator in seinem Namen.'
 
 fi:
   field:
@@ -139,8 +139,8 @@ fi:
   action:
     submit: Jatka
   error:
-    outdated: 'Nämä ehdot on täytetty uudelleen, lataa sivu uudelleen lukeaksesi uudet.'
-    impersonation: 'Vain käyttäjä voi hyväksyä ehdot, ei administrator heidän puolestaan.'
+    outdated: 'Nämä ehdot on vaihdettu, päivitä sivu lukeaksesi uudet.'
+    impersonation: 'Vain käyttäjä voi hyväksyä ehdot, ei hallinnoija hänen puolestaan.'
 
 ru:
   field:
@@ -149,8 +149,8 @@ ru:
   action:
     submit: Продолжить
   error:
-    outdated: 'Эти условия были заменены, обновите страницу, чтобы прочитать новые.'
-    impersonation: 'Только пользователь может принять условия, администратор не может сделать это вместо него.'
+    outdated: 'Эти условия были изменены, обновите страницу, чтобы прочитать новые.'
+    impersonation: 'Только пользователь может принять условия, администратор не может сделать это за него.'
 
 pl:
   field:
@@ -159,7 +159,7 @@ pl:
   action:
     submit: Kontynuuj
   error:
-    outdated: 'Te warunki zostały w międzyczasie zastąpione, odśwież stronę, aby przeczytać nowe.'
+    outdated: 'Te warunki zostały w międzyczasie zmienione, przeładuj stronę, aby przeczytać nowe.'
     impersonation: 'Tylko użytkownik może zaakceptować warunki, nie administrator w jego imieniu.'
 
 es:
@@ -169,7 +169,7 @@ es:
   action:
     submit: Continuar
   error:
-    outdated: 'Estos términos han sido reemplazados por otros, recarga la página para leer los nuevos.'
+    outdated: 'Estos términos han sido reemplazados, recarga la página para leer los nuevos.'
     impersonation: 'Solo el usuario puede aceptar los términos, no un administrador en su lugar.'
 
 it:
@@ -179,7 +179,7 @@ it:
   action:
     submit: Continua
   error:
-    outdated: 'Questi termini sono stati sostituiti nel frattempo, ricarica la pagina per leggere i nuovi.'
+    outdated: 'Questi termini sono stati aggiornati nel frattempo, ricarica la pagina per leggere i nuovi.'
     impersonation: "Solo l'utente può accettare i termini, non un amministratore al suo posto."
 
 pt_BR:
@@ -195,12 +195,12 @@ pt_BR:
 tr:
   field:
     accepted:
-      label: 'Kullanım koşullarını okudum ve kabul ediyorum'
+      label: 'Kullanım şartlarını okudum ve kabul ediyorum'
   action:
     submit: 'Devam et'
   error:
-    outdated: 'Bu koşullar bu arada güncellenmiştir, yeni koşulları okumak için sayfayı yenileyin.'
-    impersonation: 'Koşulları yalnızca kullanıcı kabul edebilir, yerine bir yönetici kabul edemez.'
+    outdated: 'Bu şartlar o arada değiştirilmiştir, yeni şartları okumak için sayfayı yenileyin.'
+    impersonation: 'Yalnızca kullanıcı şartları kabul edebilir, bir yönetici onun yerine bunu yapamaz.'
 
 vi:
   field:
@@ -210,7 +210,7 @@ vi:
     submit: 'Tiếp tục'
   error:
     outdated: 'Các điều khoản này đã được thay thế, hãy tải lại trang để đọc các điều khoản mới.'
-    impersonation: 'Chỉ có người dùng mới có thể chấp nhận các điều khoản, không phải quản trị viên thay mặt họ.'
+    impersonation: 'Chỉ người dùng mới có thể chấp nhận các điều khoản, không phải quản trị viên thay mặt.'
 
 id:
   field:
@@ -219,15 +219,15 @@ id:
   action:
     submit: Lanjutkan
   error:
-    outdated: 'Syarat ini telah diganti sementara, muat ulang halaman untuk membaca yang baru.'
-    impersonation: 'Hanya pengguna yang dapat menerima syarat, bukan administrator atas nama mereka.'
+    outdated: 'Syarat ini telah diperbarui, muat ulang halaman untuk membaca yang baru.'
+    impersonation: 'Hanya pengguna yang dapat menerima syarat, bukan administrator atas namanya.'
 
 nl:
   field:
     accepted:
-      label: 'Ik heb de gebruiksvoorwaarden gelezen en accepteer deze'
+      label: 'Ik heb de gebruiksvoorwaarden gelezen en accepteer ze'
   action:
     submit: Doorgaan
   error:
-    outdated: 'Deze voorwaarden zijn inmiddels vervangen, vernieuw de pagina om de nieuwe te lezen.'
-    impersonation: 'Alleen de gebruiker kan de voorwaarden accepteren, niet een administrator in hun plaats.'
+    outdated: 'Deze voorwaarden zijn inmiddels vervangen, herlaad de pagina om de nieuwe te lezen.'
+    impersonation: 'Alleen de gebruiker kan de voorwaarden accepteren, niet een administrator in zijn plaats.'

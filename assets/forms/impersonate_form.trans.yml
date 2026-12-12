@@ -25,168 +25,168 @@ zh:
     account:
       label: 账户
   action:
-    submit: 模拟登录
+    submit: 获取身份
     exit: 返回我的账户
   error:
-    not_allowed: 该账户无法被模拟登录。
+    not_allowed: 此账户无法被模仿。
 
 ar:
   field:
     account:
-      label: الحساب
+      label: حساب
   action:
-    submit: 'تقمص الهوية'
-    exit: 'العودة إلى حسابي'
+    submit: 'اخذ الهوية'
+    exit: 'الرجوع إلى حسابي'
   error:
-    not_allowed: 'لا يمكن تقمص هذه الحساب.'
+    not_allowed: 'لا يمكن تقليد هذا الحساب.'
 
 hi:
   field:
     account:
       label: खाता
   action:
-    submit: 'प्रतिनिधित्व करें'
-    exit: 'मेरे खाते पर वापस जाएं'
+    submit: 'पहचान लें'
+    exit: 'मेरे खाते पर वापस जाएँ'
   error:
-    not_allowed: 'इस खाते का प्रतिनिधित्व नहीं किया जा सकता।'
+    not_allowed: 'इस खाते की नकल नहीं की जा सकती।'
 
 he:
   field:
     account:
       label: חשבון
   action:
-    submit: התחפש
+    submit: 'אחוז בזהות'
     exit: 'חזרה לחשבון שלי'
   error:
-    not_allowed: 'לא ניתן להתחפש לחשבון הזה.'
+    not_allowed: 'לא ניתן לחקות חשבון זה.'
 
 fa:
   field:
     account:
-      label: 'حساب کاربری'
+      label: حساب
   action:
-    submit: شخصیت‌سازی
-    exit: 'برگشت به حساب کاربری من'
+    submit: 'شناسه را بپذیرید'
+    exit: 'بازگشت به حساب من'
   error:
-    not_allowed: 'این حساب کاربری قابل شخصیت‌سازی نیست.'
+    not_allowed: 'این حساب نمی‌تواند تقلید شود.'
 
 ur:
   field:
     account:
       label: اکاؤنٹ
   action:
-    submit: 'نقل کریں'
+    submit: 'شخصیت اختیار کریں'
     exit: 'میرے اکاؤنٹ پر واپس جائیں'
   error:
-    not_allowed: 'اس اکاؤنٹ کی نقل نہیں کی جا سکتی۔'
+    not_allowed: 'یہ اکاؤنٹ نقل نہیں کیا جا سکتا۔'
 
 ja:
   field:
     account:
       label: アカウント
   action:
-    submit: なりすます
+    submit: 本人確認を行う
     exit: マイアカウントに戻る
   error:
-    not_allowed: このアカウントはなりすませません。
+    not_allowed: このアカウントは模倣できません。
 
 ko:
   field:
     account:
       label: 계정
   action:
-    submit: '가짜 사용자로 로그인'
+    submit: '신원 확인하기'
     exit: '내 계정으로 돌아가기'
   error:
-    not_allowed: '이 계정은 가짜 사용자로 로그인할 수 없습니다.'
+    not_allowed: '이 계정은 모방할 수 없습니다.'
 
 bn:
   field:
     account:
       label: অ্যাকাউন্ট
   action:
-    submit: 'প্রতিনিধিত্ব করুন'
+    submit: 'পরিচয় গ্রহণ করুন'
     exit: 'আমার অ্যাকাউন্টে ফিরে যান'
   error:
-    not_allowed: 'এই অ্যাকাউন্টের প্রতিনিধিত্ব করা সম্ভব নয়।'
+    not_allowed: 'এই অ্যাকাউন্টের নকল তৈরি করা যাবে না।'
 
 th:
   field:
     account:
       label: บัญชี
   action:
-    submit: เลียนแบบ
-    exit: กลับไปยังบัญชีของฉัน
+    submit: รับตัวตน
+    exit: กลับสู่บัญชีของฉัน
   error:
-    not_allowed: บัญชีนี้ไม่สามารถถูกเลียนแบบได้.
+    not_allowed: บัญชีนี้ไม่สามารถเลียนแบบได้.
 
 de:
   field:
     account:
       label: Konto
   action:
-    submit: Impersonieren
+    submit: 'Identität übernehmen'
     exit: 'Zurück zu meinem Konto'
   error:
-    not_allowed: 'Dieses Konto kann nicht impersoniert werden.'
+    not_allowed: 'Dieses Konto kann nicht imitiert werden.'
 
 fi:
   field:
     account:
       label: Tili
   action:
-    submit: Esittäydy
-    exit: 'Takaisin tiliini'
+    submit: 'Ota identiteetti'
+    exit: 'Palaa tililleni'
   error:
-    not_allowed: 'Tätä tiliä ei voi esittää.'
+    not_allowed: 'Tätä tiliä ei voi jäljitellä.'
 
 ru:
   field:
     account:
       label: 'Учетная запись'
   action:
-    submit: 'Выдать права'
+    submit: 'Принять личность'
     exit: 'Вернуться к моей учетной записи'
   error:
-    not_allowed: 'Эту учетную запись нельзя использовать для выдачи прав.'
+    not_allowed: 'Эту учетную запись нельзя подделать.'
 
 pl:
   field:
     account:
       label: Konto
   action:
-    submit: Zastąpienie
+    submit: 'Przyjmij tożsamość'
     exit: 'Powrót do mojego konta'
   error:
-    not_allowed: 'To konto nie może być zastąpione.'
+    not_allowed: 'Nie można naśladować tego konta.'
 
 es:
   field:
     account:
       label: Cuenta
   action:
-    submit: Suplantar
-    exit: 'Volver a mi cuenta'
+    submit: 'Tomar la identidad'
+    exit: 'Regresar a mi cuenta'
   error:
-    not_allowed: 'Esta cuenta no puede ser suplantada.'
+    not_allowed: 'Esta cuenta no puede ser imitada.'
 
 it:
   field:
     account:
       label: Account
   action:
-    submit: Impersonifica
+    submit: "Prendi l'identità"
     exit: 'Torna al mio account'
   error:
-    not_allowed: 'Questo account non può essere impersonificato.'
+    not_allowed: 'Questo account non può essere imitato.'
 
 pt_BR:
   field:
     account:
       label: Conta
   action:
-    submit: Imitar
-    exit: 'Voltar para minha conta'
+    submit: 'Assumir a identidade'
+    exit: 'Voltar à minha conta'
   error:
     not_allowed: 'Esta conta não pode ser imitada.'
 
@@ -195,8 +195,8 @@ tr:
     account:
       label: Hesap
   action:
-    submit: 'Taklit et'
-    exit: 'Hesabıma geri dön'
+    submit: 'Kimliği Al'
+    exit: 'Hesabıma Dön'
   error:
     not_allowed: 'Bu hesap taklit edilemez.'
 
@@ -205,27 +205,27 @@ vi:
     account:
       label: 'Tài khoản'
   action:
-    submit: 'Thay mặt'
+    submit: 'Lấy danh tính'
     exit: 'Quay lại tài khoản của tôi'
   error:
-    not_allowed: 'Tài khoản này không thể được thay mặt.'
+    not_allowed: 'Tài khoản này không thể bị bắt chước.'
 
 id:
   field:
     account:
       label: Akun
   action:
-    submit: 'Menjadi perwakilan'
+    submit: 'Ambil identitas'
     exit: 'Kembali ke akun saya'
   error:
-    not_allowed: 'Akun ini tidak dapat dijadikan perwakilan.'
+    not_allowed: 'Akun ini tidak dapat ditiru.'
 
 nl:
   field:
     account:
       label: Account
   action:
-    submit: Imiteren
+    submit: 'Identiteit aannemen'
     exit: 'Terug naar mijn account'
   error:
-    not_allowed: 'Dit account kan niet geïmiteerd worden.'
+    not_allowed: 'Dit account kan niet nagebootst worden.'

@@ -16,9 +16,9 @@ ar:
 bn:
   field:
     email:
-      label: 'আপনার ইমেইল'
+      label: 'আপনার ইমেল'
   error:
-    email: 'এই ইমেইল ঠিকানা বৈধ নয়।'
+    email: 'এই ইমেল ঠিকানা বৈধ নয়।'
 
 de:
   field:
@@ -61,14 +61,14 @@ he:
     email:
       label: 'האימייל שלך'
   error:
-    email: 'כתובת האימייל הזו אינה תקפה.'
+    email: 'כתובת האימייל הזו איננה תקפה.'
 
 hi:
   field:
     email:
       label: 'आपका ईमेल'
   error:
-    email: 'यह ईमेल पता मान्य नहीं है।'
+    email: 'इस ईमेल पते में त्रुटि है।'
 
 id:
   field:
@@ -96,33 +96,33 @@ ko:
     email:
       label: '이메일 주소'
   error:
-    email: '유효하지 않은 이메일 주소입니다.'
+    email: '이 이메일 주소는 유효하지 않습니다.'
 
 nl:
   field:
     email:
-      label: 'Je e-mailadres'
+      label: 'Uw e-mailadres'
   error:
     email: 'Dit e-mailadres is ongeldig.'
 
 pl:
   field:
     email:
-      label: 'Twój adres e-mail'
+      label: 'Twój e-mail'
   error:
     email: 'Ten adres e-mail jest nieprawidłowy.'
 
 pt_BR:
   field:
     email:
-      label: 'Seu e-mail'
+      label: 'Seu email'
   error:
-    email: 'Este endereço de e-mail não é válido.'
+    email: 'Este endereço de email não é válido.'
 
 ru:
   field:
     email:
-      label: 'Ваш Email'
+      label: 'Ваш email'
   error:
     email: 'Этот адрес электронной почты недействителен.'
 
@@ -145,7 +145,7 @@ ur:
     email:
       label: 'آپ کا ای میل'
   error:
-    email: 'یہ ای میل پتہ درست نہیں ہے۔'
+    email: 'یہ ای میل ایڈریس درست نہیں ہے۔'
 
 vi:
   field:
@@ -157,6 +157,6 @@ vi:
 zh:
   field:
     email:
-      label: 您的电子邮件
+      label: 您的邮箱
   error:
-    email: 此电子邮件地址无效。
+    email: 此邮箱地址无效。

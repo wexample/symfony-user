@@ -27,8 +27,8 @@ zh:
   action:
     submit: 登录
   error:
-    not_allowed: 无法登录该账户。
-    invalid_csrf: 表单已过期，请重新加载页面并重试。
+    not_allowed: 该账户无法登录。
+    invalid_csrf: 表单已过期，请刷新页面并重试。
 
 ar:
   field:
@@ -45,10 +45,10 @@ hi:
     account:
       label: खाता
   action:
-    submit: 'साइन इन करें'
+    submit: 'लॉग इन करें'
   error:
-    not_allowed: 'इस खाते में साइन इन नहीं किया जा सकता।'
-    invalid_csrf: 'फॉर्म की अवधि समाप्त हो गई है, पृष्ठ को फिर से लोड करें और फिर से प्रयास करें।'
+    not_allowed: 'इस खाते से लॉग इन नहीं किया जा सकता।'
+    invalid_csrf: 'फॉर्म की अवधि समाप्त हो गई है, कृपया पृष्ठ को रिफ्रेश करें और पुनः प्रयास करें।'
 
 he:
   field:
@@ -63,12 +63,12 @@ he:
 fa:
   field:
     account:
-      label: 'حساب کاربری'
+      label: حساب
   action:
     submit: ورود
   error:
-    not_allowed: 'این حساب کاربری قادر به ورود نیست.'
-    invalid_csrf: 'فرم منقضی شده است، صفحه را دوباره بارگذاری کنید و دوباره تلاش کنید.'
+    not_allowed: 'این حساب قابل ورود نیست.'
+    invalid_csrf: 'فرم منقضی شده است، صفحه را بارگذاری مجدد کنید و دوباره تلاش کنید.'
 
 ur:
   field:
@@ -77,17 +77,17 @@ ur:
   action:
     submit: 'لاگ ان کریں'
   error:
-    not_allowed: 'اس اکاؤنٹ میں لاگ ان نہیں کیا جا سکتا۔'
-    invalid_csrf: 'فارم کی مدت ختم ہو گئی ہے، صفحہ دوبارہ لوڈ کریں اور دوبارہ کوشش کریں۔'
+    not_allowed: 'اس اکاؤنٹ کو لاگ ان نہیں کیا جا سکتا۔'
+    invalid_csrf: 'فارم کی مدت ختم ہو گئی ہے، صفحہ کو دوبارہ لوڈ کریں اور دوبارہ کوشش کریں۔'
 
 ja:
   field:
     account:
       label: アカウント
   action:
-    submit: サインイン
+    submit: ログインする
   error:
-    not_allowed: このアカウントにはサインインできません。
+    not_allowed: このアカウントは接続できません。
     invalid_csrf: フォームの有効期限が切れました。ページを再読み込みして再試行してください。
 
 ko:
@@ -97,28 +97,28 @@ ko:
   action:
     submit: 로그인
   error:
-    not_allowed: '이 계정으로 로그인할 수 없습니다.'
-    invalid_csrf: '양식의 유효 기간이 만료되었습니다. 페이지를 새로 고치고 다시 시도하세요.'
+    not_allowed: '이 계정은 연결될 수 없습니다.'
+    invalid_csrf: '폼이 만료되었습니다. 페이지를 새로 고치고 다시 시도하세요.'
 
 bn:
   field:
     account:
       label: অ্যাকাউন্ট
   action:
-    submit: 'সাইন ইন করুন'
+    submit: 'লগ ইন করুন'
   error:
-    not_allowed: 'এই অ্যাকাউন্টে সাইন ইন করা যাবে না।'
-    invalid_csrf: 'ফর্মটির মেয়াদ শেষ হয়ে গেছে, পৃষ্ঠা রিফ্রেশ করে আবার চেষ্টা করুন।'
+    not_allowed: 'এই অ্যাকাউন্টে লগ ইন করা যাবে না।'
+    invalid_csrf: 'ফরমের সময়সীমা শেষ হয়ে গেছে, পৃষ্ঠা রিফ্রেশ করুন এবং আবার চেষ্টা করুন।'
 
 th:
   field:
     account:
-      label: บัญชีผู้ใช้
+      label: บัญชี
   action:
     submit: เข้าสู่ระบบ
   error:
-    not_allowed: ไม่สามารถเข้าสู่ระบบด้วยบัญชีนี้ได้
-    invalid_csrf: 'แบบฟอร์มหมดอายุแล้ว กรุณารีโหลดหน้าและลองอีกครั้ง.'
+    not_allowed: ไม่สามารถเข้าสู่ระบบบัญชีนี้ได้.
+    invalid_csrf: 'แบบฟอร์มหมดอายุแล้ว กรุณารีเฟรชหน้าและลองอีกครั้ง.'
 
 de:
   field:
@@ -127,7 +127,7 @@ de:
   action:
     submit: Anmelden
   error:
-    not_allowed: 'Auf dieses Konto kann nicht zugegriffen werden.'
+    not_allowed: 'Dieses Konto kann nicht angemeldet werden.'
     invalid_csrf: 'Das Formular ist abgelaufen, laden Sie die Seite neu und versuchen Sie es erneut.'
 
 fi:
@@ -143,12 +143,12 @@ fi:
 ru:
   field:
     account:
-      label: 'Учётная запись'
+      label: 'Учетная запись'
   action:
     submit: Войти
   error:
-    not_allowed: 'В эту учётную запись нельзя войти.'
-    invalid_csrf: 'Форма истекла, обновите страницу и попробуйте снова.'
+    not_allowed: 'Эта учетная запись не может быть подключена.'
+    invalid_csrf: 'Форма истекла, перезагрузите страницу и попробуйте снова.'
 
 pl:
   field:
@@ -157,8 +157,8 @@ pl:
   action:
     submit: 'Zaloguj się'
   error:
-    not_allowed: 'Nie można się zalogować na to konto.'
-    invalid_csrf: 'Formularz wygasł, przeładuj stronę i spróbuj ponownie.'
+    not_allowed: 'To konto nie może być używane do logowania.'
+    invalid_csrf: 'Formularz wygasł, odśwież stronę i spróbuj ponownie.'
 
 es:
   field:
@@ -167,8 +167,8 @@ es:
   action:
     submit: 'Iniciar sesión'
   error:
-    not_allowed: 'Esta cuenta no puede iniciar sesión.'
-    invalid_csrf: 'El formulario ha expirado, recarga la página e inténtalo de nuevo.'
+    not_allowed: 'Esta cuenta no puede ser conectada.'
+    invalid_csrf: 'El formulario ha expirado, recarga la página y vuelve a intentarlo.'
 
 it:
   field:
@@ -177,7 +177,7 @@ it:
   action:
     submit: Accedi
   error:
-    not_allowed: 'Non è possibile accedere a questo account.'
+    not_allowed: 'Questo account non può essere connesso.'
     invalid_csrf: 'Il modulo è scaduto, ricarica la pagina e riprova.'
 
 pt_BR:
@@ -187,7 +187,7 @@ pt_BR:
   action:
     submit: Entrar
   error:
-    not_allowed: 'Esta conta não pode ser acessada.'
+    not_allowed: 'Esta conta não pode ser conectada.'
     invalid_csrf: 'O formulário expirou, recarregue a página e tente novamente.'
 
 tr:
@@ -195,10 +195,10 @@ tr:
     account:
       label: Hesap
   action:
-    submit: 'Giriş yap'
+    submit: 'Giriş Yap'
   error:
-    not_allowed: 'Bu hesaba giriş yapılamaz.'
-    invalid_csrf: 'Form süresi dolmuş, sayfayı yenileyin ve tekrar deneyin.'
+    not_allowed: 'Bu hesap bağlanamaz.'
+    invalid_csrf: 'Form süresi doldu, sayfayı yenileyin ve tekrar deneyin.'
 
 vi:
   field:
@@ -217,8 +217,8 @@ id:
   action:
     submit: Masuk
   error:
-    not_allowed: 'Akun ini tidak dapat digunakan untuk masuk.'
-    invalid_csrf: 'Form telah kedaluwarsa, muat ulang halaman dan coba lagi.'
+    not_allowed: 'Akun ini tidak dapat dihubungkan.'
+    invalid_csrf: 'Formulir telah kedaluwarsa, muat ulang halaman dan coba lagi.'
 
 nl:
   field:
@@ -227,5 +227,5 @@ nl:
   action:
     submit: Inloggen
   error:
-    not_allowed: 'Met dit account kan niet worden ingelogd.'
-    invalid_csrf: 'Het formulier is verlopen, ververs de pagina en probeer het opnieuw.'
+    not_allowed: 'Dit account kan niet worden ingelogd.'
+    invalid_csrf: 'Het formulier is verlopen, laad de pagina opnieuw en probeer het opnieuw.'

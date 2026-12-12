@@ -11,104 +11,104 @@ fr:
 zh:
   subject: 您的账户已准备好
   intro: 为您创建了一个账户。请点击此链接选择您的密码：
-  validity: '它有效一次，直到 %date%。过了这个日期，请向创建您账户的人请求一个新的密码。'
+  validity: '它只有效一次，直到 %date%。过了这个日期，请向创建您账户的人请求一个新链接。'
 
 ar:
   subject: 'حسابك جاهز'
-  intro: 'تم إنشاء حساب لك. اتبع هذا الرابط لاختيار كلمة المرور الخاصة بك:'
-  validity: 'يعمل مرة واحدة، حتى %date%. بعد ذلك التاريخ، اطلب من الشخص الذي أنشأ حسابك الحصول على واحدة جديدة.'
+  intro: 'تم إنشاء حساب لك. اتبع هذا الرابط لاختيار كلمة مرورك:'
+  validity: 'يعمل مرة واحدة، حتى %date%. بعد هذه التاريخ، اطلب رابطًا جديدًا من الشخص الذي أنشأ حسابك.'
 
 hi:
   subject: 'आपका खाता तैयार है'
   intro: 'आपके लिए एक खाता बनाया गया है। अपना पासवर्ड चुनने के लिए इस लिंक का पालन करें:'
-  validity: 'यह एक बार काम करता है, %date% तक। उस तारीख के बाद, अपने खाते को बनाने वाले व्यक्ति से नया पासवर्ड मांगें।'
+  validity: 'यह एक बार काम करता है, %date% तक। इस तारीख के बाद, अपने खाते को बनाने वाले व्यक्ति से एक नया लिंक मांगें।'
 
 he:
   subject: 'החשבון שלך מוכן'
-  intro: 'נפתח עבורך חשבון. עקוב אחרי הקישור הזה כדי לבחור סיסמה:'
-  validity: 'זה עובד פעם אחת, עד %date%. לאחר התאריך הזה, בקש מהאדם שפתח את החשבון שלך סיסמה חדשה.'
+  intro: 'נוצר חשבון עבורך. עקוב אחרי הקישור הזה כדי לבחור את הסיסמה שלך:'
+  validity: 'זה פועל פעם אחת, עד ל-%date%. אחרי תאריך זה, בקש קישור חדש מהאדם שיצר את החשבון שלך.'
 
 fa:
-  subject: 'حساب کاربری شما آماده است'
-  intro: 'یک حساب برای شما ایجاد شده است. برای انتخاب رمز عبور خود به این لینک مراجعه کنید:'
-  validity: 'این یک بار کار می کند، تا %date%. پس از آن تاریخ، از شخصی که حساب شما را ایجاد کرده است، یک رمز جدید بخواهید.'
+  subject: 'حساب شما آماده است'
+  intro: 'یک حساب برای شما ایجاد شده است. این لینک را دنبال کنید تا رمز عبور خود را انتخاب کنید:'
+  validity: 'این لینک یک بار کار می‌کند، تا %date%. پس از این تاریخ، از شخصی که حساب شما را ایجاد کرده است، یک لینک جدید درخواست کنید.'
 
 ur:
   subject: 'آپ کا اکاؤنٹ تیار ہے'
-  intro: 'آپ کے لیے ایک اکاؤنٹ بنایا گیا ہے۔ اپنا پاس ورڈ منتخب کرنے کے لیے اس لنک پر جائیں:'
-  validity: 'یہ ایک بار کام کرتا ہے، %date% تک۔ اس تاریخ کے بعد، اپنے اکاؤنٹ بنانے والے سے نئے کے لیے پوچھیں۔'
+  intro: 'ایک اکاؤنٹ آپ کے لیے بنایا گیا ہے۔ اپنا پاس ورڈ منتخب کرنے کے لیے اس لنک پر عمل کریں:'
+  validity: 'یہ ایک بار کام کرتا ہے، %date% تک۔ اس تاریخ کے بعد، اپنے اکاؤنٹ کو بنانے والے شخص سے نیا لنک طلب کریں۔'
 
 ja:
-  subject: アカウントが準備できました
-  intro: アカウントが作成されました。パスワードを選択するには、このリンクに従ってください：
-  validity: 一度だけ機能します。%date%まで有効です。それ以降は、アカウントを作成した人に新しいものを依頼してください。
+  subject: あなたのアカウントが準備完了です
+  intro: あなたのためにアカウントが作成されました。このリンクをクリックしてパスワードを選択してください：
+  validity: これは一度だけ機能します。%date%まで有効です。この日を過ぎたら、あなたのアカウントを作成した人に新しいリンクを要求してください。
 
 ko:
   subject: '귀하의 계정이 준비되었습니다'
-  intro: '귀하를 위한 계정이 생성되었습니다. 비밀번호를 선택하려면 이 링크를 따르세요:'
-  validity: '한 번만 사용할 수 있으며, %date%까지 유효합니다. 그 날짜가 지나면 계정을 생성한 사람에게 새 비밀번호를 요청하세요.'
+  intro: '귀하를 위해 계정이 생성되었습니다. 다음 링크를 따라 비밀번호를 선택하세요 :'
+  validity: '이 링크는 한 번만 사용 가능하며, %date%까지 유효합니다. 이 날짜가 지난 후에는 귀하의 계정을 생성한 사람에게 새로운 링크를 요청하세요.'
 
 bn:
   subject: 'আপনার অ্যাকাউন্ট প্রস্তুত'
   intro: 'আপনার জন্য একটি অ্যাকাউন্ট তৈরি করা হয়েছে। আপনার পাসওয়ার্ড নির্বাচন করতে এই লিঙ্কটি অনুসরণ করুন:'
-  validity: 'এটি একবার কাজ করে, %date% পর্যন্ত। ওই তারিখের পরে, আপনার অ্যাকাউন্ট তৈরি করা ব্যক্তির কাছে একটি নতুন পাসওয়ার্ডের জন্য অনুরোধ করুন।'
+  validity: 'এটি একবার কাজ করবে, %date% পর্যন্ত। এই তারিখের পরে, আপনার অ্যাকাউন্ট তৈরি করা ব্যক্তির কাছে একটি নতুন লিঙ্কের জন্য অনুরোধ করুন।'
 
 th:
   subject: บัญชีของคุณพร้อมใช้งานแล้ว
-  intro: 'บัญชีถูกสร้างขึ้นสำหรับคุณแล้ว คลิกที่ลิงก์นี้เพื่อตั้งรหัสผ่านของคุณ:'
-  validity: 'ใช้ได้ครั้งเดียว จนถึง %date% หลังจากวันนั้น ให้ติดต่อผู้ที่สร้างบัญชีของคุณเพื่อขอรหัสใหม่.'
+  intro: 'บัญชีถูกสร้างขึ้นสำหรับคุณ ให้ติดตามลิงก์นี้เพื่อเลือกสร้างรหัสผ่านของคุณ:'
+  validity: 'ใช้ได้เพียงครั้งเดียว จนถึงวันที่ %date% หลังจากวันนั้น ให้ขอรับลิงก์ใหม่จากผู้ที่สร้างบัญชีของคุณ.'
 
 de:
   subject: 'Ihr Konto ist bereit'
   intro: 'Ein Konto wurde für Sie erstellt. Folgen Sie diesem Link, um Ihr Passwort auszuwählen:'
-  validity: 'Es funktioniert einmalig, bis %date%. Nach diesem Datum wenden Sie sich bitte an die Person, die Ihr Konto erstellt hat, um ein neues zu erhalten.'
+  validity: 'Es funktioniert einmalig bis zum %date%. Nach diesem Datum fordern Sie einen neuen Link von der Person an, die Ihr Konto erstellt hat.'
 
 fi:
   subject: 'Tilisi on valmis'
   intro: 'Sinulle on luotu tili. Seuraa tätä linkkiä valitaksesi salasanasi:'
-  validity: 'Se toimii kerran, kunnes %date%. Tämän päivämäärän jälkeen kysy tilisi luoneelta henkilöltä uutta.'
+  validity: 'Se toimii kerran, aina %date% asti. Tämän jälkeen pyydä uusi linkki tilisi luoneelta henkilöltä.'
 
 ru:
   subject: 'Ваш аккаунт готов'
-  intro: 'Для вас был создан аккаунт. Перейдите по этой ссылке, чтобы выбрать пароль:'
-  validity: 'Он работает один раз, до %date%. После этой даты попросите человека, который создал ваш аккаунт, выдать новый.'
+  intro: 'Для вас был создан аккаунт. Следуйте по этой ссылке, чтобы выбрать свой пароль:'
+  validity: 'Он действует один раз, до %date%. После этой даты запросите новую ссылку у человека, который создал ваш аккаунт.'
 
 pl:
   subject: 'Twoje konto jest gotowe'
-  intro: 'Zostało dla Ciebie utworzone konto. Kliknij ten link, aby wybrać hasło:'
-  validity: 'Działa jednorazowo, do %date%. Po tej dacie poproś osobę, która utworzyła Twoje konto, o nowe.'
+  intro: 'Konto zostało dla Ciebie utworzone. Śledź ten link, aby wybrać swoje hasło:'
+  validity: 'Działa jednorazowo, do %date%. Po tej dacie poproś osobę, która utworzyła Twoje konto, o nowy link.'
 
 es:
   subject: 'Tu cuenta está lista'
-  intro: 'Se creó una cuenta para ti. Sigue este enlace para elegir tu contraseña:'
-  validity: 'Funciona una vez, hasta %date%. Después de esa fecha, pide a la persona que creó tu cuenta uno nuevo.'
+  intro: 'Se ha creado una cuenta para ti. Sigue este enlace para elegir tu contraseña:'
+  validity: 'Funciona una vez, hasta el %date%. Pasada esta fecha, solicita un nuevo enlace a la persona que creó tu cuenta.'
 
 it:
   subject: 'Il tuo account è pronto'
   intro: 'È stato creato un account per te. Segui questo link per scegliere la tua password:'
-  validity: 'Funziona una sola volta, fino a %date%. Dopo quella data, chiedi alla persona che ha creato il tuo account un nuovo codice.'
+  validity: 'Funziona una sola volta, fino al %date%. Trascorsa questa data, richiedi un nuovo link alla persona che ha creato il tuo account.'
 
 pt_BR:
   subject: 'Sua conta está pronta'
   intro: 'Uma conta foi criada para você. Siga este link para escolher sua senha:'
-  validity: 'Funciona uma vez, até %date%. Após essa data, peça à pessoa que criou sua conta um novo.'
+  validity: 'Ele funciona uma vez, até %date%. Após esta data, solicite um novo link à pessoa que criou sua conta.'
 
 tr:
   subject: 'Hesabınız hazır'
   intro: 'Sizin için bir hesap oluşturuldu. Şifrenizi seçmek için bu bağlantıyı takip edin:'
-  validity: 'Bu bir kez çalışır, %date% tarihine kadar. Bu tarihten sonra, hesabınızı oluşturan kişiden yenisini isteyin.'
+  validity: 'Bu bir kez çalışır, %date% tarihine kadar. Bu tarihten sonra, hesabınızı oluşturan kişiden yeni bir bağlantı isteyin.'
 
 vi:
   subject: 'Tài khoản của bạn đã sẵn sàng'
-  intro: 'Một tài khoản đã được tạo cho bạn. Theo liên kết này để chọn mật khẩu của bạn:'
-  validity: 'Nó chỉ có hiệu lực một lần, cho đến %date%. Sau ngày đó, hãy hỏi người đã tạo tài khoản của bạn để lấy mã mới.'
+  intro: 'Một tài khoản đã được tạo cho bạn. Làm theo liên kết này để chọn mật khẩu của bạn:'
+  validity: 'Nó chỉ hoạt động một lần, cho đến %date%. Sau ngày này, hãy yêu cầu một liên kết mới từ người đã tạo tài khoản của bạn.'
 
 id:
   subject: 'Akun Anda sudah siap'
   intro: 'Sebuah akun telah dibuat untuk Anda. Ikuti tautan ini untuk memilih kata sandi Anda:'
-  validity: 'Ini berfungsi sekali, sampai %date%. Setelah tanggal itu, minta kepada orang yang membuat akun Anda untuk yang baru.'
+  validity: 'Ini berlaku sekali, hingga %date%. Setelah tanggal ini, minta tautan baru kepada orang yang telah membuat akun Anda.'
 
 nl:
   subject: 'Uw account is klaar'
   intro: 'Er is een account voor u aangemaakt. Volg deze link om uw wachtwoord te kiezen:'
-  validity: 'Het werkt één keer, tot %date%. Na die datum, vraag de persoon die uw account heeft aangemaakt om een nieuwe.'
+  validity: 'Het werkt één keer, tot %date%. Na deze datum vraagt u een nieuwe link aan bij de persoon die uw account heeft aangemaakt.'

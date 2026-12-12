@@ -35,32 +35,32 @@ zh:
     submit: 保存角色
   error:
     refused:
-      role_not_assignable: 此角色无法分配给你。
-      email_domain_not_allowed: 此角色需要使用其他域的地址。
-      exclusive_roles: 这两个角色不能同时拥有。
-      target_out_of_scope: 该账户不属于你管理。
-      self_deactivation: 账户无法自我停用。
-      self_demotion: 账户无法自己撤销角色。
+      role_not_assignable: 此角色无法分配给您。
+      email_domain_not_allowed: 此角色需要来自其他域的地址。
+      exclusive_roles: 这两个角色无法同时存在。
+      target_out_of_scope: 此账户无法由您管理。
+      self_deactivation: 账户无法自我禁用。
+      self_demotion: 账户无法撤回自己的角色。
       last_protected_role_holder: 此角色将没有活跃的持有者。
-      account_inactive: 该账户无法登录，因此不会收到邮件。
+      account_inactive: 此账户无法登录，未向其发送任何邮件。
   success:
     message: 角色已保存。
 
 ar:
   action:
-    submit: 'حفظ الأدوار'
+    submit: 'تسجيل الأدوار'
   error:
     refused:
       role_not_assignable: 'هذا الدور ليس من حقك منحه.'
-      email_domain_not_allowed: 'هذا الدور يتطلب عنوان من نطاق آخر.'
-      exclusive_roles: 'لا يمكن أن تُحمل هذان الدوران معًا.'
+      email_domain_not_allowed: 'هذا الدور يتطلب عنوان بريد إلكتروني من نطاق آخر.'
+      exclusive_roles: 'هاتان الدوران لا يمكن أن يجتمعا أبداً.'
       target_out_of_scope: 'هذا الحساب ليس من حقك إدارته.'
-      self_deactivation: 'لا يمكن للحساب أن يعطل نفسه.'
-      self_demotion: 'لا يمكن للحساب أن يسحب دوره من نفسه.'
-      last_protected_role_holder: 'سيبقى هذا الدور بلا حامل نشط.'
-      account_inactive: 'لا يمكن لهذا الحساب تسجيل الدخول، لذا لا يتلقى أي بريد.'
+      self_deactivation: 'لا يمكن لحساب أن يُعطّل نفسه.'
+      self_demotion: 'لا يمكن لحساب أن يزيل دوره الخاص.'
+      last_protected_role_holder: 'سيبقى هذا الدور بدون حامل نشط.'
+      account_inactive: 'لا يمكن لهذا الحساب تسجيل الدخول، ولن يتم إرسال أي بريد إلكتروني له.'
   success:
-    message: 'تم حفظ الأدوار.'
+    message: 'تم تسجيل الأدوار.'
 
 hi:
   action:
@@ -68,13 +68,13 @@ hi:
   error:
     refused:
       role_not_assignable: 'यह भूमिका आपके देने के लिए नहीं है।'
-      email_domain_not_allowed: 'इस भूमिका के लिए किसी अन्य डोमेन का पता चाहिए।'
-      exclusive_roles: 'ये दो भूमिकाएँ कभी एक साथ नहीं रखी जातीं।'
-      target_out_of_scope: 'यह खाता आपकी प्रशासनिक सीमा में नहीं है।'
-      self_deactivation: 'एक खाता स्वयं को निष्क्रिय नहीं कर सकता।'
-      self_demotion: 'एक खाता अपनी भूमिका नहीं ले सकता।'
-      last_protected_role_holder: 'यह भूमिका बिना सक्रिय धारक के छोड़ दी जाएगी।'
-      account_inactive: 'यह खाता साइन इन नहीं कर सकता, इसलिए इसे कोई मेल नहीं भेजा जाता।'
+      email_domain_not_allowed: 'यह भूमिका एक अन्य डोमेन के पते की आवश्यकता है।'
+      exclusive_roles: 'ये दोनों भूमिकाएँ कभी साथ नहीं जातीं।'
+      target_out_of_scope: 'यह खाता आपके प्रशासन में नहीं है।'
+      self_deactivation: 'एक खाता खुद को निष्क्रिय नहीं कर सकता।'
+      self_demotion: 'एक खाता अपनी स्वयं की भूमिका नहीं हटा सकता।'
+      last_protected_role_holder: 'यह भूमिका बिना सक्रिय धारक के रह जाएगी।'
+      account_inactive: 'यह खाता लॉगिन नहीं कर सकता, इसे कोई ईमेल नहीं भेजा जाएगा।'
   success:
     message: 'भूमिकाएँ सहेजी गईं।'
 
@@ -83,126 +83,126 @@ he:
     submit: 'שמור את התפקידים'
   error:
     refused:
-      role_not_assignable: 'תפקיד זה אינו בר השמה עבורך.'
-      email_domain_not_allowed: 'תפקיד זה דורש כתובת מדומיין אחר.'
-      exclusive_roles: 'שני התפקידים הללו לא יכולים להתקיים יחד.'
-      target_out_of_scope: 'חשבון זה אינו שלך לנהל.'
-      self_deactivation: 'חשבון אינו יכול לבטל את עצמו.'
-      self_demotion: 'חשבון אינו יכול לקחת את התפקיד שלו בעצמו.'
-      last_protected_role_holder: 'תפקיד זה יישאר ללא מחזיק פעיל.'
-      account_inactive: 'חשבון זה אינו יכול להתחבר, ולכן אינו מקבל דואר.'
+      role_not_assignable: 'התפקיד הזה לא שלך לתת.'
+      email_domain_not_allowed: 'התפקיד הזה דורש כתובת מדומיין אחר.'
+      exclusive_roles: 'שני התפקידים הללו לא יכולים להיות יחד.'
+      target_out_of_scope: 'החשבון הזה לא שלך לנהל.'
+      self_deactivation: 'חשבון לא יכול להשבית את עצמו.'
+      self_demotion: 'חשבון לא יכול למשוך את התפקיד שלו.'
+      last_protected_role_holder: 'התפקיד הזה יישאר בלי מחזיק פעיל.'
+      account_inactive: 'החשבון הזה לא יכול להתחבר, לא נשלח לו שום אימייל.'
   success:
     message: 'התפקידים נשמרו.'
 
 fa:
   action:
-    submit: 'ذخیره نقش‌ها'
+    submit: 'نقش‌ها را ثبت کنید'
   error:
     refused:
-      role_not_assignable: 'این نقش متعلق به شما نیست که بتوانید آن را اعطا کنید.'
-      email_domain_not_allowed: 'این نقش به آدرس دامنه دیگری نیاز دارد.'
-      exclusive_roles: 'این دو نقش هرگز به طور همزمان نگهداری نمی‌شوند.'
+      role_not_assignable: 'این نقش متعلق به شما نیست که ارائه دهید.'
+      email_domain_not_allowed: 'این نقش به یک آدرس از دامنه‌ای دیگر نیاز دارد.'
+      exclusive_roles: 'این دو نقش هرگز با هم نمی‌آیند.'
       target_out_of_scope: 'این حساب متعلق به شما نیست که مدیریت کنید.'
-      self_deactivation: 'یک حساب نمی‌تواند خود را غیرفعال کند.'
-      self_demotion: 'یک حساب نمی‌تواند نقش خود را از خود بگیرد.'
-      last_protected_role_holder: 'این نقش بدون دارنده‌ی فعال رها خواهد شد.'
-      account_inactive: 'این حساب نمی‌تواند وارد شود، بنابراین هیچ ایمیلی ارسال نمی‌شود.'
+      self_deactivation: 'یک حساب نمی‌تواند خودش را غیرفعال کند.'
+      self_demotion: 'یک حساب نمی‌تواند نقش خود را حذف کند.'
+      last_protected_role_holder: 'این نقش بدون دارنده فعال باقی می‌ماند.'
+      account_inactive: 'این حساب نمی‌تواند وارد شود، هیچ ایمیلی برای او ارسال نمی‌شود.'
   success:
-    message: 'نقش‌ها ذخیره شدند.'
+    message: 'نقش‌ها ثبت شدند.'
 
 ur:
   action:
     submit: 'کردار محفوظ کریں'
   error:
     refused:
-      role_not_assignable: 'یہ کردار آپ کو دینے کے لئے نہیں ہے۔'
-      email_domain_not_allowed: 'اس کردار کے لئے دوسرے ڈومین کا ایڈریس درکار ہے۔'
-      exclusive_roles: 'یہ دونوں کردار کبھی ایک ساتھ نہیں رکھے جا سکتے۔'
-      target_out_of_scope: 'یہ اکاؤنٹ آپ کا انتظام کرنے کے لئے نہیں ہے۔'
-      self_deactivation: 'ایک اکاؤنٹ خود کو غیر فعال نہیں کر سکتا۔'
-      self_demotion: 'ایک اکاؤنٹ اپنے کردار کو نہیں لے سکتا۔'
-      last_protected_role_holder: 'یہ کردار بغیر کسی فعال حامل کے چھوڑ دیا جائے گا۔'
-      account_inactive: 'یہ اکاؤنٹ سائن ان نہیں کر سکتا، اس لئے اسے کوئی میل نہیں بھیجی گئی۔'
+      role_not_assignable: 'یہ کردار آپ کو دینے کے لیے نہیں ہے۔'
+      email_domain_not_allowed: 'اس کردار کے لیے دوسرے ڈومین کا ایڈریس درکار ہے۔'
+      exclusive_roles: 'یہ دونوں کردار کبھی ایک ساتھ نہیں ہوتے۔'
+      target_out_of_scope: 'یہ اکاؤنٹ آپ کا انتظام کرنے کے لیے نہیں ہے۔'
+      self_deactivation: 'کوئی اکاؤنٹ خود کو غیر فعال نہیں کر سکتا۔'
+      self_demotion: 'کوئی اکاؤنٹ اپنے ہی کردار کو نہیں ہٹا سکتا۔'
+      last_protected_role_holder: 'یہ کردار کسی فعال حامل کے بغیر رہ جائے گا۔'
+      account_inactive: 'یہ اکاؤنٹ لاگ ان نہیں ہو سکتا، کوئی میل نہیں بھیجا جائے گا۔'
   success:
-    message: 'کردار محفوظ کر لئے گئے۔'
+    message: 'کردار محفوظ کر لیے گئے۔'
 
 ja:
   action:
-    submit: 役割を保存
+    submit: ロールを保存
   error:
     refused:
-      role_not_assignable: この役割を与えることはできません。
-      email_domain_not_allowed: この役割には別のドメインのアドレスが必要です。
-      exclusive_roles: これらの2つの役割は同時に保持できません。
-      target_out_of_scope: このアカウントは管理できません。
-      self_deactivation: アカウントは自分自身を無効にできません。
-      self_demotion: アカウントは自分の役割を取り去ることはできません。
-      last_protected_role_holder: この役割はアクティブな保持者がいなくなります。
-      account_inactive: このアカウントはサインインできないため、メールは送信されません。
+      role_not_assignable: このロールはあなたが付与するものではありません。
+      email_domain_not_allowed: このロールには他のドメインのアドレスが必要です。
+      exclusive_roles: これらの2つのロールは一緒に使うことはできません。
+      target_out_of_scope: このアカウントはあなたが管理するものではありません。
+      self_deactivation: アカウントは自分自身を無効にすることはできません。
+      self_demotion: アカウントは自分のロールを取り消すことはできません。
+      last_protected_role_holder: このロールはアクティブな保持者がいなくなります。
+      account_inactive: このアカウントはログインできず、メールは送信されません。
   success:
-    message: 役割が保存されました。
+    message: ロールが保存されました。
 
 ko:
   action:
     submit: '역할 저장'
   error:
     refused:
-      role_not_assignable: '이 역할은 당신이 부여할 수 없습니다.'
-      email_domain_not_allowed: '이 역할은 다른 도메인의 주소를 요구합니다.'
-      exclusive_roles: '이 두 역할은 함께 보유될 수 없습니다.'
-      target_out_of_scope: '이 계정은 당신이 관리할 수 없습니다.'
+      role_not_assignable: '이 역할은 부여할 수 없습니다.'
+      email_domain_not_allowed: '이 역할은 다른 도메인의 이메일 주소가 필요합니다.'
+      exclusive_roles: '이 두 역할은 함께 사용할 수 없습니다.'
+      target_out_of_scope: '이 계정은 관리할 수 없습니다.'
       self_deactivation: '계정은 스스로 비활성화할 수 없습니다.'
-      self_demotion: '계정은 자신의 역할을 박탈할 수 없습니다.'
-      last_protected_role_holder: '이 역할은 활성 보유자가 없어질 것입니다.'
-      account_inactive: '이 계정은 로그인할 수 없으므로 메일이 전송되지 않습니다.'
+      self_demotion: '계정은 자신의 역할을 철회할 수 없습니다.'
+      last_protected_role_holder: '이 역할은 활성 보유자가 없어집니다.'
+      account_inactive: '이 계정은 로그인할 수 없으며, 이메일이 전송되지 않습니다.'
   success:
     message: '역할이 저장되었습니다.'
 
 bn:
   action:
-    submit: 'ভূমিগুলি সংরক্ষণ করুন'
+    submit: 'ভূমি নিবন্ধন করুন'
   error:
     refused:
-      role_not_assignable: 'এই ভূমিটি আপনি দিতে পারবেন না।'
+      role_not_assignable: 'এই ভূমি আপনার দেওয়ার জন্য নয়।'
       email_domain_not_allowed: 'এই ভূমির জন্য অন্য একটি ডোমেইনের ঠিকানা প্রয়োজন।'
-      exclusive_roles: 'এই দুটি ভূমি একসাথে কখনও ধরে রাখা হয় না।'
-      target_out_of_scope: 'এই অ্যাকাউন্টটি আপনার প্রশাসনের আওতায় নয়।'
+      exclusive_roles: 'এই দুটি ভূমি একসাথে কখনও যাবে না।'
+      target_out_of_scope: 'এই অ্যাকাউন্ট আপনার প্রশাসনের জন্য নয়।'
       self_deactivation: 'একটি অ্যাকাউন্ট নিজেকে নিষ্ক্রিয় করতে পারে না।'
-      self_demotion: 'একটি অ্যাকাউন্ট তার নিজস্ব ভূমি নিতে পারে না।'
-      last_protected_role_holder: 'এই ভূমিটি সক্রিয় ধারক ছাড়াই থাকবে।'
-      account_inactive: 'এই অ্যাকাউন্টটি সাইন ইন করতে পারে না, তাই এটি কোনো মেল পায় না।'
+      self_demotion: 'একটি অ্যাকাউন্ট তার নিজস্ব ভূমি প্রত্যাহার করতে পারে না।'
+      last_protected_role_holder: 'এই ভূমিটি সক্রিয় ধারক ছাড়া থাকবে।'
+      account_inactive: 'এই অ্যাকাউন্ট লগইন করতে পারবে না, কোন ইমেইল পাঠানো হবে না।'
   success:
-    message: 'ভূমিগুলি সংরক্ষিত হয়েছে।'
+    message: 'ভূমিগুলি নিবন্ধিত হয়েছে।'
 
 th:
   action:
     submit: บันทึกบทบาท
   error:
     refused:
-      role_not_assignable: บทบาทนี้ไม่ใช่ของคุณที่จะมอบให้
-      email_domain_not_allowed: บทบาทนี้ต้องการที่อยู่ของโดเมนอื่น
-      exclusive_roles: บทบาททั้งสองนี้ไม่สามารถถือครองพร้อมกันได้
-      target_out_of_scope: บัญชีนี้ไม่ใช่ของคุณที่จะจัดการ
-      self_deactivation: บัญชีไม่สามารถปิดใช้งานตัวเองได้
-      self_demotion: บัญชีไม่สามารถเอาบทบาทของตัวเองออกได้
-      last_protected_role_holder: บทบาทนี้จะไม่มีผู้ถือที่ใช้งานอยู่
-      account_inactive: 'บัญชีนี้ไม่สามารถลงชื่อเข้าใช้ได้ ดังนั้นจึงไม่ส่งอีเมล'
+      role_not_assignable: บทบาทนี้ไม่ใช่ของคุณที่จะมอบให้.
+      email_domain_not_allowed: บทบาทนี้ต้องการที่อยู่อีเมลจากโดเมนอื่น.
+      exclusive_roles: บทบาททั้งสองนี้ไม่สามารถใช้งานร่วมกันได้.
+      target_out_of_scope: บัญชีนี้ไม่ใช่ของคุณที่จะจัดการ.
+      self_deactivation: บัญชีไม่สามารถปิดการใช้งานตัวเองได้.
+      self_demotion: บัญชีไม่สามารถถอดบทบาทของตัวเองได้.
+      last_protected_role_holder: บทบาทนี้จะไม่มีผู้ถือที่ใช้งานอยู่.
+      account_inactive: 'บัญชีนี้ไม่สามารถเข้าสู่ระบบได้ ไม่มีอีเมลใดส่งไปยังบัญชีนี้.'
   success:
-    message: บันทึกบทบาทเรียบร้อยแล้ว
+    message: บันทึกบทบาทเรียบร้อยแล้ว.
 
 de:
   action:
     submit: 'Rollen speichern'
   error:
     refused:
-      role_not_assignable: 'Diese Rolle kannst du nicht vergeben.'
-      email_domain_not_allowed: 'Diese Rolle erfordert eine Adresse einer anderen Domain.'
-      exclusive_roles: 'Diese beiden Rollen können niemals zusammen gehalten werden.'
-      target_out_of_scope: 'Dieses Konto gehört nicht dir.'
+      role_not_assignable: 'Diese Rolle können Sie nicht vergeben.'
+      email_domain_not_allowed: 'Diese Rolle erfordert eine Adresse aus einer anderen Domain.'
+      exclusive_roles: 'Diese beiden Rollen können nie zusammen vergeben werden.'
+      target_out_of_scope: 'Dieses Konto können Sie nicht verwalten.'
       self_deactivation: 'Ein Konto kann sich nicht selbst deaktivieren.'
-      self_demotion: 'Ein Konto kann sich seine eigene Rolle nicht entziehen.'
-      last_protected_role_holder: 'Diese Rolle würde ohne einen aktiven Inhaber bleiben.'
-      account_inactive: 'Dieses Konto kann sich nicht anmelden, daher erhält es keine E-Mails.'
+      self_demotion: 'Ein Konto kann seine eigene Rolle nicht zurücknehmen.'
+      last_protected_role_holder: 'Diese Rolle hätte keinen aktiven Inhaber mehr.'
+      account_inactive: 'Dieses Konto kann sich nicht anmelden, es wird keine E-Mail gesendet.'
   success:
     message: 'Rollen gespeichert.'
 
@@ -211,14 +211,14 @@ fi:
     submit: 'Tallenna roolit'
   error:
     refused:
-      role_not_assignable: 'Tätä roolia ei ole sinun annettavaksi.'
-      email_domain_not_allowed: 'Tämä rooli vaatii toisen verkkotunnuksen osoitteen.'
-      exclusive_roles: 'Nämä kaksi roolia eivät voi olla yhtä aikaa.'
+      role_not_assignable: 'Tätä roolia ei voi antaa sinulle.'
+      email_domain_not_allowed: 'Tämä rooli vaatii toisen verkkotunnuksen sähköpostiosoitteen.'
+      exclusive_roles: 'Nämä kaksi roolia eivät koskaan sovi yhteen.'
       target_out_of_scope: 'Tätä tiliä ei ole sinun hallittavaksesi.'
-      self_deactivation: 'Tili ei voi itse itseään poistaa käytöstä.'
-      self_demotion: 'Tili ei voi itse ottaa omaa rooliaan pois.'
-      last_protected_role_holder: 'Tätä roolia ei voi jättää ilman aktiivista haltijaa.'
-      account_inactive: 'Tämä tili ei voi kirjautua sisään, joten sille ei lähetetä sähköpostia.'
+      self_deactivation: 'Tili ei voi deaktivoida itseään.'
+      self_demotion: 'Tili ei voi poistaa omaa rooliaan.'
+      last_protected_role_holder: 'Tämä rooli jäisi ilman aktiivista haltijaa.'
+      account_inactive: 'Tämä tili ei voi kirjautua sisään, sille ei lähetetä sähköpostia.'
   success:
     message: 'Roolit tallennettu.'
 
@@ -228,13 +228,13 @@ ru:
   error:
     refused:
       role_not_assignable: 'Эту роль нельзя назначить.'
-      email_domain_not_allowed: 'Эта роль требует адрес из другого домена.'
-      exclusive_roles: 'Эти две роли нельзя совмещать.'
-      target_out_of_scope: 'Этот аккаунт нельзя администрировать.'
+      email_domain_not_allowed: 'Эта роль требует адреса из другого домена.'
+      exclusive_roles: 'Эти две роли несовместимы.'
+      target_out_of_scope: 'Этот аккаунт не ваш для администрирования.'
       self_deactivation: 'Аккаунт не может деактивировать сам себя.'
-      self_demotion: 'Аккаунт не может лишить себя своей роли.'
+      self_demotion: 'Аккаунт не может убрать свою собственную роль.'
       last_protected_role_holder: 'Эта роль останется без активного владельца.'
-      account_inactive: 'Этот аккаунт не может войти, поэтому ему не отправляется почта.'
+      account_inactive: 'Этот аккаунт не может войти, никакое письмо ему не отправляется.'
   success:
     message: 'Роли сохранены.'
 
@@ -243,30 +243,30 @@ pl:
     submit: 'Zapisz role'
   error:
     refused:
-      role_not_assignable: 'Ta rola nie jest twoja do przyznania.'
+      role_not_assignable: 'Ta rola nie jest do przydzielenia.'
       email_domain_not_allowed: 'Ta rola wymaga adresu z innej domeny.'
-      exclusive_roles: 'Te dwie role nigdy nie są przyznawane razem.'
-      target_out_of_scope: 'To konto nie jest twoje do zarządzania.'
+      exclusive_roles: 'Te dwie role nigdy nie mogą iść razem.'
+      target_out_of_scope: 'To konto nie jest Twoje do zarządzania.'
       self_deactivation: 'Konto nie może dezaktywować samego siebie.'
-      self_demotion: 'Konto nie może odebrać sobie własnej roli.'
-      last_protected_role_holder: 'Ta rola zostałaby bez aktywnego posiadacza.'
-      account_inactive: 'To konto nie może się zalogować, więc nie jest wysyłana żadna poczta.'
+      self_demotion: 'Konto nie może odebrać sobie swojej własnej roli.'
+      last_protected_role_holder: 'Ta rola pozostałaby bez aktywnego posiadacza.'
+      account_inactive: 'To konto nie może się zalogować, nie zostanie do niego wysłany żaden e-mail.'
   success:
     message: 'Role zapisane.'
 
 es:
   action:
-    submit: 'Guardar los roles'
+    submit: 'Guardar roles'
   error:
     refused:
-      role_not_assignable: 'Este rol no te corresponde otorgar.'
+      role_not_assignable: 'Este rol no es tuyo para otorgar.'
       email_domain_not_allowed: 'Este rol requiere una dirección de otro dominio.'
-      exclusive_roles: 'Estos dos roles nunca se pueden tener juntos.'
-      target_out_of_scope: 'Esta cuenta no te pertenece administrar.'
+      exclusive_roles: 'Estos dos roles nunca pueden ir juntos.'
+      target_out_of_scope: 'Esta cuenta no es tuya para administrar.'
       self_deactivation: 'Una cuenta no puede desactivarse a sí misma.'
       self_demotion: 'Una cuenta no puede quitarse su propio rol.'
-      last_protected_role_holder: 'Este rol quedaría sin un titular activo.'
-      account_inactive: 'Esta cuenta no puede iniciar sesión, por lo que no recibe correos.'
+      last_protected_role_holder: 'Este rol quedaría sin titular activo.'
+      account_inactive: 'Esta cuenta no puede iniciar sesión, no se le envía ningún correo.'
   success:
     message: 'Roles guardados.'
 
@@ -275,14 +275,14 @@ it:
     submit: 'Salva i ruoli'
   error:
     refused:
-      role_not_assignable: 'Questo ruolo non ti appartiene da assegnare.'
+      role_not_assignable: 'Questo ruolo non è tuo da assegnare.'
       email_domain_not_allowed: 'Questo ruolo richiede un indirizzo di un altro dominio.'
-      exclusive_roles: 'Questi due ruoli non possono essere detenuti insieme.'
+      exclusive_roles: 'Questi due ruoli non possono essere abbinati.'
       target_out_of_scope: 'Questo account non è tuo da amministrare.'
       self_deactivation: 'Un account non può disattivarsi da solo.'
-      self_demotion: 'Un account non può togliere il proprio ruolo.'
+      self_demotion: 'Un account non può rimuovere il proprio ruolo.'
       last_protected_role_holder: 'Questo ruolo rimarrebbe senza un titolare attivo.'
-      account_inactive: 'Questo account non può accedere, quindi non riceve email.'
+      account_inactive: 'Questo account non può accedere, non viene inviato alcun email.'
   success:
     message: 'Ruoli salvati.'
 
@@ -293,28 +293,28 @@ pt_BR:
     refused:
       role_not_assignable: 'Este papel não é seu para conceder.'
       email_domain_not_allowed: 'Este papel requer um endereço de outro domínio.'
-      exclusive_roles: 'Esses dois papéis nunca são mantidos juntos.'
+      exclusive_roles: 'Esses dois papéis nunca podem coexistir.'
       target_out_of_scope: 'Esta conta não é sua para administrar.'
-      self_deactivation: 'Uma conta não pode se desativar.'
+      self_deactivation: 'Uma conta não pode se desativar sozinha.'
       self_demotion: 'Uma conta não pode retirar seu próprio papel.'
-      last_protected_role_holder: 'Este papel ficaria sem um detentor ativo.'
-      account_inactive: 'Esta conta não pode fazer login, então não recebe e-mails.'
+      last_protected_role_holder: 'Este papel ficaria sem um titular ativo.'
+      account_inactive: 'Esta conta não pode se conectar, nenhum e-mail é enviado para ela.'
   success:
     message: 'Papéis salvos.'
 
 tr:
   action:
-    submit: 'Rolleri kaydet'
+    submit: 'Rolleri Kaydet'
   error:
     refused:
-      role_not_assignable: 'Bu rolü vermek senin değil.'
-      email_domain_not_allowed: 'Bu rol, başka bir alan adı adresi istiyor.'
-      exclusive_roles: 'Bu iki rol asla birlikte tutulamaz.'
-      target_out_of_scope: 'Bu hesap senin yönetiminde değil.'
+      role_not_assignable: 'Bu rolü vermek sizin değil.'
+      email_domain_not_allowed: 'Bu rol, farklı bir alan adı gerektirir.'
+      exclusive_roles: 'Bu iki rol asla bir arada olmaz.'
+      target_out_of_scope: 'Bu hesabı yönetme yetkiniz yok.'
       self_deactivation: 'Bir hesap kendini devre dışı bırakamaz.'
-      self_demotion: 'Bir hesap kendi rolünü alamaz.'
-      last_protected_role_holder: 'Bu rol, aktif bir tutucu olmadan kalacak.'
-      account_inactive: 'Bu hesap oturum açamaz, bu yüzden hiç mail gönderilmez.'
+      self_demotion: 'Bir hesap kendi rolünü iptal edemez.'
+      last_protected_role_holder: 'Bu rol aktif bir sahibi olmadan kalacaktır.'
+      account_inactive: 'Bu hesap bağlanamaz, ona hiçbir e-posta gönderilmez.'
   success:
     message: 'Roller kaydedildi.'
 
@@ -323,14 +323,14 @@ vi:
     submit: 'Lưu vai trò'
   error:
     refused:
-      role_not_assignable: 'Vai trò này không phải để bạn cấp.'
-      email_domain_not_allowed: 'Vai trò này yêu cầu một địa chỉ của miền khác.'
-      exclusive_roles: 'Hai vai trò này không bao giờ được nắm giữ cùng nhau.'
+      role_not_assignable: 'Vai trò này không phải của bạn để cấp.'
+      email_domain_not_allowed: 'Vai trò này yêu cầu địa chỉ từ một miền khác.'
+      exclusive_roles: 'Hai vai trò này không bao giờ đi cùng nhau.'
       target_out_of_scope: 'Tài khoản này không phải của bạn để quản lý.'
       self_deactivation: 'Một tài khoản không thể tự hủy kích hoạt.'
-      self_demotion: 'Một tài khoản không thể tự tước bỏ vai trò của mình.'
-      last_protected_role_holder: 'Vai trò này sẽ không còn người giữ nào hoạt động.'
-      account_inactive: 'Tài khoản này không thể đăng nhập, vì vậy không nhận được thư.'
+      self_demotion: 'Một tài khoản không thể tự rút lại vai trò của mình.'
+      last_protected_role_holder: 'Vai trò này sẽ không còn người nắm giữ hoạt động.'
+      account_inactive: 'Tài khoản này không thể đăng nhập, không có email nào được gửi đến.'
   success:
     message: 'Các vai trò đã được lưu.'
 
@@ -339,29 +339,29 @@ id:
     submit: 'Simpan peran'
   error:
     refused:
-      role_not_assignable: 'Peran ini bukan milikmu untuk diberikan.'
-      email_domain_not_allowed: 'Peran ini meminta alamat dari domain lain.'
-      exclusive_roles: 'Kedua peran ini tidak pernah dipegang bersamaan.'
-      target_out_of_scope: 'Akun ini bukan milikmu untuk dikelola.'
+      role_not_assignable: 'Peran ini bukan milik Anda untuk diberikan.'
+      email_domain_not_allowed: 'Peran ini memerlukan alamat dari domain lain.'
+      exclusive_roles: 'Kedua peran ini tidak bisa digabungkan.'
+      target_out_of_scope: 'Akun ini bukan milik Anda untuk dikelola.'
       self_deactivation: 'Sebuah akun tidak dapat menonaktifkan dirinya sendiri.'
-      self_demotion: 'Sebuah akun tidak dapat mengambil perannya sendiri.'
-      last_protected_role_holder: 'Peran ini akan dibiarkan tanpa pemegang aktif.'
-      account_inactive: 'Akun ini tidak dapat masuk, jadi tidak ada email yang dikirim.'
+      self_demotion: 'Sebuah akun tidak dapat mencabut perannya sendiri.'
+      last_protected_role_holder: 'Peran ini akan tetap tanpa pemegang aktif.'
+      account_inactive: 'Akun ini tidak dapat masuk, tidak ada email yang dikirimkan kepadanya.'
   success:
-    message: 'Peran disimpan.'
+    message: 'Peran telah disimpan.'
 
 nl:
   action:
     submit: 'Rolletjes opslaan'
   error:
     refused:
-      role_not_assignable: 'Deze rol is niet aan jou om toe te wijzen.'
-      email_domain_not_allowed: 'Deze rol vraagt om een adres van een ander domein.'
-      exclusive_roles: 'Deze twee rollen kunnen nooit samen worden gedragen.'
-      target_out_of_scope: 'Dit account is niet jouw om te beheren.'
+      role_not_assignable: 'Deze rol is niet aan jou om toe te kennen.'
+      email_domain_not_allowed: 'Deze rol vereist een adres van een ander domein.'
+      exclusive_roles: 'Deze twee rollen kunnen nooit samen gaan.'
+      target_out_of_scope: 'Dit account is niet van jou om te beheren.'
       self_deactivation: 'Een account kan zichzelf niet deactiveren.'
-      self_demotion: 'Een account kan zijn eigen rol niet afnemen.'
-      last_protected_role_holder: 'Deze rol zou zonder een actieve houder komen te zitten.'
-      account_inactive: 'Dit account kan zich niet aanmelden, dus ontvangt het geen mail.'
+      self_demotion: 'Een account kan zijn eigen rol niet intrekken.'
+      last_protected_role_holder: 'Deze rol zou zonder actieve houder blijven.'
+      account_inactive: 'Dit account kan niet inloggen, er wordt geen mail naar gestuurd.'
   success:
     message: 'Rollen opgeslagen.'
