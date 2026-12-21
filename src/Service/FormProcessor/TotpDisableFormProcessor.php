@@ -28,13 +28,14 @@ class TotpDisableFormProcessor extends AbstractFormProcessor
     }
 
     /**
-     * A role that must use an app cannot turn it off, whatever the page shows.
+     * A role that must use an app cannot turn it off — unless a device stands
+     * in for it —, whatever the page shows.
      */
     public function formIsValid(FormInterface $form): bool
     {
         $user = $this->security->getUser();
 
-        if ($user instanceof AbstractUser && $this->policy->requiresApp($user)) {
+        if ($user instanceof AbstractUser && ! $this->policy->mayDisableApp($user)) {
             $form->addError(new FormError('@form::error.required'));
 
             return false;

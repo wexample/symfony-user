@@ -29,6 +29,7 @@ class TotpService
         private readonly EntityManagerInterface $entityManager,
         private readonly RequestStack $requestStack,
         private readonly SecurityJournalService $journal,
+        private readonly TwoFactorPolicyService $policy,
         // Both absent when `scheb_two_factor.totp.enabled` is false.
         private readonly ?TotpAuthenticatorInterface $totpAuthenticator = null,
         #[Autowire(service: 'scheb_two_factor.security.totp_factory')]
@@ -89,9 +90,17 @@ class TotpService
         return true;
     }
 
+    /**
+     * The backup codes go with the app, unless devices still use them.
+     */
     public function disable(AbstractUser $user): void
     {
-        $user->setTotpSecret(null, null)->setBackupCodes([]);
+        $user->setTotpSecret(null, null);
+
+        if (! $this->policy->hasDevices($user)) {
+            $user->setBackupCodes([]);
+        }
+
         $this->entityManager->flush();
         $this->journal->record(SecurityEventType::ACCOUNT_TOTP_DISABLED, $user);
     }

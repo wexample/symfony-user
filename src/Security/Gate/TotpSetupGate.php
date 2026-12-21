@@ -16,7 +16,8 @@ use Wexample\SymfonyUser\Service\TwoFactorPolicyService;
 
 /**
  * A role that must use an authenticator app, signed in by email code while it
- * has none: the app first, before anything else. Development alone lets the
+ * has no second factor of its own: the app or a device first, before
+ * anything else — on the authentication page, which offers both. Development alone lets the
  * session go without it (TotpSetupSkipController), the gate standing as
  * production has it.
  */
@@ -57,6 +58,7 @@ class TotpSetupGate implements AccountGateInterface
         $route = (string) $request->attributes->get('_route');
 
         return str_starts_with($route, 'user_totp_')
+            || str_starts_with($route, 'user_webauthn_')
             || ($route === AbstractFormProcessor::FORM_SUBMIT_ROUTE
                 && $request->attributes->get('name') === ClassHelper::longTableized(TotpEnableForm::class));
     }

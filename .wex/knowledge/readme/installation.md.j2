@@ -184,7 +184,10 @@ wexample_symfony_user:
         pending_lifetime: 600      # seconds a correct password waits for its second factor; past it, back to the password
         trust_device: always       # where scheb keeps trusted devices: trust it once the code is right; ask: a switch
         required: false            # true: every sign-in — magic link, login after a reset — asks a second factor, no account exempt
-        app_required_roles: []     # roles that must use an authenticator app: held on its setup page until it is there, never allowed to turn it off
+        app_required_roles: []     # roles that must have a second factor of their own — the app or a device: held on its page until there is one, never allowed to drop the last
+        webauthn: false            # true: devices — a fingerprint, a face, a security key — as a second factor, through WebAuthn; needs the user_webauthn_credential table
 ```
+
+With `webauthn: true`, generate a migration for `user_webauthn_credential` (`WebauthnCredential`). The relying party is the request's host: a device added on one host is not asked on another. Browsers only ask devices over https, `localhost` aside.
 
 Off — the default —, unknown address, wrong password, disabled and locked account all get the same response; an unknown address also costs a password check, so the timing tells nothing either. That shield needs the password hasher configured on `PasswordAuthenticatedUserInterface`, as the Symfony recipe does.

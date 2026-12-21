@@ -43,6 +43,10 @@ final class UserRoute
     public const string TERMS = 'user_terms_index';
     public const string TOTP = 'user_totp_index';
     public const string TOTP_BACKUP_CODES = 'user_totp_backup_codes';
+    public const string WEBAUTHN_CREATION_OPTIONS = 'user_webauthn_creation_options';
+    public const string WEBAUTHN_REGISTER = 'user_webauthn_register';
+    public const string WEBAUTHN_REMOVE = 'user_webauthn_remove';
+    public const string WEBAUTHN_REQUEST_OPTIONS = 'user_webauthn_request_options';
     public const string TOTP_SETUP = 'user_totp_setup_index';
     public const string TOTP_SETUP_SKIP = 'user_totp_setup_skip';
     public const string IMPERSONATE = 'user_impersonate_index';

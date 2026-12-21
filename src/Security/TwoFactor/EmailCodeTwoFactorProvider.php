@@ -36,10 +36,11 @@ class EmailCodeTwoFactorProvider implements TwoFactorProviderInterface, TwoFacto
     {
         $user = $context->getUser();
 
-        // An authenticator app, once set up, replaces the email code; until
-        // then it is how a user who must set one up signs in.
+        // An authenticator app or a device, once there, replaces the email
+        // code; until then it is how a user who must set one up signs in.
         return $user instanceof AbstractUser
             && ! $user->isTotpAuthenticationEnabled()
+            && ! $this->policy->hasDevices($user)
             && $this->policy->asksSecondFactor($user, LoginFormAuthenticator::isLoginRequest($context->getRequest()));
     }
 

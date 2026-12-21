@@ -5,6 +5,7 @@ namespace Wexample\SymfonyUser\Service;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
 use Symfony\Component\Security\Core\Role\RoleHierarchyInterface;
 use Wexample\SymfonyUser\Entity\AbstractUser;
+use Wexample\SymfonyUser\Repository\WebauthnCredentialRepository;
 
 /**
  * What the application demands of the second factor, from
@@ -17,10 +18,13 @@ class TwoFactorPolicyService
      */
     public function __construct(
         private readonly RoleHierarchyInterface $roleHierarchy,
+        private readonly WebauthnCredentialRepository $webauthnCredentials,
         #[Autowire(param: 'wexample_symfony_user.two_factor.required')]
         private readonly bool $required = false,
         #[Autowire(param: 'wexample_symfony_user.two_factor.app_required_roles')]
         private readonly array $appRequiredRoles = [],
+        #[Autowire(param: 'wexample_symfony_user.two_factor.webauthn')]
+        private readonly bool $webauthn = false,
     ) {
     }
 
@@ -55,10 +59,28 @@ class TwoFactorPolicyService
     }
 
     /**
-     * Signed in, but held on the setup page until the app is there.
+     * Signed in, but held on the setup page until a second factor of its own
+     * is there: the app, or a device (`two_factor.webauthn`).
      */
     public function mustSetAppUp(AbstractUser $user): bool
     {
-        return $this->requiresApp($user) && ! $user->isTotpAuthenticationEnabled();
+        return $this->requiresApp($user) && ! $user->isTotpAuthenticationEnabled() && ! $this->hasDevices($user);
+    }
+
+    /**
+     * Whether $user may turn the app off: a role that must have a second
+     * factor of its own keeps it, unless a device stands in for it.
+     */
+    public function mayDisableApp(AbstractUser $user): bool
+    {
+        return ! $this->requiresApp($user) || $this->hasDevices($user);
+    }
+
+    /**
+     * Devices added through WebAuthn, where the application allows them.
+     */
+    public function hasDevices(AbstractUser $user): bool
+    {
+        return $this->webauthn && $this->webauthnCredentials->countByUser($user) > 0;
     }
 }

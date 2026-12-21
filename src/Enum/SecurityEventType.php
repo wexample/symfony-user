@@ -34,6 +34,8 @@ enum SecurityEventType: string implements SecurityEventTypeInterface
     /** Development alone: the app not set up, the gate let go for the session (TotpSetupSkipController). */
     case ACCOUNT_TOTP_SETUP_SKIPPED = 'account.totp_setup_skipped';
     case ACCOUNT_TOTP_DISABLED = 'account.totp_disabled';
+    case ACCOUNT_WEBAUTHN_ADDED = 'account.webauthn_added';
+    case ACCOUNT_WEBAUTHN_REMOVED = 'account.webauthn_removed';
     case ACCOUNT_BACKUP_CODES_REGENERATED = 'account.backup_codes_regenerated';
     case ACCOUNT_TRUSTED_DEVICES_REVOKED = 'account.trusted_devices_revoked';
     case ACCOUNT_IMPERSONATION_STARTED = 'account.impersonation_started';

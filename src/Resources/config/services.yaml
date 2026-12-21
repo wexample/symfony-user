@@ -25,6 +25,10 @@ services:
         tags:
             - { name: scheb_two_factor.provider, alias: email_code }
 
+    Wexample\SymfonyUser\Security\TwoFactor\WebauthnTwoFactorProvider:
+        tags:
+            - { name: scheb_two_factor.provider, alias: webauthn }
+
     Wexample\SymfonyUser\Api\Normalizer\:
         resource: '../../Api/Normalizer'
 

@@ -26,6 +26,12 @@ class TwoFactorCodeForm extends AbstractForm
      */
     public const string OPTION_BACKUP_CODE = 'backup_code';
 
+    /**
+     * A device signs instead of a code being typed (`two_factor.webauthn`):
+     * the field is hidden, the page's script fills it with the signature.
+     */
+    public const string OPTION_DEVICE = 'device';
+
     public static bool $ajax = true;
 
     public const string TRUST_DEVICE_ALWAYS = 'always';
@@ -51,11 +57,17 @@ class TwoFactorCodeForm extends AbstractForm
         $builder
             ->add(
                 self::FIELD_CODE,
-                $options[self::OPTION_BACKUP_CODE] ? TextInputType::class : OtpInputType::class,
-                [
-                    self::FIELD_OPTION_NAME_LABEL => $options[self::OPTION_BACKUP_CODE] ? 'field.code.backup_label' : true,
-                    'attr' => ['autocomplete' => 'one-time-code'],
-                ]
+                ...match (true) {
+                    $options[self::OPTION_DEVICE] => [HiddenType::class, []],
+                    $options[self::OPTION_BACKUP_CODE] => [TextInputType::class, [
+                        self::FIELD_OPTION_NAME_LABEL => 'field.code.backup_label',
+                        'attr' => ['autocomplete' => 'one-time-code'],
+                    ]],
+                    default => [OtpInputType::class, [
+                        self::FIELD_OPTION_NAME_LABEL => true,
+                        'attr' => ['autocomplete' => 'one-time-code'],
+                    ]],
+                }
             );
 
         if ($this->trustedDevice && $this->trustDevice === self::TRUST_DEVICE_ALWAYS) {
@@ -81,5 +93,7 @@ class TwoFactorCodeForm extends AbstractForm
 
         $resolver->setDefault(self::OPTION_BACKUP_CODE, false);
         $resolver->setAllowedTypes(self::OPTION_BACKUP_CODE, 'bool');
+        $resolver->setDefault(self::OPTION_DEVICE, false);
+        $resolver->setAllowedTypes(self::OPTION_DEVICE, 'bool');
     }
 }

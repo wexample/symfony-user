@@ -54,6 +54,7 @@ class WexampleSymfonyUserExtension extends AbstractWexampleSymfonyExtension
         $container->setParameter('wexample_symfony_user.two_factor.required', $config['two_factor']['required']);
         $container->setParameter('wexample_symfony_user.two_factor.pending_lifetime', $config['two_factor']['pending_lifetime']);
         $container->setParameter('wexample_symfony_user.two_factor.app_required_roles', $config['two_factor']['app_required_roles']);
+        $container->setParameter('wexample_symfony_user.two_factor.webauthn', $config['two_factor']['webauthn']);
 
         $container
             ->registerForAutoconfiguration(AccountGateInterface::class)
