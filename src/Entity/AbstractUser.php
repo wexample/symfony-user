@@ -165,6 +165,26 @@ abstract class AbstractUser extends AbstractEntity implements
         return $this;
     }
 
+    /**
+     * What the account is called where it is shown — its menu, a list of
+     * members —: its username, else its address. An account that holds a
+     * name says it instead (UserWithNameTrait).
+     */
+    public function getDisplayName(bool $short = false): string
+    {
+        return $this->getUsername() ?? $this->getUserIdentifier();
+    }
+
+    /**
+     * What stands for the account where a face would: the first letter of
+     * its display name — « jane » J. An account that holds a name gives the
+     * first letters of both (UserWithNameTrait).
+     */
+    public function getInitials(): string
+    {
+        return mb_strtoupper(mb_substr($this->getDisplayName(), 0, 1));
+    }
+
     public function getPassword(): ?string
     {
         return $this->password;
