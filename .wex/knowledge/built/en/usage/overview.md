@@ -12,6 +12,10 @@
 | `user_security_two_factor_skip` | `/login/2fa/skip` | `dev` only: goes on without the code, the password given — offered on the code's page in the development tone |
 | `user_totp_setup_skip` | `/account/authenticator/setup/skip` | `dev` only: an account held until its app is set up goes on without it, for the session — offered on the setup page in the development tone |
 | `user_totp_regenerate` | `/account/authenticator/backup-codes/regenerate` | new backup codes (POST) |
+| `user_webauthn_creation_options` | `/account/authenticator/devices/options` | `two_factor.webauthn`: what the browser asks a device to make a key with (POST, JSON) |
+| `user_webauthn_register` | `/account/authenticator/devices` | the device's answer, added (POST, JSON) |
+| `user_webauthn_remove` | `/account/authenticator/devices/{credentialId}/remove` | a device removed (POST, form token) |
+| `user_webauthn_request_options` | `/login/2fa/webauthn/options` | what the browser asks a device to sign at sign-in (POST, JSON) |
 | `user_accounts_action` | `/accounts/{id}/{action}` | what an administrator does to one account (POST) |
 
 The pages — `LOGIN`, `TWO_FACTOR`, `PASSWORD_FORGOT`, `PASSWORD_NEW`, `PASSWORD_ACTIVATION_INVALID`, `PROFILE`, `TERMS`, `TOTP`, `TOTP_BACKUP_CODES`, `TOTP_SETUP`, `ACCOUNTS`, `ACCOUNT`, `ACCOUNT_ACTIVITY` — are `symfony-user-ds`'s. The texts of the forms and the mails stay here, under `assets/forms/` and `assets/mails/`: a form reads its labels and errors from the domain of its class.
@@ -122,6 +126,7 @@ What pushes the delay back is a page being read. The requests under `/_`, which 
 - Only password logins ask for the code; magic links and the login after a reset do not.
 - A correct password waiting for its second factor opens nothing: no protected page (an ajax call gets a `401`), no last login date, no remember-me cookie, no impersonation, no reset proof. It waits `two_factor.pending_lifetime` seconds; past it, the session is dropped and the sign-in starts over from the password. Listeners of `LoginSuccessEvent` in the application should skip a `TwoFactorTokenInterface` token the same way: the event comes again once the code is checked.
 - An authenticator app, once set up on `/account/authenticator`, replaces the email code. Its ten backup codes are shown once; each signs in once, on `/login/2fa?backup=1`.
+- With `two_factor.webauthn`, a device — a fingerprint, a face, a security key — does too, through WebAuthn (web-auth/webauthn-lib). `/account/authenticator` then shows the app and the devices side by side: "Add this device" makes the browser ask the device for a key, which signs a challenge the session holds (`WebauthnService`); several devices per account, each named after the browser it was added from, removable. The first device of an account without backup codes hands them out, as the app does; the last one gone takes them, unless the app still uses them. At sign-in a device is asked first (scheb provider `webauthn`), the page offering the app and the backup codes besides (`/login/2fa?method=totp`). A device counts as the second factor `app_required_roles` asks for: an account holding the app or a device is not held, and the last of them cannot be removed. Journaled as `account.webauthn_added` and `account.webauthn_removed`.
 
 ## Roles
 
