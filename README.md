@@ -1,6 +1,6 @@
 # symfony-user
 
-Version: 29.0.0
+Version: 29.0.1
 
 User accounts and authentication for Symfony
 
