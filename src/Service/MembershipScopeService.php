@@ -75,7 +75,15 @@ class MembershipScopeService
             return $queryBuilder;
         }
 
-        return $this->restrict($queryBuilder, $groupPath, $this->getCurrentGroups($grant), $withUngrouped);
+        $groups = $this->getCurrentGroups($grant);
+
+        // The member's groups come of every kind together, and two classes
+        // may share an id: only those the path leads to are compared.
+        if ($class = $this->getGroupClass($queryBuilder, $groupPath)) {
+            $groups = array_values(array_filter($groups, static fn (MembershipGroupInterface $group) => $group instanceof $class));
+        }
+
+        return $this->restrict($queryBuilder, $groupPath, $groups, $withUngrouped);
     }
 
     /**
@@ -108,6 +116,40 @@ class MembershipScopeService
         if (! $group || ! $member instanceof MemberInterface || ! $this->membershipService->isMember($member, $group, $grant)) {
             throw new NotFoundHttpException();
         }
+    }
+
+    /**
+     * The class $groupPath leads to, read from the query: `note.team` from
+     * the alias of a root or of a join, or such an alias alone. Null where
+     * the query does not tell.
+     *
+     * @return class-string|null
+     */
+    private function getGroupClass(QueryBuilder $queryBuilder, string $groupPath): ?string
+    {
+        $entityManager = $queryBuilder->getEntityManager();
+        $classes = array_combine($queryBuilder->getRootAliases(), $queryBuilder->getRootEntities());
+
+        $resolve = static function (string $path) use ($entityManager, &$classes): ?string {
+            [$alias, $association] = explode('.', $path, 2) + [1 => null];
+
+            // No association: an alias, or the class a join names.
+            if ($association === null) {
+                return $classes[$alias] ?? (class_exists($alias) ? $alias : null);
+            }
+
+            $metadata = isset($classes[$alias]) ? $entityManager->getClassMetadata($classes[$alias]) : null;
+
+            return $metadata?->hasAssociation($association) ? $metadata->getAssociationTargetClass($association) : null;
+        };
+
+        foreach ($queryBuilder->getDQLPart('join') as $joins) {
+            foreach ($joins as $join) {
+                $classes[$join->getAlias()] = $resolve($join->getJoin());
+            }
+        }
+
+        return $resolve($groupPath);
     }
 
     /**

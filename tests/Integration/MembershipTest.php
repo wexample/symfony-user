@@ -11,6 +11,7 @@ use Wexample\SymfonyUser\Enum\AccountAdministrationRefusal;
 use Wexample\SymfonyUser\Enum\MembershipAdministrationRefusal;
 use Wexample\SymfonyUser\Exception\AccountAdministrationException;
 use Wexample\SymfonyUser\Exception\MembershipAdministrationException;
+use Wexample\SymfonyUser\Interface\MembershipGroupInterface;
 use Wexample\SymfonyUser\Service\AccountAdministrationService;
 use Wexample\SymfonyUser\Service\MembershipAdministrationService;
 use Wexample\SymfonyUser\Service\MembershipManagerRegistry;
@@ -18,6 +19,7 @@ use Wexample\SymfonyUser\Service\MembershipScopeService;
 use Wexample\SymfonyUser\Service\MembershipService;
 use Wexample\SymfonyUser\Tests\Fixtures\App\Entity\Membership;
 use Wexample\SymfonyUser\Tests\Fixtures\App\Entity\Note;
+use Wexample\SymfonyUser\Tests\Fixtures\App\Entity\NoteComment;
 use Wexample\SymfonyUser\Tests\Fixtures\App\Entity\Organization;
 use Wexample\SymfonyUser\Tests\Fixtures\App\Entity\Team;
 use Wexample\SymfonyUser\Tests\Fixtures\App\Entity\User;
@@ -154,6 +156,52 @@ class MembershipTest extends KernelTestCase
 
         $this->signIn($this->createUser('gil'));
         $this->assertSame(['Shared note'], $this->readNotes(withUngrouped: true));
+    }
+
+    public function testAGroupOfAnotherKindOpensNoRecordOfTheGroupBearingItsId(): void
+    {
+        $user = $this->createUser('hal');
+        $this->join($this->alpha, $user, ['watcher']);
+        $this->signIn($user);
+        $this->persist(new NoteComment($this->entityManager->getRepository(Note::class)->findOneBy(['text' => 'Note of Beta'])));
+        $this->entityManager->flush();
+
+        // A project of the member's, bearing the id of a team that is not
+        // theirs: two classes may share an id, and integer ones do.
+        $project = new class ($this->beta->getId()) implements MembershipGroupInterface {
+            public function __construct(private readonly mixed $id)
+            {
+            }
+
+            public function getId(): mixed
+            {
+                return $this->id;
+            }
+
+            public function getMembershipLabel(): string
+            {
+                return 'Project';
+            }
+
+            public function getMemberships(): iterable
+            {
+                return [];
+            }
+        };
+        $memberships = $this->createStub(MembershipService::class);
+        $memberships->method('getGroups')->willReturn([$this->alpha, $project]);
+        $scope = new MembershipScopeService($memberships, self::getContainer()->get('security.helper'));
+
+        $this->assertSame(['Note of Alpha'], $this->readNotes(scope: $scope));
+
+        // The same through a join, the path starting from its alias.
+        $comments = $this->entityManager
+            ->createQueryBuilder()
+            ->select('comment')
+            ->from(NoteComment::class, 'comment')
+            ->join('comment.note', 'note');
+
+        $this->assertSame([], $scope->restrictToCurrentMember($comments, 'note.team')->getQuery()->getResult());
     }
 
     public function testARecordOfAnotherGroupIsNotFound(): void
@@ -366,7 +414,7 @@ class MembershipTest extends KernelTestCase
     /**
      * @return list<string>
      */
-    private function readNotes(?string $grant = null, bool $withUngrouped = false): array
+    private function readNotes(?string $grant = null, bool $withUngrouped = false, ?MembershipScopeService $scope = null): array
     {
         $queryBuilder = $this->entityManager
             ->createQueryBuilder()
@@ -374,7 +422,7 @@ class MembershipTest extends KernelTestCase
             ->from(Note::class, 'note')
             ->orderBy('note.text');
 
-        $this->getScope()->restrictToCurrentMember($queryBuilder, 'note.team', $grant, $withUngrouped);
+        ($scope ?? $this->getScope())->restrictToCurrentMember($queryBuilder, 'note.team', $grant, $withUngrouped);
 
         return array_map(
             static fn (Note $note) => $note->getText(),
