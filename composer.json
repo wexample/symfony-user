@@ -69,9 +69,5 @@
     "install": {
       "bundle_env": "all"
     }
-  },
-  "suggest": {
-    "symfony/monolog-bundle": "Writes the security journal to its own channel, user_security",
-    "wexample/symfony-activity": "Keeps the security facts of each account as its history — the login history among them"
   }
 }
