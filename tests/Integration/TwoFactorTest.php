@@ -97,6 +97,34 @@ class TwoFactorTest extends WebTestCase
         $this->assertSame(['@form::error.too_many_attempts'], $this->submitCode($code)['form']['errors']['form']);
     }
 
+    public function testRestartingTheLoginDoesNotBuyMoreGuesses(): void
+    {
+        $failures = 0;
+
+        // Each sign-in opens another session from another address: the
+        // throttling of the firewall counts per address, the account does not.
+        for ($signIn = 1; $failures < TwoFactorCodeService::MAX_FAILURES_PER_HOUR; ++$signIn) {
+            $this->startOverFrom('203.0.113.' . $signIn);
+            $this->login();
+            $code = $this->getLastCode();
+            $wrong = $code === '000000' ? '111111' : '000000';
+
+            for ($attempt = 0; $attempt < 2; ++$attempt, ++$failures) {
+                $this->assertSame(['@form::error.invalid'], $this->submitCode($wrong)['form']['errors']['form']);
+            }
+        }
+
+        $this->startOverFrom('203.0.113.' . $signIn);
+        $this->login();
+        $refused = $this->submitCode($this->getLastCode());
+
+        $this->assertFalse($refused['ok']);
+        $this->assertSame(['@form::error.too_many_attempts'], $refused['form']['errors']['form']);
+
+        $this->client->request('GET', '/protected');
+        $this->assertResponseRedirects('/login/2fa');
+    }
+
     public function testTheCodeCannotBeResentRightAway(): void
     {
         $this->login();
@@ -155,6 +183,15 @@ class TwoFactorTest extends WebTestCase
     private function login(): array
     {
         return $this->post('form-login_form', 'login_form', ['identifier' => 'jane', 'password' => 'secret']);
+    }
+
+    /**
+     * A browser that kept nothing, at another address.
+     */
+    private function startOverFrom(string $ip): void
+    {
+        $this->client->getCookieJar()->clear();
+        $this->client->setServerParameter('REMOTE_ADDR', $ip);
     }
 
     private function submitCode(string $code, bool $trusted = false): array

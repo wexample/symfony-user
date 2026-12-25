@@ -94,7 +94,9 @@ class TwoFactorCodeService
 
         $limiter = $this->failureLimiter->create($user->getUserIdentifier());
 
-        if ($state['attempts'] >= self::MAX_ATTEMPTS || ! $limiter->consume(0)->isAccepted()) {
+        // Asking for no token is accepted whatever is left: the hour is
+        // spent once no token remains.
+        if ($state['attempts'] >= self::MAX_ATTEMPTS || $limiter->consume(0)->getRemainingTokens() <= 0) {
             return $this->fail(TwoFactorCodeFailure::TOO_MANY_ATTEMPTS);
         }
 
