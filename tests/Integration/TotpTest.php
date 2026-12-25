@@ -9,6 +9,7 @@ use Symfony\Bundle\FrameworkBundle\Test\WebTestCase;
 use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Session\Session;
 use Symfony\Component\HttpFoundation\Session\Storage\MockArraySessionStorage;
+use Wexample\SymfonyUser\Controller\TotpBackupCodesController;
 use Wexample\SymfonyUser\Service\MagicLinkService;
 use Wexample\SymfonyUser\Service\TotpSecretCipherService;
 use Wexample\SymfonyUser\Service\TotpService;
@@ -123,6 +124,48 @@ class TotpTest extends WebTestCase
 
         $this->login();
         $this->assertEmailCount(1);
+    }
+
+    public function testNewBackupCodesAreOnlyMadeFromThePageOfferingThem(): void
+    {
+        $enabled = $this->enable();
+        $this->login();
+        $this->assertTrue($this->submitCode($this->now($enabled['secret']))['ok']);
+
+        // Posted from another site, without the token the page draws: the
+        // codes the holder kept stay good.
+        $this->client->request('POST', '/account/authenticator/backup-codes/regenerate');
+        $this->assertTrue($this->findJane()->isBackupCode($enabled['codes'][0]));
+        $this->assertResponseRedirects('/account/authenticator');
+
+        $this->client->request('POST', '/account/authenticator/backup-codes/regenerate', [
+            '_token' => $this->getPageToken(TotpBackupCodesController::CSRF_TOKEN_ID),
+        ]);
+        $this->assertResponseRedirects('/account/authenticator/backup-codes');
+        $this->assertFalse($this->findJane()->isBackupCode($enabled['codes'][0]));
+    }
+
+    /**
+     * The token a page draws in its form, read in the session of the visitor.
+     */
+    private function getPageToken(string $id): string
+    {
+        $request = new Request();
+        $request->setSession($this->client->getRequest()->getSession());
+        $requestStack = self::getContainer()->get('request_stack');
+        $requestStack->push($request);
+        $token = self::getContainer()->get('security.csrf.token_manager')->getToken($id)->getValue();
+        $requestStack->pop();
+        $request->getSession()->save();
+
+        return $token;
+    }
+
+    private function findJane(): User
+    {
+        $this->entityManager->clear();
+
+        return $this->entityManager->find(User::class, $this->user->getId());
     }
 
     /**
