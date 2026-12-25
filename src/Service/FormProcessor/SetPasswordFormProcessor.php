@@ -44,7 +44,11 @@ class SetPasswordFormProcessor extends AbstractFormProcessor
 
     public function formIsValid(FormInterface $form): bool
     {
-        if (! $this->passwordResetService->getProofUser()) {
+        $user = $this->passwordResetService->getProofUser();
+
+        // The state of the account was read when the proof was granted: locked
+        // or deactivated since, it is worth what no proof is.
+        if (! $user || $user->isLocked() || ! $user->isEnabled()) {
             $form->addError(new FormError(self::ERROR_NO_PROOF));
 
             return false;

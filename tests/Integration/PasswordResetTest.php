@@ -93,6 +93,55 @@ class PasswordResetTest extends WebTestCase
         $this->assertTrue($this->login('secret'));
     }
 
+    public function testAnAccountLockedSinceTheLinkSetsNoPassword(): void
+    {
+        $this->followResetLink();
+        $this->findJane()->setLocked(true);
+        self::getContainer()->get('doctrine')->getManager()->flush();
+
+        $this->assertTheProofSetsNoPassword();
+    }
+
+    public function testAnAccountDeactivatedSinceTheLinkSetsNoPassword(): void
+    {
+        $this->followResetLink();
+        $this->findJane()->setEnabled(false);
+        self::getContainer()->get('doctrine')->getManager()->flush();
+
+        $this->assertTheProofSetsNoPassword();
+    }
+
+    private function followResetLink(): void
+    {
+        $this->requestReset('jane');
+        $this->client->request('GET', $this->getResetLink());
+        $this->assertResponseRedirects('/password/new');
+    }
+
+    /**
+     * Refused by the form, as without a proof: nothing written, nobody
+     * signed in.
+     */
+    private function assertTheProofSetsNoPassword(): void
+    {
+        $payload = $this->setPassword(self::STRONG_PASSWORD);
+
+        $this->assertSame('secret', $this->findJane()->getPassword());
+        $this->assertSame([SetPasswordFormProcessor::ERROR_NO_PROOF], $payload['form']['errors']['form']);
+
+        $this->client->request('GET', '/protected');
+        $this->assertResponseRedirects('/login?session=required');
+    }
+
+    private function findJane(): User
+    {
+        // The test client resets the entity manager between requests.
+        $entityManager = self::getContainer()->get('doctrine')->getManager();
+        $entityManager->clear();
+
+        return $entityManager->getRepository(User::class)->findOneBy(['username' => 'jane']);
+    }
+
     private function requestReset(string $identifier): array
     {
         return $this->post('form-password_reset_request_form', 'password_reset_request_form', [
