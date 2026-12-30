@@ -18,11 +18,6 @@ use Wexample\SymfonyUser\Entity\AbstractUser;
 class DefaultAccountService
 {
     /**
-     * Reserved for never existing (RFC 2606): no mail leaves for it.
-     */
-    private const string EMAIL_DOMAIN = 'account.invalid';
-
-    /**
      * @param list<string> $roles
      */
     public function __construct(
@@ -98,6 +93,6 @@ class DefaultAccountService
 
     private function getEmail(): string
     {
-        return $this->getUsername() . '@' . self::EMAIL_DOMAIN;
+        return $this->getUsername() . '@' . AbstractUser::PLACEHOLDER_EMAIL_DOMAIN;
     }
 }

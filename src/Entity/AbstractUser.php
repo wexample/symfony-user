@@ -50,6 +50,12 @@ abstract class AbstractUser extends AbstractEntity implements
     // two usernames differing by case alone are one, at login as when taken.
     public const string USERNAME_PATTERN = '/^[A-Za-z0-9][A-Za-z0-9_-]{1,28}[A-Za-z0-9]$/';
 
+    /**
+     * The domain of an address that stands for none, reserved for never
+     * existing (RFC 2606): no mail leaves for it.
+     */
+    public const string PLACEHOLDER_EMAIL_DOMAIN = 'account.invalid';
+
     #[ORM\Column(type: Types::STRING, length: 180, unique: true)]
     #[Assert\NotBlank]
     #[Assert\Email]
@@ -83,6 +89,14 @@ abstract class AbstractUser extends AbstractEntity implements
      */
     #[ORM\Column(type: Types::BOOLEAN)]
     protected bool $locked = false;
+
+    /**
+     * What an account nobody signs in to is called — an agent, a script —;
+     * null for a person's. It stands wherever a user does, an author, an
+     * addressee, and is left out of the lists of people.
+     */
+    #[ORM\Column(type: Types::STRING, nullable: true)]
+    protected ?string $automatedName = null;
 
     #[ORM\Column(type: Types::DATETIME_IMMUTABLE, nullable: true)]
     protected ?DateTimeImmutable $dateLastLogin = null;
@@ -168,11 +182,11 @@ abstract class AbstractUser extends AbstractEntity implements
     /**
      * What the account is called where it is shown — its menu, a list of
      * members —: its username, else its address. An account that holds a
-     * name says it instead (UserWithNameTrait).
+     * name says it instead (UserWithNameTrait), an automated one its own.
      */
     public function getDisplayName(bool $short = false): string
     {
-        return $this->getUsername() ?? $this->getUserIdentifier();
+        return $this->getAutomatedName() ?? $this->getUsername() ?? $this->getUserIdentifier();
     }
 
     /**
@@ -239,6 +253,27 @@ abstract class AbstractUser extends AbstractEntity implements
     public function setLocked(bool $locked): static
     {
         $this->locked = $locked;
+
+        return $this;
+    }
+
+    public function isAutomated(): bool
+    {
+        return $this->automatedName !== null;
+    }
+
+    public function getAutomatedName(): ?string
+    {
+        return $this->automatedName;
+    }
+
+    /**
+     * An account is made automated by AbstractUserRepository::createAutomated();
+     * the setter follows what it stands for, renamed.
+     */
+    public function setAutomatedName(?string $automatedName): static
+    {
+        $this->automatedName = $automatedName;
 
         return $this;
     }

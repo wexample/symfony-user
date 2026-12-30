@@ -7,6 +7,7 @@ use Symfony\Bridge\Doctrine\Security\User\UserLoaderInterface;
 use Symfony\Component\Security\Core\Exception\UnsupportedUserException;
 use Symfony\Component\Security\Core\User\PasswordAuthenticatedUserInterface;
 use Symfony\Component\Security\Core\User\PasswordUpgraderInterface;
+use Symfony\Component\Uid\Uuid;
 use Wexample\SymfonyHelpers\Helper\RoleHelper;
 use Wexample\SymfonyHelpers\Repository\AbstractRepository;
 use Wexample\SymfonyUser\Entity\AbstractUser;
@@ -46,7 +47,37 @@ abstract class AbstractUserRepository extends AbstractRepository implements
     }
 
     /**
-     * The users holding one of $roles. A role only matches itself: ROLE_ADMIN
+     * An account nobody signs in to — an agent's, a script's —, under the
+     * name it is shown by: no username, since two may be called the same, no
+     * password, never enabled. Not persisted, as any entity just created.
+     *
+     * @param Uuid|null $id the identity of what it stands for, when the two are one
+     */
+    public function createAutomated(string $name, ?Uuid $id = null): AbstractUser
+    {
+        $class = $this->getClassName();
+        $user = new $class();
+
+        if ($id) {
+            $user->setId($id);
+        }
+
+        return $user
+            ->setEmail($user->getId() . '@' . AbstractUser::PLACEHOLDER_EMAIL_DOMAIN)
+            ->setEmailTwoFactorEnabled(false)
+            ->setAutomatedName($name);
+    }
+
+    /**
+     * The accounts of people, the automated ones left out.
+     */
+    public function queryPeople(): QueryBuilder
+    {
+        return $this->createQueryBuilder('user')->where('user.automatedName IS NULL');
+    }
+
+    /**
+     * The people holding one of $roles. A role only matches itself: ROLE_ADMIN
      * does not match ROLE_SUPER_ADMIN, so pass
      * ReversedRoleHierarchyService::getParentRoles() to include the roles above.
      *
@@ -56,7 +87,7 @@ abstract class AbstractUserRepository extends AbstractRepository implements
         array $roles,
         ?QueryBuilder $builder = null
     ): QueryBuilder {
-        $builder ??= $this->createQueryBuilder('user');
+        $builder ??= $this->queryPeople();
         $alias = $builder->getRootAliases()[0];
 
         // Never stored, always held.

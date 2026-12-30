@@ -4,7 +4,11 @@ namespace Wexample\SymfonyUser\Tests\Integration;
 
 use Doctrine\ORM\EntityManagerInterface;
 use Symfony\Bundle\FrameworkBundle\Test\KernelTestCase;
+use Symfony\Component\Security\Core\Exception\CustomUserMessageAccountStatusException;
 use Symfony\Component\Security\Core\Exception\UserNotFoundException;
+use Symfony\Component\Uid\Uuid;
+use Wexample\SymfonyUser\Security\UserChecker;
+use Wexample\SymfonyUser\Service\AccountDirectoryService;
 use Wexample\SymfonyUser\Tests\Fixtures\App\Entity\User;
 use Wexample\SymfonyUser\Tests\Fixtures\App\Repository\UserRepository;
 use Wexample\SymfonyUser\Tests\Traits\DatabaseTestTrait;
@@ -93,6 +97,41 @@ class UserRepositoryTest extends KernelTestCase
         $this->assertCount(2, $this->repository->findByRoles(['ROLE_ADMIN', 'ROLE_SUPER_ADMIN']));
         $this->assertCount(4, $this->repository->findByRoles(['ROLE_USER']));
         $this->assertSame([], $this->repository->findByRoles([]));
+    }
+
+    public function testAnAutomatedAccountIsAUserButNoneOfThePeople(): void
+    {
+        $id = Uuid::v7();
+        $robot = $this->repository->createAutomated('Proofreader', $id)->setRoles(['ROLE_ADMIN']);
+        // Two may be called the same.
+        $this->entityManager->persist($robot);
+        $this->entityManager->persist($this->repository->createAutomated('Proofreader'));
+        $this->entityManager->flush();
+        $this->entityManager->clear();
+
+        $stored = $this->repository->find($id);
+        $this->assertTrue($stored->isAutomated());
+        $this->assertSame('Proofreader', $stored->getDisplayName());
+        $this->assertSame('P', $stored->getInitials());
+
+        $directory = self::getContainer()->get(AccountDirectoryService::class);
+        $people = array_map(static fn (User $user) => $user->getUsername(), $directory->createQuery()->getQuery()->getResult());
+        $this->assertSame(['jane'], $people);
+        $this->assertCount(1, $this->repository->findByRoles(['ROLE_USER']));
+        $this->assertSame([], $this->repository->findByRoles(['ROLE_ADMIN']));
+    }
+
+    public function testNobodySignsInToAnAutomatedAccount(): void
+    {
+        // Enabled by mistake, it is refused all the same.
+        $robot = $this->repository->createAutomated('Proofreader')->setEnabled(true);
+        $this->entityManager->persist($robot);
+        $this->entityManager->flush();
+
+        $this->assertNull(self::getContainer()->get(AccountDirectoryService::class)->findActive($robot->getEmail()));
+
+        $this->expectException(CustomUserMessageAccountStatusException::class);
+        (new UserChecker())->checkPostAuth($robot);
     }
 
     public function testUpgradePasswordIsStored(): void

@@ -59,15 +59,16 @@ class AccountDirectoryService
     }
 
     /**
-     * Every account, by email: what an administration list reads, where a
-     * disabled or locked one has to be found to be put back.
+     * Every person's account, by email: what an administration list reads,
+     * where a disabled or locked one has to be found to be put back. The
+     * automated ones are nobody's to administer.
      */
     public function createQuery(): QueryBuilder
     {
         /** @var AbstractUserRepository $repository */
         $repository = $this->entityManager->getRepository($this->getUserClass());
 
-        return $repository->createQueryBuilder('user')->orderBy('user.email');
+        return $repository->queryPeople()->orderBy('user.email');
     }
 
     /**
@@ -118,7 +119,7 @@ class AccountDirectoryService
     {
         $user = $this->findByIdentifier($identifier);
 
-        return $user && $user->isEnabled() && ! $user->isLocked() ? $user : null;
+        return $user && $user->isEnabled() && ! $user->isLocked() && ! $user->isAutomated() ? $user : null;
     }
 
     /**

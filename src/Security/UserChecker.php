@@ -9,7 +9,7 @@ use Symfony\Component\Security\Core\User\UserInterface;
 use Wexample\SymfonyUser\Entity\AbstractUser;
 
 /**
- * Refuses locked and not yet activated accounts. The check runs after the
+ * Refuses locked, not yet activated and automated accounts. The check runs after the
  * credentials, so the account state is only revealed to its owner — and only
  * when `reveal_account_status` is on.
  *
@@ -41,7 +41,8 @@ class UserChecker implements UserCheckerInterface
             throw new CustomUserMessageAccountStatusException(self::ERROR_ACCOUNT_LOCKED);
         }
 
-        if (! $user->isEnabled()) {
+        // Automated, it is nobody's to sign in to, enabled or not.
+        if (! $user->isEnabled() || $user->isAutomated()) {
             throw new CustomUserMessageAccountStatusException(self::ERROR_ACCOUNT_DISABLED);
         }
     }
