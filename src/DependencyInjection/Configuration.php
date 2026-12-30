@@ -4,6 +4,7 @@ namespace Wexample\SymfonyUser\DependencyInjection;
 
 use Symfony\Component\Config\Definition\Builder\TreeBuilder;
 use Symfony\Component\Config\Definition\ConfigurationInterface;
+use Wexample\SymfonyHelpers\Helper\RoleHelper;
 use Wexample\SymfonyUser\Enum\PasswordResetMode;
 
 class Configuration implements ConfigurationInterface
@@ -38,6 +39,21 @@ class Configuration implements ConfigurationInterface
                 ->booleanNode('magic_link_login')
                     ->info('Offer to sign in by magic link on the login page. Off, MagicLinkService still serves the links an application sends itself.')
                     ->defaultTrue()
+                ->end()
+                ->arrayNode('default_account')
+                    ->info('The account a request without a session is signed in as, where the firewall lists DefaultAccountAuthenticator: an application with a single user, on their own machine. Whoever reaches the application is that account.')
+                    ->addDefaultsIfNotSet()
+                    ->children()
+                        ->scalarNode('username')
+                            ->info('Its username; the account is created the first time it is needed. Unset or empty, the default, nobody is signed in. May be an environment variable: `%env(default::APP_DEFAULT_ACCOUNT)%`.')
+                            ->defaultNull()
+                        ->end()
+                        ->arrayNode('roles')
+                            ->info('The roles it is created with. Changed afterwards on the account, as for any other.')
+                            ->scalarPrototype()->end()
+                            ->defaultValue([RoleHelper::ROLE_ADMIN])
+                        ->end()
+                    ->end()
                 ->end()
                 ->arrayNode('post_login')
                     ->info('Where a user lands once signed in, when the page they were sent away from is not theirs to open.')

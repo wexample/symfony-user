@@ -1,0 +1,12 @@
+# Whoever comes without a session is the account the variable names; nobody
+# when it is empty or absent.
+security:
+  firewalls:
+    main:
+      custom_authenticators:
+        - Wexample\SymfonyUser\Security\Authenticator\LoginFormAuthenticator
+        - Wexample\SymfonyUser\Security\Authenticator\DefaultAccountAuthenticator
+
+wexample_symfony_user:
+  default_account:
+    username: '%env(default::FIXTURE_DEFAULT_ACCOUNT)%'

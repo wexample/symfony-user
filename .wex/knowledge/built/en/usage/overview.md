@@ -301,6 +301,33 @@ security:
 
 Without it, the page (`/login/accounts`, `UserRoute::ACCOUNT_PICKER`, symfony-user-ds) answers 404 and a crafted submission signs nobody in. Every active account can be chosen: all listed up to `impersonation.list_threshold`, searched above (30 searches a minute per IP). The session opens as an `AccountPickerToken`, a class scheb's `security_tokens` does not list, hence no second factor; the account gates still apply, and the journal records `login.succeeded` with the method `account_picker`. Whoever reaches the page signs in as anyone: list it only where that is the intent, or under `when@<env>` for one environment.
 
+## Default account
+
+For an application with a single user, on their own machine: nobody signs in, and whoever comes without a session is the default account. What the application attaches to a user — an author, a preference — has one from the first day, and the application grows into real accounts without changing its code. It takes both the firewall and a username:
+
+```yaml
+security:
+    firewalls:
+        main:
+            user_checker: Wexample\SymfonyUser\Security\UserChecker
+            custom_authenticators:
+                # Last: the other ways in come first.
+                - Wexample\SymfonyUser\Security\Authenticator\DefaultAccountAuthenticator
+
+wexample_symfony_user:
+    default_account:
+        username: '%env(default::APP_DEFAULT_ACCOUNT)%'
+        roles: [ROLE_ADMIN] # the default
+```
+
+Unset or empty, the default, nobody is signed in: read from an environment variable, the option is on for one machine and off for every other, with the same code and the same image. The firewall's provider must be the entity provider of the user class.
+
+The account is found by its username, whatever its state, and created the first time it is needed: enabled, holding `roles`, without a password, its address `<username>@account.invalid`, a domain that never exists — no mail leaves for it, and it is asked no code by mail. An account already there is taken as it is, its roles included. The session opens as a `DefaultAccountToken`, a class scheb's `security_tokens` does not list; the account gates still apply, and the journal records `login.succeeded` with the method `default_account`. A session already open is left alone, and signing in as somebody else replaces it; signing out leads back to the default account. Disabled or locked, it is not signed in, and the visitor stays one.
+
+A client that keeps no cookie — a probe, a script — opens a session at each request: give it a cookie jar.
+
+**To put the application online**, two things, and the second is not implied by the first: leave the username empty, and have the firewall ask for an account (`access_control`), since a visitor no longer signed in as anyone would otherwise read whatever is open to all. The account itself is kept, with everything attached to it: `user:create-admin <username>@account.invalid` gives it a password.
+
 ## After signing in
 
 A user lands on the page they were sent away from, when `access_control` lets them in; otherwise on the route of the first role of `post_login.routes` they hold, through the hierarchy; otherwise on `post_login.default_route`, or the home page. Every way in ends there — password, second factor, reset, activation, terms accepted, magic link (`LoginLinkSuccessHandler`, the `success_handler` of `login_link`). A page refused by its controller rather than by `access_control` is not foreseen: it answers 403.

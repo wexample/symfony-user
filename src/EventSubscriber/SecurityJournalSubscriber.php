@@ -13,6 +13,7 @@ use Symfony\Component\Security\Core\Exception\CustomUserMessageAccountStatusExce
 use Symfony\Component\Security\Core\Exception\InvalidCsrfTokenException;
 use Symfony\Component\Security\Core\Exception\TooManyLoginAttemptsAuthenticationException;
 use Symfony\Component\Security\Core\Exception\UserNotFoundException;
+use Symfony\Component\Security\Http\Authenticator\AuthenticatorInterface;
 use Symfony\Component\Security\Http\Authenticator\Passport\Badge\UserBadge;
 use Symfony\Component\Security\Http\Event\LoginFailureEvent;
 use Symfony\Component\Security\Http\Event\LoginSuccessEvent;
@@ -28,6 +29,7 @@ use Wexample\SymfonyUser\Form\LoginForm;
 use Wexample\SymfonyUser\Form\SetPasswordForm;
 use Wexample\SymfonyUser\Form\TwoFactorCodeForm;
 use Wexample\SymfonyUser\Routing\UserRoute;
+use Wexample\SymfonyUser\Security\Authenticator\DefaultAccountAuthenticator;
 use Wexample\SymfonyUser\Security\TwoFactor\EmailCodeTwoFactorProvider;
 use Wexample\SymfonyUser\Security\UserChecker;
 use Wexample\SymfonyUser\Service\SecurityJournalService;
@@ -44,6 +46,7 @@ class SecurityJournalSubscriber implements EventSubscriberInterface
     public const string METHOD_MAGIC_LINK = 'magic_link';
     public const string METHOD_PASSWORD_RESET = 'password_reset';
     public const string METHOD_ACCOUNT_PICKER = 'account_picker';
+    public const string METHOD_DEFAULT_ACCOUNT = 'default_account';
     public const string METHOD_SECOND_FACTOR = 'second_factor';
     public const string METHOD_OTHER = 'other';
 
@@ -66,7 +69,7 @@ class SecurityJournalSubscriber implements EventSubscriberInterface
 
     public function onLoginSuccess(LoginSuccessEvent $event): void
     {
-        $method = $this->getMethod($event->getRequest());
+        $method = $this->getMethod($event->getRequest(), $event->getAuthenticator());
         $user = $event->getUser();
 
         if ($event->getAuthenticatedToken() instanceof TwoFactorTokenInterface) {
@@ -84,7 +87,7 @@ class SecurityJournalSubscriber implements EventSubscriberInterface
 
     public function onLoginFailure(LoginFailureEvent $event): void
     {
-        $method = $this->getMethod($event->getRequest());
+        $method = $this->getMethod($event->getRequest(), $event->getAuthenticator());
         $cause = $this->getCause($event->getException());
 
         if ($method === self::METHOD_SECOND_FACTOR) {
@@ -143,8 +146,13 @@ class SecurityJournalSubscriber implements EventSubscriberInterface
         $this->journal->record(SecurityEventType::ACCOUNT_IMPERSONATION_ENDED, $event->getTargetUser());
     }
 
-    private function getMethod(Request $request): string
+    private function getMethod(Request $request, AuthenticatorInterface $authenticator): string
     {
+        // On any page: the route says nothing of it.
+        if ($authenticator instanceof DefaultAccountAuthenticator) {
+            return self::METHOD_DEFAULT_ACCOUNT;
+        }
+
         $route = $request->attributes->get('_route');
 
         if ($route === UserRoute::LOGIN_LINK) {

@@ -27,6 +27,8 @@ class WexampleSymfonyUserExtension extends AbstractWexampleSymfonyExtension
         $container->setParameter('wexample_symfony_user.remember_me', $config['remember_me']);
         $container->setParameter('wexample_symfony_user.magic_link_login', $config['magic_link_login']);
         $container->setParameter('wexample_symfony_user.remember_locale', $config['remember_locale']);
+        $container->setParameter('wexample_symfony_user.default_account.username', $config['default_account']['username']);
+        $container->setParameter('wexample_symfony_user.default_account.roles', $config['default_account']['roles']);
         $container->setParameter('wexample_symfony_user.post_login.routes', $config['post_login']['routes']);
         $container->setParameter('wexample_symfony_user.post_login.default_route', $config['post_login']['default_route']);
         $container->setParameter('wexample_symfony_user.impersonation.list_threshold', $config['impersonation']['list_threshold']);
