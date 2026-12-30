@@ -159,7 +159,7 @@ class DefaultAccountTest extends WebTestCase
     public function testTheAccountAnotherRequestJustCreatedIsTaken(): void
     {
         // The other request, between the search and the insertion of this one.
-        $listener = new class() {
+        $listener = new class () {
             public function prePersist(PrePersistEventArgs $event): void
             {
                 $manager = $event->getObjectManager();
