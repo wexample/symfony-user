@@ -47,13 +47,13 @@ abstract class AbstractUserRepository extends AbstractRepository implements
     }
 
     /**
-     * An account nobody signs in to — an agent's, a script's —, under the
-     * name it is shown by: no username, since two may be called the same, no
-     * password, never enabled. Not persisted, as any entity just created.
+     * An account under a username, nobody signing in to it: no password,
+     * disabled, an address that receives nothing. What an agent or a script
+     * is a user by. Not persisted, as any entity just created.
      *
      * @param Uuid|null $id the identity of what it stands for, when the two are one
      */
-    public function createAutomated(string $name, ?Uuid $id = null): AbstractUser
+    public function createWithUsername(string $username, ?Uuid $id = null): AbstractUser
     {
         $class = $this->getClassName();
         $user = new $class();
@@ -65,19 +65,33 @@ abstract class AbstractUserRepository extends AbstractRepository implements
         return $user
             ->setEmail($user->getId() . '@' . AbstractUser::PLACEHOLDER_EMAIL_DOMAIN)
             ->setEmailTwoFactorEnabled(false)
-            ->setAutomatedName($name);
+            ->setUsername($username);
     }
 
     /**
-     * The accounts of people, the automated ones left out.
+     * A name as a username nobody has: `Assistant`, then `Assistant-2`. Read
+     * from the database: an account given one is flushed before the next asks.
      */
-    public function queryPeople(): QueryBuilder
+    public function findFreeUsername(string $name): string
     {
-        return $this->createQueryBuilder('user')->where('user.automatedName IS NULL');
+        // Room left for the number, within the 30 characters of a username.
+        $base = trim(substr((string) preg_replace('/[^A-Za-z0-9_-]+/', '-', $name), 0, 26), '-_');
+
+        if (strlen($base) < 3) {
+            $base = trim('user-' . $base, '-');
+        }
+
+        $username = $base;
+
+        for ($number = 2; $this->findOneByUserIdentifier($username); ++$number) {
+            $username = $base . '-' . $number;
+        }
+
+        return $username;
     }
 
     /**
-     * The people holding one of $roles. A role only matches itself: ROLE_ADMIN
+     * The users holding one of $roles. A role only matches itself: ROLE_ADMIN
      * does not match ROLE_SUPER_ADMIN, so pass
      * ReversedRoleHierarchyService::getParentRoles() to include the roles above.
      *
@@ -87,7 +101,7 @@ abstract class AbstractUserRepository extends AbstractRepository implements
         array $roles,
         ?QueryBuilder $builder = null
     ): QueryBuilder {
-        $builder ??= $this->queryPeople();
+        $builder ??= $this->createQueryBuilder('user');
         $alias = $builder->getRootAliases()[0];
 
         // Never stored, always held.

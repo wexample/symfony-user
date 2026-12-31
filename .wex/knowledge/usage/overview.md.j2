@@ -328,15 +328,15 @@ A client that keeps no cookie — a probe, a script — opens a session at each 
 
 **To put the application online**, two things, and the second is not implied by the first: leave the username empty, and have the firewall ask for an account (`access_control`), since a visitor no longer signed in as anyone would otherwise read whatever is open to all. The account itself is kept, with everything attached to it: `user:create-admin <username>@account.invalid` gives it a password.
 
-## Automated accounts
+## Accounts of agents and scripts
 
-An agent or a script that writes, or is written to, is a user like any other: an author, an addressee, a participant stays one kind of link. Its account is created by the user repository and nobody signs in to it:
+An agent or a script that writes, or is written to, is a user like any other: an author, an addressee, a participant stays one kind of link. The user repository creates its account under a username nobody has — `Proofreader`, then `Proofreader-2`:
 
 ```php
-$user = $users->createAutomated('Proofreader', $agent->getId());
+$user = $users->createWithUsername($users->findFreeUsername('Proofreader'), $agent->getId());
 ```
 
-`automatedName`, null for a person, is what it is shown by (`getDisplayName()`); two may be called the same. It has no username, no password, an address that receives nothing (`<id>@account.invalid`), and `UserChecker` refuses it even enabled. The lists of people leave it out — the administration, the account picker, impersonation, `findByRoles()` —; a query of your own does so through `queryPeople()`. The id is optional: given, the account and what it stands for are one identity.
+Nobody signs in to it: it has no password, an address that receives nothing (`<id>@account.invalid`), and is disabled. The id is optional: given, the account and what it stands for are one identity. A free username is read from the database: flush an account before asking for the next.
 
 ## After signing in
 

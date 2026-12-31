@@ -51,7 +51,7 @@ trait UserWithNameTrait
                 : $this->firstName . ' ' . $this->lastName;
         }
 
-        return $this->getAutomatedName() ?? $this->getUsername() ?? $this->getUserIdentifier();
+        return $this->getUsername() ?? $this->getUserIdentifier();
     }
 
     /**

@@ -99,36 +99,33 @@ class UserRepositoryTest extends KernelTestCase
         $this->assertSame([], $this->repository->findByRoles([]));
     }
 
-    public function testAnAutomatedAccountIsAUserButNoneOfThePeople(): void
+    public function testAnAccountIsKnownByAUsernameNobodyElseHas(): void
     {
         $id = Uuid::v7();
-        $robot = $this->repository->createAutomated('Proofreader', $id)->setRoles(['ROLE_ADMIN']);
-        // Two may be called the same.
-        $this->entityManager->persist($robot);
-        $this->entityManager->persist($this->repository->createAutomated('Proofreader'));
-        $this->entityManager->flush();
+
+        foreach ([$id, null] as $identity) {
+            $this->entityManager->persist($this->repository->createWithUsername($this->repository->findFreeUsername('Proof reader'), $identity));
+            $this->entityManager->flush();
+        }
+
         $this->entityManager->clear();
 
-        $stored = $this->repository->find($id);
-        $this->assertTrue($stored->isAutomated());
-        $this->assertSame('Proofreader', $stored->getDisplayName());
-        $this->assertSame('P', $stored->getInitials());
-
-        $directory = self::getContainer()->get(AccountDirectoryService::class);
-        $people = array_map(static fn (User $user) => $user->getUsername(), $directory->createQuery()->getQuery()->getResult());
-        $this->assertSame(['jane'], $people);
-        $this->assertCount(1, $this->repository->findByRoles(['ROLE_USER']));
-        $this->assertSame([], $this->repository->findByRoles(['ROLE_ADMIN']));
+        $this->assertSame('Proof-reader', $this->repository->find($id)->getDisplayName());
+        $this->assertNotNull($this->repository->findOneByUserIdentifier('proof-reader-2'));
+        // Whatever the name, a username.
+        foreach (['Jane', 'é', str_repeat('long name ', 10)] as $name) {
+            $this->assertMatchesRegularExpression(User::USERNAME_PATTERN, $this->repository->findFreeUsername($name));
+        }
+        $this->assertSame('Jane-2', $this->repository->findFreeUsername('Jane'));
     }
 
-    public function testNobodySignsInToAnAutomatedAccount(): void
+    public function testNobodySignsInToAnAccountCreatedUnderAUsername(): void
     {
-        // Enabled by mistake, it is refused all the same.
-        $robot = $this->repository->createAutomated('Proofreader')->setEnabled(true);
+        $robot = $this->repository->createWithUsername('proofreader');
         $this->entityManager->persist($robot);
         $this->entityManager->flush();
 
-        $this->assertNull(self::getContainer()->get(AccountDirectoryService::class)->findActive($robot->getEmail()));
+        $this->assertNull(self::getContainer()->get(AccountDirectoryService::class)->findActive('proofreader'));
 
         $this->expectException(CustomUserMessageAccountStatusException::class);
         (new UserChecker())->checkPostAuth($robot);
