@@ -3,7 +3,7 @@
   "description": "User accounts and authentication for Symfony",
   "type": "library",
   "license": "MIT",
-  "version": "32.0.0",
+  "version": "32.0.1",
   "autoload": {
     "psr-4": {
       "Wexample\\SymfonyUser\\": "src/"
@@ -29,7 +29,7 @@
     "wexample/symfony-translations": ">=27.0.0",
     "symfony/validator": "^7.4",
     "wexample/symfony-forms": ">=26.0.0",
-    "wexample/symfony-loader": ">=40.0.0",
+    "wexample/symfony-loader": ">=42.0.0",
     "wexample/symfony-mail": ">=6.0.0",
     "symfony/form": "^7.4",
     "symfony/rate-limiter": "^7.4",
